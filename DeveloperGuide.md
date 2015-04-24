@@ -1,1 +1,1 @@
-There is little documentation for the moment, but you can have a look at the [doxyGen](http://cms-tklayout.web.cern.ch/cms-tklayout/tklayout_doxygen/annotated.html) documentation re-compiled nightly.
+There is little documentation for the moment, but you can have a look at the [doxygen](http://cms-tklayout.web.cern.ch/cms-tklayout/tklayout_doxygen/annotated.html) documentation re-compiled nightly.
