@@ -1,14 +1,9 @@
-This wiki should become the main repository of information for both developers and users of tkLayout.
-Each page should always be linked here in the main page, so that it is easily reachable.
+This wiki should become the main repository of information for both *users* and *developers* working with tkLayout. Each page should always be linked in the sidebar in a structured way.
 
-## Help to users
-* [[Installation guide|InstallationGuide]] to get started
-* [[Frequently Asked Questions|FAQ]] page
+## Quick navigation
 
-## Information for developers
-* How the thing works
+| About tkLayout  | Users help | Developers Documentation  |
+|:-----------------:|:------------:|:---------------------------:|
+| [![About](wiki/images/help.png)](wiki/About-tkLayout) | [![Users](wiki/images/users.png)](wiki/User-Guide) | [![Documentation](wiki/images/tools.png)](wiki/DeveloperGuide) |
+| Introducing tkLayout - what it is and how it works and publications | Simple guide to get started and use tkLayout | Technical documentation for developers: objects, doxygen, etc. |
 
-## Papers and conference proceedings
-* a
-* b
-* c
