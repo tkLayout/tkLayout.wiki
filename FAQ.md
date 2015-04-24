@@ -1,1 +1,45 @@
-Question? Answer!
+1. [Does tkLayout works correctly if I set (and recompile) magnetic field to 3.5 T (trunk/include/global_constants.h)?](#faq1)
+2. [Is there a way to have an asymetric tracker layout ?](#faq2)
+3. [What is the meaning of each Red/Black/Blue markers on tracking resolution plots?](#faq3)
+4. [What does "dsRotation" do?](#faq4)
+5. [Is there a way to tilt sensors easily (in stead of writing in a csv file) ?](#faq5)
+6. [Is it possible to align Vertex detector specifically (like half Circular + half Elliptical) ?](#faq6)
+7. [What are the differences in between "_MS000" and "_noMS000" tags?](#faq7)
+8. [Considering "transverse momentum error", what are the differences between the different tabs "Resolution (...)" ?](#faq8)
+9. [What does "etaCut" do?](#faq9)
+
+<a name="faq1"/>
+### Does TkLayout works correctly if I set (and recompile) magnetic field to 3.5 T (trunk/include/global_constants.h)?
+Yes. Another way of dealing with it would be to rescale the pt resolution by 3.8/3.5
+
+<a name="faq2"/>
+### Is there a way to have an asymetric tracker layout?
+Not at the moment. Changing the disk placement algorithm, anyway should be trivial. Additionally you would have to modify all the performance assessment plots to have eta instead of |eta| as x axis (if you make it switchable I would be glad to import this into tkLayout main code)
+
+<a name="faq3"/>
+### What is the meaning of each Red/Black/Blue markers on tracking resolution plots?
+pT = 1, 10, 100 GeV -- the values specified in the .tkgeometryrc main configuration file
+
+<a name="faq4"/>
+### What does "dsRotation" do?
+dsRotation != 0 (combined with nSensors=2) means that the pair of sensors in a module is twisted one with respect to another to give a (small) hatching angle between the strips. This makes them "stereo" modules, that is, by combining the hits on both sensors you can measure r/phi and z for each hit.
+
+<a name="faq5"/>
+### Is there a way to tilt sensors easily (in stead of writing in a csv file) ?
+If you want something like the 'tilted' barrel, the only way for now is using the .csv file, but we will (hopefully soon) create a semi-automated way of placing tilted modules in an optimal way.
+
+<a name="faq6"/>
+### Is it possible to align Vertex detector specifically (like half Circular + half Elliptical) ?
+Not at the moment, this would require some help from a developer interested in this kind of geometry.
+
+<a name="faq7"/>
+### What are the differences in between "_MS000" and "_noMS000" tags?
+They show the resolution expected considering multiple scattering and ignoring it (respectively).
+
+<a name="faq8"/>
+### Considering "transverse momentum error", what are the differences between the different tabs "Resolution (...)" ?]
+Each module was assigned a 'tracking tag'. That is a DAQ path. In the default (CMS) example we can read out the pixel alone, or the outer tracker alone (i.e. trigger) or everything together. Tracking resolution for each of these cases is computed (taking into account all the multiple scattering from the whole tracker, of course)
+
+<a name="faq9"/>
+### What does "etaCut" do?
+After all modules are placed inside each section, all modules whose barycenter exceed eta=etaCut are removed.
