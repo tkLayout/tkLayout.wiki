@@ -9,7 +9,7 @@
 9. [What does "etaCut" do?](#faq9)
 
 <a name="faq1"/>
-### Does TkLayout works correctly if I set (and recompile) magnetic field to 3.5 T (trunk/include/global_constants.h)?
+#### Does TkLayout works correctly if I set (and recompile) magnetic field to 3.5 T (trunk/include/global_constants.h)?
 Yes. Another way of dealing with it would be to rescale the pt resolution by 3.8/3.5
 
 <a name="faq2"/>
