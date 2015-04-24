@@ -10,6 +10,7 @@ This wiki should become the main repository of information for both *users* and 
 
 ![About](wiki/images/tools.png "Logo Title Text 1")
 [![About](wiki/images/tools.png)](wiki/InstallationGuide)
+[![About][images/tools.png]](wiki/InstallationGuide)
 
 Reference-style: 
 ![alt text][logo]
