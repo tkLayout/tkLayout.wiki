@@ -4,22 +4,8 @@ This wiki should become the main repository of information for both *users* and 
 
 | About tkLayout  | Users help | Developers Documentation  |
 |-----------------|------------|---------------------------|
-
-[[images/tools.png]]
-[[images/tools.png  |InstallationGuide]]
-
-![About](wiki/images/tools.png "Logo Title Text 1")
-[![About](wiki/images/tools.png)](wiki/InstallationGuide)
-[![About][images/tools.png]](wiki/InstallationGuide)
-
-Reference-style: 
-![alt text][logo]
-
-[logo]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 2"
-
-
-| [[/images/help.png]] | [[/images/users.png]] | [[/images/tools.png]] |
-| Introducing tkLayout - what it is and how it works | Simple guide to get started | Technical documentation for developers: objects, doxygen, etc. |
+| [![About](wiki/images/help.png)](wiki/tkLayout-about) | [![Users](wiki/images/users.png)](wiki/UserGuide) | [![Documentation](wiki/images/tools.png)](wiki/DeveloperGuide) |
+| Introducing tkLayout - what it is and how it works | Simple guide to get started and use tkLayout | Technical documentation for developers: objects, doxygen, etc. |
 
 ## Questions or need help?
 
