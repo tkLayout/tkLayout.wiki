@@ -9,7 +9,7 @@
 9. [What does "etaCut" do?](#faq9)
 10. [For EndCaps, I could not manage to set innerRadius to xxx mm. What am I missing ?](#faq10)
 11. [The resolution of track parameters are given for muons. How to do the same evaluation for different type of particles?] (#faq11)
-12. [Is there a way to view constructed geometry in 3D ? ( like Draw("ogl") )](#faq12)
+12. [Is there a way to view constructed geometry in 3D (like Draw("ogl"))?](#faq12)
 
 <a name="faq1"/>
 ##### Does TkLayout works correctly if I set (and recompile) magnetic field to 3.5 T (trunk/include/global_constants.h)?
