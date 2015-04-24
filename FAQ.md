@@ -51,5 +51,5 @@ After all modules are placed inside each section, all modules whose barycenter e
 ##### For EndCaps, I could not manage to set innerRadius to xxx mm. What am I missing ?
 If you build endcaps with square detectors, there is a geometric reason why you cannot set an innerRadius to any specific value. You can indeed say how many rings of detectors you want, then the detectors are places hermetically and then you end up with a given minimum radius.
 
-If you need to "adjust" the positions, you can add some extra overlap between two rings ("ringGap -34" in a ring would for example "push" that ring outward by 34 mm together with all rings inside it) or insert a gap between rings ("ringGap 34"), losing hermeticity at that location
+If you need to "adjust" the positions, you can add some extra overlap between two rings ("ringGap -34" in a ring would for example "push" that ring outward by 34 mm together with all rings inside it) or insert a gap between rings ("ringGap 34"), losing hermeticity at that location.
 
