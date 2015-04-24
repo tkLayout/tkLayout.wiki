@@ -1,4 +1,4 @@
-For the material configuration files see the [[corresponding User Manual section|Materials-configuration-syntax]]
+For information on how to use the material configuration files see the [[corresponding User Manual section|Materials-configuration-syntax]]
 
 ## Reaching the modules and MaterialObjects
 
