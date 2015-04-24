@@ -2,7 +2,6 @@
 
 This page provide instructions on how to access to the material of the modules.
 
-
 ##Details
 
 Add your content here.  Format your content with:
