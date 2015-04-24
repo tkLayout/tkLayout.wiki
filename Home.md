@@ -8,7 +8,7 @@ This wiki should become the main repository of information for both *users* and 
 [[images/tools.png]]
 [[images/tools.png  |InstallationGuide]]
 
-![alt text](images/tools.png "Logo Title Text 1")
+![alt text](wiki/images/tools.png "Logo Title Text 1")
 
 Reference-style: 
 ![alt text][logo]
