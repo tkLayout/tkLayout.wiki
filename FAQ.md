@@ -14,7 +14,8 @@ Yes. Another way of dealing with it would be to rescale the pt resolution by 3.8
 
 <a name="faq2"/>
 ##### Is there a way to have an asymetric tracker layout?
-Not at the moment. Changing the disk placement algorithm, anyway should be trivial. Additionally you would have to modify all the performance assessment plots to have eta instead of |eta| as x axis (if you make it switchable I would be glad to import this into tkLayout main code)
+Not at the moment. Changing the disk placement algorithm, anyway should be feasible. Additionally you would have to modify all the performance assessment plots to have eta instead of |eta| as x axis (if you make it switchable I would be glad to import this into tkLayout main code).
+Of course, the simplest way of dealing with it would be to build two different configuration files (LHeC_plus and LHeC_minus) and then stitch all the performance plots together, after flipping the x axis of one of them, which can be easily done with a ROOT script
 
 <a name="faq3"/>
 ##### What is the meaning of each Red/Black/Blue markers on tracking resolution plots?
