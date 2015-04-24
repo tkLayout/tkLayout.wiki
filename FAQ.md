@@ -8,6 +8,8 @@
 8. [Considering "transverse momentum error", what are the differences between the different tabs "Resolution (...)" ?](#faq8)
 9. [What does "etaCut" do?](#faq9)
 10. [For EndCaps, I could not manage to set innerRadius to xxx mm. What am I missing ?](#faq10)
+11. [The resolution of track parameters are given for muons. How to do the same evaluation for different type of particles?] (#faq11)
+12. [Is there a way to view constructed geometry in 3D ? ( like Draw("ogl") )](#faq12)
 
 <a name="faq1"/>
 ##### Does TkLayout works correctly if I set (and recompile) magnetic field to 3.5 T (trunk/include/global_constants.h)?
@@ -53,3 +55,10 @@ If you build endcaps with square detectors, there is a geometric reason why you 
 
 If you need to "adjust" the positions, you can add some extra overlap between two rings ("ringGap -34" in a ring would for example "push" that ring outward by 34 mm together with all rings inside it) or insert a gap between rings ("ringGap 34"), losing hermeticity at that location.
 
+<a name="faq11"/>
+##### The resolution of track parameters are given for muons. How to do the same evaluation for different type of particles?
+Yes, resolution is for muons. At the moment these are the only particles evaluated, because it is simple to do so: the tracking resolution is computed using only the detectors spacial resolution and the multiple scattering. This correspond to the resolution expected for a high-energy muon. To evaluate the resolution for any other kind of particle, a more complex analysis would have to be done.
+
+<a name="faq12"/>
+##### Is there a way to view constructed geometry in 3D ? ( like Draw("ogl") )
+There was in the beginning, but it was cumbersome to deal with and it was later dropped to favor a clearer presentation in 2D only.
