@@ -7,6 +7,7 @@
 7. [What are the differences in between "_MS000" and "_noMS000" tags?](#faq7)
 8. [Considering "transverse momentum error", what are the differences between the different tabs "Resolution (...)" ?](#faq8)
 9. [What does "etaCut" do?](#faq9)
+10. [For EndCaps, I could not manage to set innerRadius to xxx mm. What am I missing ?](#faq10)
 
 <a name="faq1"/>
 ##### Does TkLayout works correctly if I set (and recompile) magnetic field to 3.5 T (trunk/include/global_constants.h)?
@@ -15,6 +16,7 @@ Yes. Another way of dealing with it would be to rescale the pt resolution by 3.8
 <a name="faq2"/>
 ##### Is there a way to have an asymetric tracker layout?
 Not at the moment. Changing the disk placement algorithm, anyway should be feasible. Additionally you would have to modify all the performance assessment plots to have eta instead of |eta| as x axis (if you make it switchable I would be glad to import this into tkLayout main code).
+
 Of course, the simplest way of dealing with it would be to build two different configuration files (LHeC_plus and LHeC_minus) and then stitch all the performance plots together, after flipping the x axis of one of them, which can be easily done with a ROOT script
 
 <a name="faq3"/>
@@ -44,3 +46,10 @@ Each module was assigned a 'tracking tag'. That is a DAQ path. In the default (C
 <a name="faq9"/>
 ##### What does "etaCut" do?
 After all modules are placed inside each section, all modules whose barycenter exceed eta=etaCut are removed.
+
+<a name="faq10"/>
+##### For EndCaps, I could not manage to set innerRadius to xxx mm. What am I missing ?
+If you build endcaps with square detectors, there is a geometric reason why you cannot set an innerRadius to any specific value. You can indeed say how many rings of detectors you want, then the detectors are places hermetically and then you end up with a given minimum radius.
+
+If you need to "adjust" the positions, you can add some extra overlap between two rings ("ringGap -34" in a ring would for example "push" that ring outward by 34 mm together with all rings inside it) or insert a gap between rings ("ringGap 34"), losing hermeticity at that location
+
