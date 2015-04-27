@@ -14,6 +14,7 @@
 14. [How do I define stub-finding modules ("pt modules")](#faq14)
 15. [What is the meaning of the three plots with "number of hits" in the geometry page?](#faq15)
 16. [What is the meaning of each markers in the plots with "number of hits" in the geometry page?](#faq16)
+17. [I have trouble compiling tkLayout on my MacOs. What can I do?](#faq17)
 
 <a name="faq1"/>
 ##### Does TkLayout works correctly if I set (and recompile) magnetic field to 3.5 T (trunk/include/global_constants.h)?
@@ -94,3 +95,9 @@ Number of pt-modules that are hit by the straight track with a geometry that all
 <a name="faq16"/>
 ##### What is the meaning of each markers in the plots with "number of hits" in the geometry page?
 The colored markers count hits or stubs in modules with the corresponding module type. The black markers are the total number of hits.
+
+<a name="faq17"/>
+##### I have trouble compiling tkLayout on my MacOs. What can I do?
+Unfortunately MacOs is not a supported target architecture. tkLayout will work both on recent ubuntu distribution and on the Scientific Lunux distrubution currently deployed on lxplus (SLC6 at the time of writing).
+
+In principle there is nothing preventing tkLayout to compile and run on MacOs, so if you find a solution to this problem we will be happy to include it in this FAQ list :-)
