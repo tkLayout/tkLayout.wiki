@@ -10,6 +10,10 @@
 10. [For EndCaps, I could not manage to set innerRadius to xxx mm. What am I missing ?](#faq10)
 11. [The resolution of track parameters are given for muons. How to do the same evaluation for different type of particles?] (#faq11)
 12. [Is there a way to view constructed geometry in 3D (like Draw("ogl"))?](#faq12)
+13. [What is a "stub" in tkLayout?](#faq13)
+14. [How do I define stub-finding modules ("pt modules")](#faq14)
+15. [What is the meaning of the three plots with "number of hits" in the geometry page?](#faq15)
+16. [What is the meaning of each markers in the plots with "number of hits" in the geometry page?](#faq16)
 
 <a name="faq1"/>
 ##### Does TkLayout works correctly if I set (and recompile) magnetic field to 3.5 T (trunk/include/global_constants.h)?
@@ -62,3 +66,31 @@ Yes, resolution is for muons. At the moment these are the only particles evaluat
 <a name="faq12"/>
 ##### Is there a way to view constructed geometry in 3D ? ( like Draw("ogl") )
 There was in the beginning, but it was cumbersome to deal with and it was later dropped to favor a clearer presentation in 2D only.
+
+<a name="faq13"/>
+##### What is a "stub" in tkLayout?
+In the CMS HL-LHC upgrade we have detector modules with two sensors and front-end electronics able to read both sensors in parallel. By matching the hits in the two (closely spaced) sensors the front-end electronics will be able to identify hits from high-pt tracks (with a pt cut aorund 2 GeV/c).
+
+<a name="faq14"/>
+##### How do I define stub-finding modules ("pt modules")?
+  These modules are called "pt" modules in CMS jargon. In tkLayout a pt module is defined by having `nSensors`==2 and the `dsRotation`==0.
+
+  The distance between the sensors is defined by the parameter dsDistance and the high-pt selection window is defined by the parameter `triggerWindow`.
+
+  Sensors may be segmented along the local y axis (if `nSegments` is set to a value different from the default value 1). I this case it is assumed that stubs are found only if a hit is generated in the same segment of the two sensors. For example if `nSegments`==2 this represent the fact that two lines of strips are read from the sides of the modules by two different set of front-end electronics which cannot communicate between them.
+
+  This behavior can be changed by setting `zCorrelation` to `multisegment` instead of the default value of `samesegment` 
+
+<a name="faq15"/>
+##### What is the meaning of the three plots with "number of hits" in the geometry page?
+There are three similar plots describing the number of hits you will get with one completely straight track.
+
+1. number of modules with at least one hit (self-explanatory)
+1. number of hits (i.e. number of sensors with a hit)
+1. number of modules with at least one stub
+
+Number of pt-modules that are hit by the straight track with a geometry that allows the module (in principle) to identify a "stub"
+
+<a name="faq16"/>
+##### What is the meaning of each markers in the plots with "number of hits" in the geometry page?
+The colored markers count hits or stubs in modules with the corresponding module type. The black markers are the total number of hits.
