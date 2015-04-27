@@ -15,6 +15,7 @@
 15. [What is the meaning of the three plots with "number of hits" in the geometry page?](#faq15)
 16. [What is the meaning of each markers in the plots with "number of hits" in the geometry page?](#faq16)
 17. [I have trouble compiling tkLayout on my MacOs. What can I do?](#faq17)
+18. [What is the current supported/recommended g++ compiler version?](#faq18)
 
 <a name="faq1"/>
 ##### Does TkLayout works correctly if I set (and recompile) magnetic field to 3.5 T (trunk/include/global_constants.h)?
@@ -101,3 +102,8 @@ The colored markers count hits or stubs in modules with the corresponding module
 Unfortunately MacOs is not a supported target architecture. tkLayout will work both on recent ubuntu distribution and on the Scientific Lunux distrubution currently deployed on lxplus (SLC6 at the time of writing).
 
 In principle there is nothing preventing tkLayout to compile and run on MacOs, so if you find a solution to this problem we will be happy to include it in this FAQ list :-)
+
+<a name="faq17"/>
+##### What is the current supported/recommended g++ compiler version?
+  We currently all use gcc 4.8 on the ubuntu distribution and and gcc 4.7 on Scientific Linux 6.
+  Anyway, if you run on lxplus the correct compiler will always be used after running `source setup_slc6.sh` (while using a bash shell).
