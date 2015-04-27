@@ -103,7 +103,7 @@ Unfortunately MacOs is not a supported target architecture. tkLayout will work b
 
 In principle there is nothing preventing tkLayout to compile and run on MacOs, so if you find a solution to this problem we will be happy to include it in this FAQ list :-)
 
-<a name="faq17"/>
+<a name="faq18"/>
 ##### What is the current supported/recommended g++ compiler version?
   We currently all use gcc 4.8 on the ubuntu distribution and and gcc 4.7 on Scientific Linux 6.
   Anyway, if you run on lxplus the correct compiler will always be used after running `source setup_slc6.sh` (while using a bash shell).
