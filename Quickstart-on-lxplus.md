@@ -1,3 +1,5 @@
+# WARNING: this page is outdated
+
 ##Quick start recipe
 
 **NOTE**: this quick start recipe details the procedure for compiling and running tkLayout revision 856 (on Google Code) or greater on **lxplus machines with 64-bit SLC6**.
