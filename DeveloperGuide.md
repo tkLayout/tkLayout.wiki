@@ -4,28 +4,28 @@ There is little documentation for the moment, but you can have a look at the [do
 
 --Interface diagram
 
-![http://tkgeometry.googlecode.com/svn/wiki/img/interface.png](http://tkgeometry.googlecode.com/svn/wiki/img/interface.png)
+[[images/objects-hierarchy-interface.png]]
 
 ##Containers
 
 --Container diagram
 
-![http://tkgeometry.googlecode.com/svn/wiki/img/containers.png](http://tkgeometry.googlecode.com/svn/wiki/img/containers.png)
+[[images/objects-hierarchy-containers.png]]
 
 ##Input
 
 --Input diagram
 
-![http://tkgeometry.googlecode.com/svn/wiki/img/input.png](http://tkgeometry.googlecode.com/svn/wiki/img/input.png)
+[[images/objects-hierarchy-input.png]]
 
 ##Algorithms
 
 --Algorithm diagram
 
-![http://tkgeometry.googlecode.com/svn/wiki/img/algorithms.png](http://tkgeometry.googlecode.com/svn/wiki/img/algorithms.png)
+[[images/objects-hierarchy-algorithms.png]]
 
 ##Output
 
 -- Output diagram
 
-![http://tkgeometry.googlecode.com/svn/wiki/img/output.png](http://tkgeometry.googlecode.com/svn/wiki/img/output.png)
+[[images/objects-hierarchy-output.png]]
