@@ -1,7 +1,7 @@
 The workflow is as follows:  
 1) generate XML files in tkLayout with an option "--xml".  
 2) copy the files into the corresponding directories in CMSSW.  
----- If you are not sure where to put your XMLs, try the following script. Specify your configuration file at <YOUR_CONF_WITHOUT_DOT_PY> e.g. step2_DIGI_L1_L1TrackTrigger_DIGI2RAW (Note that you don't need ".py"). Run it as a python script.  
+---- If you are not sure where to put your XMLs, try the following script. Specify your configuration file at \<YOUR_CONF_WITHOUT_DOT_PY\>, e.g. step2_DIGI_L1_L1TrackTrigger_DIGI2RAW (Note that you don't need ".py"). Run it as a python script.  
 
     #! /usr/bin/env python
     # This script expands your configuration with dumpPython() and
