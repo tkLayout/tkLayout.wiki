@@ -1,5 +1,8 @@
+Users manual:
 * [[Installation guide|Installation-guide]] to get started
 * Description of [[Configuration-files]]
+* Layout analysis options are described by running `tkLayout --help`
+* [[Exporting a layout to CMSSW|Export-tkLayout-geometry-to-CMSSW]]
 * [[Frequently Asked Questions|FAQ]] page if you have some doubts :-)
 * [Nightly re-computing of all layouts in the repository (master branch)](http://cms-tklayout.web.cern.ch/cms-tklayout/layouts/repository-git-master/)
 * [Nightly re-computing of all layouts in the repository (dev branch)](http://cms-tklayout.web.cern.ch/cms-tklayout/layouts/repository-git-dev/)
