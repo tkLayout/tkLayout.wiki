@@ -64,3 +64,7 @@ Remark:
 Currently the pixel geometry is just copied from an old configuration (3 pixel discs). To add pixel discs e.g. Pixel10D configuration, you have to add them by hand.
 This is necessary for the files that include pixel information (trackerStructureTopology.xml, trackersens.xml, trackerRecoMaterial.xml, trackerProdCuts.xml).
 This will be unnecessary in near future.  
+
+### If you change the modules
+       ERROR: DDD sensitive detectors do not match Geant4 ones.
+...
