@@ -11,7 +11,7 @@ This is necessary for the files that include pixel information (trackerStructure
 
     ssh lxplus  
     cmsrel CMSSW_6_2_0_SLHC25  
-    cd CMSSW_6_2_SLHCDEV_X_2015-04-09-2300/src  
+    cd CMSSW_6_2_0_SLHC25/src  
     cmsenv  
     git cms-addpkg Geometry/TrackerNumberingBuilder  
     git cms-addpkg Geometry/TrackerGeometryBuilder  
