@@ -2,7 +2,7 @@ The workflow is as follows:
 
 **1) Generate XML files in tkLayout with an option "--xml"** 
 
-**1 bis) Plug to 10-disk Pixel. This is now unnecessary**  
+**1 bis) Plug to 10-disk Pixel. This is now unnecessary !**  
 
 Currently the pixel geometry is just copied from an old configuration (3 pixel discs). To add pixel discs, e.g. Pixel10D configuration, you have to add them by hand.  
 This is necessary for the files that include pixel information (trackerStructureTopology.xml, trackersens.xml, trackerRecoMaterial.xml, trackerProdCuts.xml).  
