@@ -21,11 +21,10 @@ This is necessary for the files that include pixel information (trackerStructure
     git cms-addpkg Geometry/TrackerSimData  
     git cms-addpkg Configuration/Geometry  
     scram b -j8  
-    scram b python
 
 **3) Copy the xml files into the corresponding directories in CMSSW**  
   
----- If you are not sure where to put your XMLs, try the following script.  
+---- If you are not sure where to put your XMLs, try the following script in src/YOUR_CONF.  
 Specify your configuration file at \<YOUR_CONF_WITHOUT_DOT_PY\>, e.g. step2_DIGI_L1_L1TrackTrigger_DIGI2RAW (note that you don't need ".py"). Run it as a python script.  
 
     #! /usr/bin/env python
@@ -86,17 +85,23 @@ Output example:
     Put your trackerProdCuts.xml into Geometry/TrackerSimData/data/PhaseII/Pixel10D/
 
 
-**4) If you changed the modules**  (thanks to Gaelle for the following instructions, just copied here)  
+**4) If you changed the modules** (! Here is assumed that the xml you want are already incorporated !)  
 
-This is to cure this kind of message :
+Thanks to Gaëlle for the following instructions, just copied here.  
+
+This is to avoid this kind of error :
 
     %MSG-e TrackerSimInfoNumbering:  OscarProducer:g4SimHits  01-Jun-2015 15:46:15 CEST Run: 1 Event: 1  
      ERROR: DDD sensitive detectors do not match Geant4 ones.  
     %MSG
 
-It is also useful to avoid Lorentz angle errors at step 3.
+It is also useful to avoid Lorentz angle errors at step 3 :
+  
+    %MSG-e SiPixelLorentzAngle:  PixelTrackProducer:pixelTracks  03-Jun-2015 15:49:38 CEST Run: 1 Event: 1  
+    SiPixelLorentzAngle for DetID 346879056 is not stored  
+    %MSG
 
-! Here is assumed that the new xml are incorporated !
+a)  
 
     cd CMSSW_6_2_0_SLHC25/src  
     cmsenv  
@@ -104,7 +109,8 @@ It is also useful to avoid Lorentz angle errors at step 3.
     scramv1 b -j 8  
   
     cd SLHCUpgradeSimulations/Geometry/test  
---> edit the file writeFile_phase2BE5D_cfg.py and change the line :  
+
+b) Edit the file writeFile_phase2BE5D_cfg.py and change the line :  
 
     process.load('Configuration.Geometry.GeometryExtendedPhase2TkBE5D_cff')  
 by :  
@@ -116,7 +122,7 @@ save and do :
     cmsRun writeFile_phase2BE5D_cfg.py  
 (it will take ~1 minute)  
   
---> once done , do ls -trl , you will find the txt file which does contain the list of detids of your geometry :  
+c) Once done , do ls -trl , you will find the txt file which does contain the list of detids of your geometry :  
 
     PixelSkimmedGeometry_phase2BE5D.txt  
   
@@ -124,7 +130,7 @@ without any xml change, this file should be strictly the same as :
 
     CMSSW_6_2_0_SLHC25/src/SLHCUpgradeSimulations/Geometry/data/PhaseII/Pixel10D/PixelSkimmedGeometry.txt  
   
-If you notice a diff, then you should replace it with the new one :  
+If you notice a diff, then replace it with the new one :  
 
     cp PixelSkimmedGeometry_phase2BE5D.txt   ../data/PhaseII/Pixel10D/PixelSkimmedGeometry.txt  
   
