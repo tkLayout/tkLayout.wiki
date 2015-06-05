@@ -2,10 +2,11 @@ The workflow is as follows:
 
 **1) Generate XML files in tkLayout with an option "--xml"** 
 
-**1 bis) Plug to 10-disk Pixel. This will be unnecessary in near future !**  
+**1 bis) Plug to 10-disk Pixel. This is now unnecessary**  
 
 Currently the pixel geometry is just copied from an old configuration (3 pixel discs). To add pixel discs, e.g. Pixel10D configuration, you have to add them by hand.  
 This is necessary for the files that include pixel information (trackerStructureTopology.xml, trackersens.xml, trackerRecoMaterial.xml, trackerProdCuts.xml).
+This will soon be unnecessary.
   
 **2) Getting started with cmssw : example with CMSSW_6_2_0_SLHC25** (more info : see http://cms-sw.github.io/faq.html)
 
