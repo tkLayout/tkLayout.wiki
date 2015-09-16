@@ -1,4 +1,5 @@
-General reference on Fireworks can be found at https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookFireworks 
+General reference on Fireworks can be found at https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookFireworks .
+
 We will work on CMSSW_6_2_SLHCDEV_X branch.
 The workflow is as follows:  
  
