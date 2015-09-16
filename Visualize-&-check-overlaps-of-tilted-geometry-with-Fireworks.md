@@ -1,26 +1,15 @@
 The workflow is as follows:  
+ 
+**1) Getting started
 
-**1) Generate XML files in tkLayout with an option "--xml"** 
-
-**1 bis) Plug to 10-disk Pixel. This is now unnecessary !**  
-
-Currently the pixel geometry is just copied from an old configuration (3 pixel discs). To add pixel discs, e.g. Pixel10D configuration, you have to add them by hand.  
-This is necessary for the files that include pixel information (trackerStructureTopology.xml, trackersens.xml, trackerRecoMaterial.xml, trackerProdCuts.xml).  
-  
-**2) Getting started with cmssw : example with CMSSW_6_2_0_SLHC25** (more info : see http://cms-sw.github.io/faq.html)
-
-    ssh lxplus  
-    cmsrel CMSSW_6_2_0_SLHC25  
-    cd CMSSW_6_2_0_SLHC25/src  
-    cmsenv  
-    git cms-addpkg Geometry/TrackerNumberingBuilder  
-    git cms-addpkg Geometry/TrackerGeometryBuilder  
-    git cms-addpkg Geometry/TrackerCommonData  
-    git cms-addpkg Geometry/CMSCommonData  
-    git cms-addpkg Geometry/TrackerRecoData  
-    git cms-addpkg Geometry/TrackerSimData  
-    git cms-addpkg Configuration/Geometry  
-    scram b -j8  
+    ssh lxplus
+    cmsrel CMSSW_6_2_SLHCDEV_X
+    cd CMSSW_6_2_SLHCDEV_X/src
+    cmsenv
+    git cms-addpkg Geometry/TrackerCommonData
+    git cms-addpkg Geometry/CMSCommonData
+    git cms-addpkg Fireworks/Geometry
+    scram b -j8
 
 **3) Copy the xml files into the corresponding directories in CMSSW**  
   
