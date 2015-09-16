@@ -29,7 +29,9 @@ xml files & paths can of course be modified at your convenience.
 
 Before running Fireworks, please of course edit
 
-    src/Fireworks/Geometry/python/cmsShowFF_displayGeom_cfg.py, replacing :
+    src/Fireworks/Geometry/python/cmsShowFF_displayGeom_cfg.py
+
+, replacing :
 
     process.load("Geometry.CMSCommonData.cmsIdealGeometryXML_cfi")
 
