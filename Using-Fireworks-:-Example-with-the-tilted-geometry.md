@@ -25,7 +25,7 @@ Paths to these xmls are mentioned in :
 xml files & paths can of course be modified at your convenience.
 
 
-**3) Copy the xml files into the corresponding directories in CMSSW**
+**3) Run Fireworks**
 
 Before running Fireworks, please of course edit
 
@@ -37,7 +37,7 @@ by :
     process.load("Geometry.CMSCommonData.cmsExtendedGeometryPhase2Baseline2015TiltedXML_cfi")
 
 Then :
-- to visualize the geometry :
+to visualize the geometry :
 
     cmsShowFF -c $CMSSW_RELEASE_BASE/src/Fireworks/Core/macros/simGeo.fwc Fireworks/Geometry/python/cmsShowFF_displayGeom_cfg.py
 
