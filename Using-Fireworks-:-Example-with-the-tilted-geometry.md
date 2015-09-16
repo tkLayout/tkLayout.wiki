@@ -39,6 +39,8 @@ by :
 
     process.load("Geometry.CMSCommonData.cmsExtendedGeometryPhase2Baseline2015TiltedXML_cfi")
 
+NB : If you want to work on another set of xml files, please of course edit this accordingly (see 2).
+
 Then :
 
 a) To visualize the geometry :
