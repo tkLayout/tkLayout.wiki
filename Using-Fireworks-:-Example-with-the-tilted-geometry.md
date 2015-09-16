@@ -12,6 +12,7 @@ The workflow is as follows:
     git cms-addpkg Fireworks/Geometry
     scram b -j8
 
+
 **2) NB : Where tilted geometry xml files are located**
 
 The set of xmls files from tkLayout for Baseline2015_tilted are located at :
@@ -23,15 +24,22 @@ Paths to these xmls are mentioned in :
 
 xml files & paths can of course be modified at your convenience.
 
+
 **3) Copy the xml files into the corresponding directories in CMSSW**
 
-Before running Fireworks, please of course edit src/Fireworks/Geometry/python/cmsShowFF_displayGeom_cfg.py, replacing :
+Before running Fireworks, please of course edit
+
+    src/Fireworks/Geometry/python/cmsShowFF_displayGeom_cfg.py, replacing :
+
     process.load("Geometry.CMSCommonData.cmsIdealGeometryXML_cfi")
 by :
+
     process.load("Geometry.CMSCommonData.cmsExtendedGeometryPhase2Baseline2015TiltedXML_cfi")
 
 Then :
 - to visualize the geometry :
+
     cmsShowFF -c $CMSSW_RELEASE_BASE/src/Fireworks/Core/macros/simGeo.fwc Fireworks/Geometry/python/cmsShowFF_displayGeom_cfg.py
 - to check for extrusions/overlaps :
+
     cmsShowFF -c $CMSSW_RELEASE_BASE/src/Fireworks/Core/macros/overlaps.fwc Fireworks/Geometry/python/cmsShowFF_displayGeom_cfg.py
