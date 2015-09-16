@@ -32,16 +32,17 @@ Before running Fireworks, please of course edit
     src/Fireworks/Geometry/python/cmsShowFF_displayGeom_cfg.py, replacing :
 
     process.load("Geometry.CMSCommonData.cmsIdealGeometryXML_cfi")
+
 by :
 
     process.load("Geometry.CMSCommonData.cmsExtendedGeometryPhase2Baseline2015TiltedXML_cfi")
 
 Then :
 
-a) to visualize the geometry :
+a) To visualize the geometry :
 
     cmsShowFF -c $CMSSW_RELEASE_BASE/src/Fireworks/Core/macros/simGeo.fwc Fireworks/Geometry/python/cmsShowFF_displayGeom_cfg.py
 
-b) to check for extrusions/overlaps :
+b) To check for extrusions/overlaps :
 
     cmsShowFF -c $CMSSW_RELEASE_BASE/src/Fireworks/Core/macros/overlaps.fwc Fireworks/Geometry/python/cmsShowFF_displayGeom_cfg.py
