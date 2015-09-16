@@ -37,10 +37,10 @@ by :
     process.load("Geometry.CMSCommonData.cmsExtendedGeometryPhase2Baseline2015TiltedXML_cfi")
 
 Then :
-- to visualize the geometry :
+a) to visualize the geometry :
 
     cmsShowFF -c $CMSSW_RELEASE_BASE/src/Fireworks/Core/macros/simGeo.fwc Fireworks/Geometry/python/cmsShowFF_displayGeom_cfg.py
 
-- to check for extrusions/overlaps :
+b) to check for extrusions/overlaps :
 
     cmsShowFF -c $CMSSW_RELEASE_BASE/src/Fireworks/Core/macros/overlaps.fwc Fireworks/Geometry/python/cmsShowFF_displayGeom_cfg.py
