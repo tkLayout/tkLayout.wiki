@@ -14,9 +14,11 @@ The workflow is as follows:
 
 **2) NB : Where tilted geometry xml files are located**
 
-The set of xmls files from tkLayout for Baseline2015_tilted are located at : 
+The set of xmls files from tkLayout for Baseline2015_tilted are located at :
+
     src/Geometry/TrackerCommonData/data/PhaseII/Baseline2015_tilted
 Paths to these xmls are mentioned in :
+
     src/Geometry/CMSCommonData/python/cmsExtendedGeometryPhase2Baseline2015TiltedXML_cfi.py
 
 xml files & paths can of course be modified at your convenience.
