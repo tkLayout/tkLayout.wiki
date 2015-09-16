@@ -33,7 +33,7 @@ Before running Fireworks, please of course edit
 
     src/Fireworks/Geometry/python/cmsShowFF_displayGeom_cfg.py
 
-in replacing :
+replacing :
 
     process.load("Geometry.CMSCommonData.cmsIdealGeometryXML_cfi")
 
