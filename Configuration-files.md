@@ -27,15 +27,15 @@ For example:
 
 ```
 plotColor 3
-Ring 1 { plotColor 1 } // Blue
-Layer 1 { plotColor 2 } // Red
+Ring 1 { plotColor 1 } // Ring 1 (any layer) should be Blue
+Layer 1 { plotColor 2 } // Layer 1 should be Red (apart from Ring one, which I said should be Blue)
 Layer 2 {
-  plotColor 5 // Brown
+  plotColor 5 // Layer 2 should be Red (apart from Ring one, which I said should be Blue)
   Ring 5 {
-    plotColor 6 // Cyan
+    plotColor 6 // Ring 5 of Layer 2 should be Brown (trumps over the generic Layer 2 color)
   }
 }
-Ring 5 { plotColor 1 } // Blue
+Ring 5 { plotColor 1 } // Ring 5 (any layer) should be Blue... but not for Layer 2, where the Ring color is specified in detail!
 ```
 Generates the following colour pattern:
 ![img000](https://cloud.githubusercontent.com/assets/584822/10394427/89b31318-6e97-11e5-9868-200e23a0fd94.png)
@@ -43,17 +43,17 @@ Generates the following colour pattern:
 In case the very same parameter is assigned twice, the latest counts, as in the following example:
 ```
 plotColor 3
-Ring 1 { plotColor 1 } // Blue
-Layer 1 { plotColor 2 } // Red
+Ring 1 { plotColor 1 } // Ring 1 (any layer) should be Blue
+Layer 1 { plotColor 2 } // Layer 1 should be Red (apart from Ring one, which I said should be Blue)
 Layer 2 {
-  plotColor 5 // Brown
+  plotColor 5 // Layer 2 should be Red (apart from Ring one, which I said should be Blue)
   Ring 5 {
-    plotColor 6 // Cyan
+    plotColor 6 // Ring 5 of Layer 2 should be Brown (trumps over the generic Layer 2 color)
   }
 }
-Ring 5 { plotColor 1 } // Blue
-Ring 7 { plotColor 1 } // Blue
-Ring 7 { plotColor 5 } // On a second though: Brown
+Ring 5 { plotColor 1 } // Ring 5 (any layer) should be Blue... but not for Layer 2, where the Ring color is specified in detail!
+Ring 7 { plotColor 1 } // Ring 7 (any layer) should be Blue
+Ring 7 { plotColor 5 } // ... hold on: I changed my mind: Ring 7 (any layer) should be Brown
 ```
 Which generates the following colour pattern:
 ![img000](https://cloud.githubusercontent.com/assets/584822/10394647/da27bf28-6e98-11e5-8dc2-683914794751.png)
