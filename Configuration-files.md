@@ -17,6 +17,64 @@ A few configuration files which are not supposed to be modified by the users are
 
 When analyzing a given layout, tkLayout runs on a single configuration file describing the geometry and the material model. This in turn can (and often does) include other configuration files with the `@include` and `@includestd` directives. The first one will include configuration files with the relative path from the original including file and the latter one will look for configuration files in $TKG_STANDARDDIRECTORY/config/stdinclude as defined by the TKGEOMETRYRC file
 
+## Property inheritance
+Properties are inherited from a larger container into a smaller one.
+In general the more specific information overrides the less specific one. Only when the same exact parameter is specified twice, then the latest definition trumps over the earliest one.
+
+There are cases where the inheritance pattern might not be obvious. One example of this is when the parameters for a given Ring are assigned to a Tracker section (for example an Endcap) *and also* to a given Disk and a specific Ring in a Disk.
+
+For example:
+
+```
+plotColor 3
+Ring 1 { plotColor 1 } // Blue
+Layer 1 { plotColor 2 } // Red
+Layer 2 {
+  plotColor 5 // Brown
+  Ring 5 {
+    plotColor 6 // Cyan
+  }
+}
+Ring 5 { plotColor 1 } // Blue
+```
+Generates the following colour pattern:
+![img000](https://cloud.githubusercontent.com/assets/584822/10394427/89b31318-6e97-11e5-9868-200e23a0fd94.png)
+
+In case the very same parameter is assigned twice, the latest counts, as in the following example:
+```
+plotColor 3
+Ring 1 { plotColor 1 } // Blue
+Layer 1 { plotColor 2 } // Red
+Layer 2 {
+  plotColor 5 // Brown
+  Ring 5 {
+    plotColor 6 // Cyan
+  }
+}
+Ring 5 { plotColor 1 } // Blue
+Ring 7 { plotColor 1 } // Blue
+Ring 7 { plotColor 5 } // On a second though: Brown
+```
+Which generates the following colour pattern:
+![img000](https://cloud.githubusercontent.com/assets/584822/10394647/da27bf28-6e98-11e5-8dc2-683914794751.png)
+
+A similar code for the end-cap produces the same result:
+```
+plotColor 3
+Ring 1 { plotColor 1 }
+Disk 1 { plotColor 2 }
+Disk 2 {
+  plotColor 5
+  Ring 5 {
+          plotColor 6
+  }
+}
+Ring 5 { plotColor 1 }
+Ring 7 { plotColor 1 }
+Ring 7 { plotColor 5 }
+```
+![img000](https://cloud.githubusercontent.com/assets/584822/10394753/72bd9b54-6e99-11e5-9785-0dd19356fae5.png)
+
 # Layout file options
 This page details the options that can be specified in a layout configuration file.
 ##1. Overview
