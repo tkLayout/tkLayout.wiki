@@ -105,19 +105,21 @@ Example definition:
  
     SimParms {
        numMinBiasEvents 140 // the number of minimum bias events to run with
-       bunchSpacingNs 25 // the bunch spacing in ns. Used
-       zErrorCollider 70 // see below
-       // parameters used by the power analysis
-       numInvFemtobarns 3000 // number of fb-1 used to scale the fluence map
-       operatingTemp -20 // detector operating temp (°C)
-       referenceTemp 20 // reference temp (°C) at which the alpha parameter is calculated
+       bunchSpacingNs 25    // the bunch spacing in ns. Used
+       zErrorCollider 70    // see below
+       
+       // Parameters used by the power analysis
+       numInvFemtobarns 3000      // number of fb-1 used to scale the fluence map
+       operatingTemp -20          // detector operating temp (°C)
+       referenceTemp 20           // reference temp (°C) at which the alpha parameter is calculated
        chargeDepletionVoltage 600 // charge depletion voltage (V)
-       alphaParam 5.3e-17 // alpha parameter for power after irradiation
-       // parameters used by the trigger processors analysis
+       alphaParam 5.3e-17         // alpha parameter for power after irradiation
+       
+       // Parameters used by the trigger processors analysis
        numTriggerTowersEta 6 // no. of trigger processors in eta
        numTriggerTowersPhi 8 // no. of trigger processors in phi
-       triggerPtCut 2 // min pT used for triggering (affects the size of the overlap areas in phi)
-       triggerEtaCut 2.2// max |eta| used for triggering
+       triggerPtCut 2        // min pT used for triggering (affects the size of the overlap areas in phi)
+       triggerEtaCut 2.2     // max |eta| used for triggering
     }
 Particularly important is the property `zErrorCollider` which specifies the sigma of the gaussian distribution of the Z coordinate of primary vertices (simulating the beam spot smear). When analyzing the coverage of a layout, tkLayout fires a number of tracks across eta and phi and determines their origin with a random gaussian distribution with sigma equal to zErrorCollider.
 Note: only one `SimParms` block can normally be specified. In case more than one is found, their properties are <u>aggregated</u>.
