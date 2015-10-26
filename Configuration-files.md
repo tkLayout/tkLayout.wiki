@@ -135,8 +135,8 @@ Relevant property: `containsOnly` when present, this property causes only the ba
 
 **General tracker parameters:**
 
-* **bigDelta** - ladder with respect to ladder shift in _R-Phi_.
-* **smallDelta** - module with respect to module shift in _Z_ direction, defined for a given ladder.
+* **bigDelta** - rod (ladder) +-shift in _R-Phi_ with respect to layer position.
+* **smallDelta** - module +-shift in _Z_ direction (defined for a given rod (ladder)) with respect to rod position.
 * **bigParity** - start building rods (ladders) with _+bigDelta_ or _-bigDelta_, i.e. with parity equal to + or -, respectively.
 * **smallParity** - start building modules with _+smallDelta_ or _-smallDelta_, i.e. with partiy equal to + or -, respectively.
 
