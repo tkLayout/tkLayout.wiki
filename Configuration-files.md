@@ -142,20 +142,40 @@ Relevant property: `containsOnly` when present, this property causes only the ba
 
 ## 3\. Inner blocks
 ### 3.1 Barrel
-A Barrel can only be defined inside a Tracker block.
+Barrel section is denoted by a term ''Barrel'' and its unique name. Section starts, ends with {}. The Barrel section can only be defined inside a Tracker block.
 Example definition:
  
     Barrel myBarrel {
        innerRadius 200 // inner radius of the barrel (mm)
-       outerRadius 500// outer radius of the barrel (mm)
-       numLayers 3 // no. of Layers to create
-       sameRods true // Default is false, see below
+       outerRadius 500 // outer radius of the barrel (mm)
+       numLayers 3     // no. of Layers to create
+       sameRods true   // Default is false, see below
        Layer 1 {…}
        Layer 2 {…}
        Layer 3 {…}
     }
-When this property is set to true it causes the layers to be identical (i.e. with identical rods). In this case, modules are placed on the rods considering the worst case radii (i.e. alternating inner and outerRadius, instead of the actual layer placement radius), to guarantee all the layers to be hermetic to regardless of their final placement.
-[...]
+
+The barrel layers are positioned at an average _radius_, where the radius is calculated based on various input parameters and optimization procedure to provide a full detector hermeticity. Each layer consists of individual rods (ladders), each rod then of several modules. Individual modules are positioned at _radius= Radius +- bigDelta_ (rod) _+- smallDelta_ (module) _+- dsDistance/2_ (if a module consists of 2 sensors, the module is called then a stub). The radii of innermost and outermost layers are implicitly fixed, but can be released if needed. (The space for a detector is constrained by other detectors, e.g. calorimeter etc.) Layers in-between these two innermost and outermost layers are positioned at radii given by an optimization algorithm. First, the layers are positioned equidistantly and then, one of the following algorithms is applied: **F** (fixed), **A** (auto), **E** (expand) or **S** (shrink). **F** stands for the positioning at a user-defined radii, i.e. fixed radii. **E** stands for an expansion, i.e. optimal radius is bigger then the current one and detectors are positioned to an expanded radius. **S** stands for shrinking, i.e. optimal position is lower then the current one and detectors are positioned to a shrunk radius. **A** stands for an automatic mode, i.e. the closer configuration is chosen, either **E** or **S**. That's the implicit build mode. In addition, modules are positioned such as all lines (at various _eta_) going from the primary vertex (defined _+-zError_) are always passing through layer modules. The positioning algorithm starts at Z=0 and takes then into consideration the extreme cases, taking into account all parameters: _bigDelta_, _smallDelta_, _zError_, _z/phiOverlap_, see further ...
+
+Each layer is built in _+Z_ direction and then in _-Z_ direction. The first module can be either centered at _Z=0_ or it's edge can be centered at _Z=0_. The number of modules is then either the number on _+Z_ side +1 with respect to _-Z_ side or the numbers are equal, respectively. As the dimensions of modules are fixed by design, it happens that the last module (or even several last modules) might cross the maximum allowed distance in _Z_. To solve this issue all modules crossing this border as whole pieces are cut away (if parameter **allowCompressionCuts** is not set to false) and then, the compression algorithm is used. The difference between actual and allowed maximum _Z_ distance is expressed relatively to the allowed distance, and each module is shifted then by this ratio multiplied by its current position. To influence the building procedure, one might either set the number of modules or a maximum _Z_ distance. From engineering point of you, one might want to have the same type of rods in all layers. Then, when building the rods and simultaneously a requirement on covering the hermeticity is a need, one uses the optimal module position obtained from the innermost layer for modules built at _-smallDelta_ position and the module position obtained from the outermost layer for modules built at _+smallDelta_. Saying long story short, the extreme cases are always calculated and applied to be sure that hermeticity is conserved.
+
+* **startZMode** - start building rod (ladder) modules at _Z=0_ by positioning module.
+  - _modulecenter_ -   module centre at _Z=0_.
+  - _moduleedge_ - module edge at _Z=0_.
+* **barrelRotation** - start rod (ladder) positioning in _R-Phi_ at _Phi=barrelRotation_ [rad].
+* **innerRadiusFixed** - innermost radius fixed (implicitly true), each module is positioned at radius equal to optimal radius _+-bigDelta+-smallDelta+-(dsDistance/2)_.
+* **outerRadiusFixed** - outermost radius fixed (implicitly true), each module is positioned at radius equal to optimal radius _+-bigDelta+-smallDelta+-(dsDistance/2)_.
+* **radiusMode** - _fixed_ (F), _auto_ (A), _enlarge_ (E), _shrink_ (S).
+* **zOverlap** - required minimal module overlap in _Z_ direction [mm].
+* **phiOverlap** - required minimal module overlap in _R-Phi_ [mm].
+* **phiSegments** - required symmetry in _R-Phi_, e.g. 2 represents 180/180degs symmetry in _Phi_ angle, 4 represents 90/90/90/90degs symmetry.
+* **numModule** - defines the number of modules in a half-rod (half-ladder). Either number of modules or maximum _Z_ distance can be specified.
+* **maxZ** - defines maximum length in _+Z_ direction. Either number of modules or maximum _Z_ distance can be specified.
+* **sameRods** - use the same rods (ladders) in all barrel layers? Implicitly being false.
+* **compressed** - use a compressing algorithm to fit modules to _maxZ_ distance (avoid cutting modules at the edge). Implicitly being true.
+* **forbiddenRange** - range in _Z_, e.g. 91-95 (91-95 mm), which represents a forbidden range in-between individual modules in _Z_ (necessary from engineering point of view). It can be positive or negative and the reason is e.g. to avoid that screw holes will be crossing each other etc.
+
+**Comment:** The geometry layout plots show module projections, where each module is represented by a line (drawn using two module corners' coordinates, i.e. with radius equal to the edge of module, not the centre of the module). To cross-check module central positions, see **csv** data file (Geometry files) in web output **Info** section.
 
 # The Global Material List (mattab.list)
 
