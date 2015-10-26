@@ -132,6 +132,14 @@ Example definition:
     }
 **Barrel** and **Endcap** are inner blocks defining barrel and endcap sections. Note that while more than one Barrel block can appear in the same tracker, **only one ** endcap block is supported at the moment (this will be changed in a future release).
 Relevant property: `containsOnly` when present, this property causes only the barrel and endcap blocks specified to be created, ignoring all other barrel/endcap declarations. This property is useful to quickly exclude one or more blocks, for debugging or selective analysis.
+
+**General tracker parameters:**
+
+* **bigDelta** - ladder with respect to ladder shift in _R-Phi_.
+* **smallDelta** - module with respect to module shift in _Z_ direction, defined for a given ladder.
+* **bigParity** - start building rods (ladders) with _+bigDelta_ or _-bigDelta_, i.e. with parity equal to + or -, respectively.
+* **smallParity** - start building modules with _+smallDelta_ or _-smallDelta_, i.e. with partiy equal to + or -, respectively.
+
 ## 3\. Inner blocks
 ### 3.1 Barrel
 A Barrel can only be defined inside a Tracker block.
