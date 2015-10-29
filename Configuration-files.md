@@ -1,4 +1,23 @@
-# Overview
+# Contents
+
+* [General](#general)
+  - [Property inheritance](#property-inheritance)
+* [Layout file options](#layout-file-options)
+  - [Overview](#1-overview)
+  - [Top-level blocks](#2-top-level-blocks)
+    * [Simulation parameters](#21-simparms)
+    * [Tracker](#22-tracker)
+  - [Tracker blocks](#3-tracker-blocks)
+    * [Barrel tracker](#31-barrel)
+    * [End-cap tracker](#32-end-cap)
+  - [Modules description](#4-modules-description) 
+  - [Services description](#5-services-description)
+* [Material description](#material-description)
+  - [Global material list](#1-the-global-material-list-mattablist)
+* [Other](#other)
+  - [Irradiation map](#1-map-of-total-radiation-irradiationmap)
+
+# General
 The main configuration file of tkLayout is usually left unchanged after the initial setup. The default path of this configuration file is $HOME/.tkgeometryrc, but another file will be loaded if the environment variable TKGEOMETRYRC is set. Here is a typical definition of the config file (which has a bash-like syntax).
 
      TKG_LAYOUTDIRECTORY="/home/user/www/layouts"
@@ -142,7 +161,7 @@ Relevant property: `containsOnly` when present, this property causes only the ba
 * **bigParity** - start building rods (ladders) with _+bigDelta_ or _-bigDelta_, i.e. with parity equal to + or -, respectively.
 * **smallParity** - start building modules with _+smallDelta_ or _-smallDelta_, i.e. with partiy equal to + or -, respectively.
 
-## 3\. Inner blocks
+## 3\. Tracker blocks
 ### 3.1 Barrel
 Barrel section is denoted by a term ''Barrel'' and its unique name. Section starts, ends with {}. The Barrel section can only be defined inside a Tracker block.
 Example definition:
@@ -183,7 +202,11 @@ As the dimensions of modules are fixed by design, it happens that the last modul
 
 **Comment:** The geometry layout plots show module projections, where each module is represented by a line (drawn using two module corners' coordinates, i.e. with radius equal to the edge of module, not the centre of the module). To cross-check module central positions, see **csv** data file (Geometry files) in web output **Info** section.
 
-# The Global Material List (mattab.list)
+### 3.2 End-cap
+
+# Material description
+
+## 1. The Global Material List (mattab.list)
 
 The global material list in _mattab.list_ contains one entry for each available material with some of its properties, namely _density_, _radiation length_ and _interaction length_. The name of this file _must not be changed_, but the user may add materials as needed. This is actually pretty likely, since every material used in a custom material configuration file _must_ also be listed here. The simple reason for this is that the only overlap between the two files are the material tags (which must match in order to cross-reference between the two). The rest of the information is not duplicated anywhere - but all of it is needed by the application.
 
@@ -197,5 +220,6 @@ SenSi 2.33 21.82 108.4
 
 The units are always the same, so they don't need to be written explicitly. They are **g/cm<sup>3</sup>** for the density and **g/cm<sup>2</sup>** for radiation and interaction length. The application converts back and forth between them and those in the material configuration file automatically.
 
-# Map of total radiation (irradiation*.map)
+# Other
+## 1. Map of total radiation (irradiation*.map)
 t.b.d. (obtained from output of the `[CMS FLUKA online tool](https://cms-project-fluka-flux-map.web.cern.ch/cms-project-fluka-flux-map/)` 
