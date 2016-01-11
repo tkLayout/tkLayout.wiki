@@ -604,20 +604,32 @@ Apart from this exception, all type declarations are independent of each other. 
 
 On the other hand, a type that is declared in the materials file and not used in the settings file has no consequences at all. It (and its material list) will be parsed and made available to the application, but not used any further.
 
+
 **numStripsAcross**: The number of strips across a default module of that type. This is used internally to scale the some of the material amounts in this file to that of the real module resolutions. So you're not indicating that all modules of this type have this many strips across (that happens in the settings file), but _how much material goes into a module of this default resolution_. 
+
 _Must be a multiple of **128**, should be a multiple of **256**._
+
 If numStripsAcross is specified in the cfg file by the user, then pitchEstimate is calculated internally with : pitchEstimate = width / numStripsAcross.
 
+
 **pitchEstimate**: An estimate of the pitch (local X axis) for a default module of that type.
+
 If pitchEstimate is specified in the cfg file by the user, then numStripsAcross is calculated internally as the closest integer to the double : width / pitchEstimate. 
+
 pitchEstimate is then updated accordingly.
 
+
 **numSegments**: The number of segments along a default module of that type. This is used internally to scale the some of the material amounts in this file to that of the real module resolutions. So once again, you're not indicating that all modules of this type have this many segments along (that also happens in the settings file), but _how much material goes into a module of this default resolution_. 
+
 Can be _any number greater than **0**._
+
 If numSegments is specified, then stripLengthEstimate is calculated internally with : stripLengthEstimate = length / numSegments.
 
+
 **stripLengthEstimate**: An estimate of the strip length (local Y axis) for a default module of that type.
+
 If stripLengthEstimate is specified in the cfg file by the user, then numSegments is calculated internally as the closest integer to the double : length / stripLengthEstimate. 
+
 stripLengthEstimate is then updated accordingly.
 
 
