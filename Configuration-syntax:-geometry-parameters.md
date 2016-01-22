@@ -687,11 +687,9 @@ Please note that if no value nor any parameter is specified in the cfg file, nom
 
 #### Parameterized resolutionLocalX or Y
 
-The set of parameters for resolutionLocalX or Y sepcified in the cfg file is read. Parametrization used is from [1] and mentioned below.
+The set of parameters for resolutionLocalX or Y sepcified in the cfg file is read. 
 
 _Example : @includestd CMS_Phase2/Pixel/Resolutions/Barrel_100x100_
-
-    [1] Parametrization of the spatial resolution of the reconstructed hits in the Inner Pixel for HL-LHC studies, E. Migliore and M. Musich, 2015/09/18
 
 Sets of parameters are available for the following module types :
 
@@ -702,6 +700,8 @@ Sets of parameters are available for the following module types :
 - Large Rectangular (50 um x 200 um)
 
 - Large Square      (100 um x 100 um)
+
+Parametrization used is from [1] and mentioned below.
 
 **Barrel PXB :**
 
@@ -729,6 +729,8 @@ Model for resolution on local Y coordinate (endcap modules):
 
     resolutionLocalYEndcap = resolutionLocalYBarrelParam0 + resolutionLocalYBarrelParam1 * abs(cos(beta))
 With alpha and beta the reference notation angles for a track hitting a pixel module mentioned in [1].
+
+    [1] Parametrization of the spatial resolution of the reconstructed hits in the Inner Pixel for HL-LHC studies, E. Migliore and M. Musich, 2015/09/18
 
 ---
 
