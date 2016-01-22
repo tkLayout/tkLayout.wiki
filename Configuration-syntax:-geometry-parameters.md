@@ -676,15 +676,20 @@ Resolution on pixel modules local coordinates X and Y are either nominal values,
 #### Nominal resolutionLocalX or Y
 
 Values for resolutionLocalX or Y are read from the cfg file.
-Example : nominalResolutionLocalX 0.010
+
+_Example : nominalResolutionLocalX 0.010_
+
 Please note that if no value nor any parameter is specified in the cfg file, a nominal resolutionLocalX or Y is calculated using the following formulae :
 
     nominalResolutionLocalX = RMS over sensors of (meanWidth / (numStripsAcross * sqrt(12)))
     nominalResolutionLocalY = RMS over sensors of (length / (maxSegments * sqrt(12)))
 
 
-#### Parameterized resolutionLocalX or Y : Please specify the set of parameters for resolutionLocalX or Y in this file. Models used are from [1] and mentioned below.
-Example : @includestd CMS_Phase2/Pixel/Resolutions/Barrel_100x100
+#### Parameterized resolutionLocalX or Y
+
+The set of parameters for resolutionLocalX or Y sepcified in the cfg file is read. Models used are from [1] and mentioned below.
+
+_Example : @includestd CMS_Phase2/Pixel/Resolutions/Barrel_100x100_
 
     [1] Parametrization of the spatial resolution of the reconstructed hits in the Inner Pixel for HL-LHC studies, E. Migliore and M. Musich, 2015/09/18
 
@@ -697,6 +702,7 @@ LS : Large Square      (100 um x 100 um)
 
 
 **Barrel PXB :**
+
 If parameters to calculate resolutionLocalXBarrel or resolutionLocalYBarrel are specified, the following models are used :
 Model for resolution on local X coordinate (barrel modules):
 
@@ -708,6 +714,7 @@ Model for resolution on local Y coordinate (barrel modules):
 With alpha and beta the reference notation angles for a track hitting a pixel module mentioned in [1].
 
 **Endcap PXE :**
+
 If parameters to calculate resolutionLocalXEndcap or resolutionLocalYEndcap are specified, the following models are used :
 Model for resolution on local X coordinate (endcap modules):
 
