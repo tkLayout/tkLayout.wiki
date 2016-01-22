@@ -672,8 +672,6 @@ _There is one **important exception** to this rule, however._ If the goal is to 
 
 Resolution on pixel modules local coordinates X and Y are either nominal values, either values calculated from a parametrization.
 
-Please note that resolutionLocalX and Y can be both nominal, both parametrized, or each of a kind.
-
 
 #### Nominal resolutionLocalX or Y
 
@@ -733,6 +731,8 @@ Model for resolution on local Y coordinate (endcap modules):
 With alpha and beta the reference notation angles for a track hitting a pixel module mentioned in [1].
 
     [1] Parametrization of the spatial resolution of the reconstructed hits in the Inner Pixel for HL-LHC studies, E. Migliore and M. Musich, 2015/09/18
+
+N.B.: Please note that resolutionLocalX and Y can be both nominal, both parametrized, or each of a kind.
 
 ---
 
