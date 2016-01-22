@@ -706,9 +706,11 @@ LS : Large Square      (100 um x 100 um)
 **Barrel PXB :**
 
 If parameters to calculate resolutionLocalXBarrel or resolutionLocalYBarrel are specified, the following models are used :
+
 Model for resolution on local X coordinate (barrel modules):
 
     resolutionLocalXBarrel = resolutionLocalXBarrelParam0 + resolutionLocalXBarrelParam1 * cos(alpha) + resolutionLocalXBarrelParam2 * cos(alpha)^2
+
 Model for resolution on local Y coordinate (barrel modules):
 
      resolutionLocalYBarrel = resolutionLocalYBarrelParam0 + resolutionLocalYBarrelParam1 * exp(-resolutionLocalYBarrelParam2 * abs(cos(beta))) * sin(resolutionLocalYBarrelParam3 * abs(cos(beta)) + resolutionLocalYBarrelParam4)
@@ -718,6 +720,7 @@ With alpha and beta the reference notation angles for a track hitting a pixel mo
 **Endcap PXE :**
 
 If parameters to calculate resolutionLocalXEndcap or resolutionLocalYEndcap are specified, the following models are used :
+
 Model for resolution on local X coordinate (endcap modules):
 
     resolutionLocalXEndcap = resolutionLocalXBarrelParam0 + resolutionLocalXBarrelParam1 * cos(alpha)
