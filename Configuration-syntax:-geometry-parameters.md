@@ -695,13 +695,13 @@ _Example : @includestd CMS_Phase2/Pixel/Resolutions/Barrel_100x100_
 
 Sets of parameters are available for the following module types :
 
-SR : Small Rectangular (25 um x 100 um)
+- Small Rectangular (25 um x 100 um)
 
-SS : Small Square      (50 um x 50 um)
+- Small Square      (50 um x 50 um)
 
-LR : Large Rectangular (50 um x 200 um)
+- Large Rectangular (50 um x 200 um)
 
-LS : Large Square      (100 um x 100 um)
+- Large Square      (100 um x 100 um)
 
 **Barrel PXB :**
 
