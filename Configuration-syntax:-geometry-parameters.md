@@ -672,6 +672,8 @@ _There is one **important exception** to this rule, however._ If the goal is to 
 
 Resolution on pixel modules local coordinates X and Y are either nominal values, either values calculated from a parametrization.
 
+Please note that resolutionLocalX and Y can be both nominal, both parametrized, or each of a kind.
+
 
 #### Nominal resolutionLocalX or Y
 
@@ -687,7 +689,7 @@ Please note that if no value nor any parameter is specified in the cfg file, nom
 
 #### Parameterized resolutionLocalX or Y
 
-The set of parameters for resolutionLocalX or Y sepcified in the cfg file is read. 
+The set of parameters for resolutionLocalX or Y is read from the cfg file. 
 
 _Example : @includestd CMS_Phase2/Pixel/Resolutions/Barrel_100x100_
 
@@ -701,7 +703,7 @@ Sets of parameters are available for the following module types :
 
 - Large Square      (100 um x 100 um)
 
-Parametrization used is from [1] and mentioned below.
+Models used are from [1].
 
 **Barrel PXB :**
 
