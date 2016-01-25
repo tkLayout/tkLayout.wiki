@@ -732,7 +732,7 @@ With alpha and beta the reference notation angles for a track hitting a pixel mo
 
     [1] Parametrization of the spatial resolution of the reconstructed hits in the Inner Pixel for HL-LHC studies, E. Migliore and M. Musich, 2015/09/18
 
-#### N.B.: 
+#### N.B.
 
 Please note that resolutionLocalX and Y can be both nominal, both parametrized, or each of a kind.
 
