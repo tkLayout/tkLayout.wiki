@@ -703,7 +703,7 @@ Sets of parameters are available for the following module types :
 
 Models used are from [1].
 
-* **Barrel PXB :**
+_**Barrel PXB :**_
 
 If parameters to calculate resolutionLocalXBarrel or resolutionLocalYBarrel are specified, the following models are used :
 
@@ -717,7 +717,7 @@ Model for resolution on local Y coordinate (barrel modules):
 
 With alpha and beta the reference notation angles for a track hitting a pixel module, as mentioned in [1].
 
-* **Endcap PXE :**
+_**Endcap PXE :**_
 
 If parameters to calculate resolutionLocalXEndcap or resolutionLocalYEndcap are specified, the following models are used :
 
