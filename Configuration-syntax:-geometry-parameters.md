@@ -715,7 +715,7 @@ Model for resolution on local Y coordinate (barrel modules):
 
      resolutionLocalYBarrel = resolutionLocalYBarrelParam0 + resolutionLocalYBarrelParam1 * exp(-resolutionLocalYBarrelParam2 * abs(cos(beta))) * sin(resolutionLocalYBarrelParam3 * abs(cos(beta)) + resolutionLocalYBarrelParam4)
 
-With alpha and beta the reference notation angles for a track hitting a pixel module mentioned in [1].
+With alpha and beta the reference notation angles for a track hitting a pixel module, as mentioned in [1].
 
 **Endcap PXE :**
 
@@ -728,9 +728,13 @@ Model for resolution on local X coordinate (endcap modules):
 Model for resolution on local Y coordinate (endcap modules):
 
     resolutionLocalYEndcap = resolutionLocalYBarrelParam0 + resolutionLocalYBarrelParam1 * abs(cos(beta))
-With alpha and beta the reference notation angles for a track hitting a pixel module mentioned in [1].
+With alpha and beta the reference notation angles for a track hitting a pixel module, as mentioned in [1].
+
+
 
     [1] Parametrization of the spatial resolution of the reconstructed hits in the Inner Pixel for HL-LHC studies, E. Migliore and M. Musich, 2015/09/18
+
+
 
 N.B.: Please note that resolutionLocalX and Y can be both nominal, both parametrized, or each of a kind.
 
