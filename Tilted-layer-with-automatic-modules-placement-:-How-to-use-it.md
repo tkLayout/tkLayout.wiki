@@ -70,7 +70,8 @@ Layer _layerNumber_ {
   * **isTiltedAuto** :
     * type : bool
     * meaning : will the tilted layer use an automatic modules placement ?  
-If **isTiltedAuto** is set to _false_, the placement of modules within a tilted layer is not automatic. In this case, positions and tilt angles values should be manually set in the csv file : tkLayout/geometries/CMS_Phase2/OuterTracker/Tilted/short_layeri.csv
+If **isTiltedAuto** is set to _false_, the placement of modules within a tilted layer is not automatic. If so, positions and tilt angles values should be manually set in the csv file : tkLayout/geometries/CMS_Phase2/OuterTracker/Tilted/short_layeri.csv  
+If **isTiltedAuto** is set to _true_, the placement of modules within a tilted layer is automatic.
     * mandatory : yes (if **isTilted** = _true_)
     * default value : _none_
 
