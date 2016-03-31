@@ -30,8 +30,7 @@ Layer _layername_ {
 
 ##### Parameters :
 
-  * isTilted
-    * type : bool
+  * isTilted * type : bool
     * meaning : is the layer tilted ?
     * mandatory : no
     * default value : false
