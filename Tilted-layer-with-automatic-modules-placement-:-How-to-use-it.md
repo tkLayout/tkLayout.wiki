@@ -1,5 +1,8 @@
 There is now the possibility, within tkLayout, to generate tilted layers whose modules are automatically placed. 
-On that purpose, several geometrical constraints can be defined as input (in the cfg files). After computation, the resulting geometry can be found on tkLayout website, on the geometry tab. The plots and table 'tilted layer with automatic placement : additional info' are notably of interest.
+
+On that purpose, several geometrical constraints can be defined as input (in the cfg files).
+
+After computation, the resulting geometry can be found on tkLayout website, on the geometry tab. The plots and table 'tilted layer with automatic placement : additional info' are notably of interest.
 
 For information on how to use the material configuration files see the [[corresponding User Manual section|Materials-configuration-syntax]]
 
