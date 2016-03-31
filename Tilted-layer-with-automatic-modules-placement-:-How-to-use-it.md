@@ -33,14 +33,14 @@ Layer _layername_ {
   * isTilted
     * type : bool
     * meaning : is the layer tilted ?
-    * should compulsory be set in cfg file : no
+    * mandatory : no
     * default value : false
 
   * isTiltedAuto
     * type : bool
-    * meaning : is the layer tilted ?
-    * should compulsory be set in cfg file : no
-    * default value : false
+    * meaning : will the tilted layer use an automatic modules placement ?
+    * mandatory : yes if isTilted=true
+    * default value : none
       
 In the elements you can access to the properties defined in the configuration file doing:
 ```
