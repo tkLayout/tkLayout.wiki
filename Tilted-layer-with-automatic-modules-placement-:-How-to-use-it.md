@@ -54,9 +54,9 @@ Layer _layername_ {
     * mandatory : yes (if isTilted = true and isTiltedAuto = true)
     * default value : none
 
-* numRods :
+  * numRods :
     * type : int
-    * meaning : number of modules in the tilted part of the tilted layer (for one rod)
+    * meaning : number of rods within the tilted layer
     * mandatory : yes (if isTilted = true and isTiltedAuto = true)
     * default value : none
       
