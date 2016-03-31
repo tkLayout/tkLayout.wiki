@@ -44,7 +44,19 @@ Layer _layername_ {
 
   * numModulesFlat :
     * type : int
-    * meaning : will the tilted layer use an automatic modules placement ?
+    * meaning : number of modules in the flat part of the tilted layer (for one rod)
+    * mandatory : yes (if isTilted = true and isTiltedAuto = true)
+    * default value : none
+
+  * numModulesTilted :
+    * type : int
+    * meaning : number of modules in the tilted part of the tilted layer (for one rod)
+    * mandatory : yes (if isTilted = true and isTiltedAuto = true)
+    * default value : none
+
+* numRods :
+    * type : int
+    * meaning : number of modules in the tilted part of the tilted layer (for one rod)
     * mandatory : yes (if isTilted = true and isTiltedAuto = true)
     * default value : none
       
