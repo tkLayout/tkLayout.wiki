@@ -30,31 +30,31 @@ Layer _layerNumber_ {
 
 ##### Parameters :
 
-  * **isTilted :**
+  * **isTilted** :
     * type : bool
     * meaning : is the layer tilted ?
     * mandatory : no
     * default value : false
 
-  * isTiltedAuto :
+  * **isTiltedAuto** :
     * type : bool
     * meaning : will the tilted layer use an automatic modules placement ?
     * mandatory : yes (if isTilted = true)
     * default value : none
 
-  * numModulesFlat :
+  * **numModulesFlat** :
     * type : int
     * meaning : number of Z+ modules in the flat part of the tilted layer, for one rod. This should include the central module.
     * mandatory : yes (if isTilted = true and isTiltedAuto = true)
     * default value : none
 
-  * numModulesTilted :
+  * **numModulesTilted** :
     * type : int
     * meaning : number of Z+ modules in the tilted part of the tilted layer, for one rod
     * mandatory : yes (if isTilted = true and isTiltedAuto = true)
     * default value : none
 
-  * numRods :
+  * **numRods** :
     * type : int
     * meaning : number of rods within the tilted layer
     * mandatory : yes (if isTilted = true and isTiltedAuto = true)
@@ -82,31 +82,31 @@ Ring _ringNumber_ {
 
 ##### Parameters :
 
-  * innerRadius :
+  * **innerRadius** :
     * type : double
     * meaning : radius of the centers of the modules located in the inner part of the ring
     * mandatory : yes (if isTilted = true and isTiltedAuto = true)
     * default value : none
 
-  * outerRadius :
+  * **outerRadius** :
     * type : double
     * meaning : radius of the centers of the modules located in the outer part of the ring
     * mandatory : yes (if isTilted = true and isTiltedAuto = true)
     * default value : none
 
-  * tiltAngle :
+  * **tiltAngle** :
     * type : double
     * meaning : tilt angle (same for all modules of the tilted ring)
     * mandatory : yes (if isTilted = true and isTiltedAuto = true)
     * default value : none
 
-  * theta_g :
+  * **theta_g** :
     * type : double
     * meaning : angle of the line joining the module centers of an inner module and an outer module
     * mandatory : yes (if isTilted = true and isTiltedAuto = true)
     * default value : none
 
-  * zOverlap :
+  * **zOverlap** :
     * type : double
     * meaning : overlap in Z, seen from the Z axis
     * mandatory : yes (if isTilted = true and isTiltedAuto = true)
@@ -123,4 +123,8 @@ These blocks' geometrical parameters are already described in https://github.com
 
 * **bigDelta** : bigDelta is only used for the _flat part_ of the tilted layer with automatic placement
 
-* **zOverlap** : zOverlap will be used for both _flat part_ and _tilted part_ of the tilted layer with automatic placement. zOverlap specifications deeper in the tree (at the Layer or Ring level for example) will override this value.
+* **zOverlap** : zOverlap will be used for both _flat part_ and _tilted part_ of the tilted layer with automatic placement. zOverlap specifications 'deeper' in the tree (at the Layer or Ring level for example) will override this value.
+
+* **phiOverlap** : phiOverlap should not be set for a tilted layer with automatic placement. Indeed, numRods is set in the cfg file for a tilted layer with automatic placement, and the resulting phiOverlap is calculated as output.
+
+* **smallParity** : smallParity value will not be taken into account for a tilted layer with automatic placement. Indeed, smallParity will be calculated so that the last module in the flat part is at -smallDelta.
