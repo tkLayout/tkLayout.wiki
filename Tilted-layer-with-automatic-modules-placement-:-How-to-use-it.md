@@ -2,30 +2,12 @@ There is now the possibility, within tkLayout, to generate tilted layers whose m
 On that purpose, several geometrical constraints can be defined as input, in the cfg files.  
 After computation, the resulting geometry can be found on tkLayout website, on the geometry tab. The plots and table 'tilted layer with automatic placement : additional info' are notably of interest.
 
-For information on how to use the material configuration files see the [[corresponding User Manual section|Materials-configuration-syntax]]
+The bool isTilted specifies whether a layer is tilted or not. By default, isTilted is false.  
+If isTilted is set to true, the layer is tilted. The user has to set a value to the bool isTiltedAuto, to define whether the tilted layer has an automatic modules placement or not.  
+If isTiltedAuto is set to false, the placement of modules within a tilted layer is not automatic. Positions and tilt angles values should be set in the csv file : tkLayout/geometries/CMS_Phase2/OuterTracker/Tilted/short_layeri.csv  
+If isTiltedAuto is set to true, the placement of modules within a tilted layer is automatic, and this new tkLayout feature is used.
 
-## Reaching the modules and MaterialObjects
-
-For reaching the modules is possible to define an online _Visitor_ class, for instance:
-```
-...
-  class ModuleVisitor : public GeometryVisitor {
-  public:
-    ModuleVisitor() {}
-    virtual ~ModuleVisitor() {}
-
-    void visit(DetectorModule& module) {
-      //do things with module
-      ...
-    }
-  };
-
-  ModuleVisitor visitor;
-  tracker.accept(visitor);
-...
-```
-
-Now you can access to the materials in two different ways.
+Below is a summary of all the parameters that have to be specified for an automatic tilted layer. Is explained here their geometrical meaning, whether they are compulsary set or not, their default value if any.
 
 ### First method
 When you have a reference or a pointer to a module you can access to the _MaterialObject_ calling:
