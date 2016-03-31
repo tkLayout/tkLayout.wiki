@@ -14,7 +14,7 @@ Below is a summary of all the geometry parameters, to be defined in the cfg file
 
 It should look more or less like this:
 
-Layer _layernumber_ {
+Layer _layerNumber_ {
 
 > isTilted = _value_;
 
@@ -66,7 +66,7 @@ Layer _layernumber_ {
 
 It should look more or less like this:
 
-Ring _ringnumber_ {
+Ring _ringNumber_ {
 
 > innerRadius = _value_;
 
@@ -82,32 +82,33 @@ Ring _ringnumber_ {
 
 ##### Parameters :
 
-  * isTilted :
-    * type : bool
-    * meaning : is the layer tilted ?
-    * mandatory : no
-    * default value : false
-
-  * isTiltedAuto :
-    * type : bool
-    * meaning : will the tilted layer use an automatic modules placement ?
-    * mandatory : yes (if isTilted = true)
-    * default value : none
-
-  * numModulesFlat :
-    * type : int
-    * meaning : number of modules in the flat part of the tilted layer (for one rod)
+  * innerRadius :
+    * type : double
+    * meaning : 
     * mandatory : yes (if isTilted = true and isTiltedAuto = true)
     * default value : none
 
-  * numModulesTilted :
-    * type : int
-    * meaning : number of modules in the tilted part of the tilted layer (for one rod)
+  * outerRadius :
+    * type : double
+    * meaning : 
     * mandatory : yes (if isTilted = true and isTiltedAuto = true)
     * default value : none
 
-  * numRods :
-    * type : int
-    * meaning : number of rods within the tilted layer
+  * tiltAngle :
+    * type : double
+    * meaning : tilt angle (same for all modules of the tilted ring)
     * mandatory : yes (if isTilted = true and isTiltedAuto = true)
     * default value : none
+
+  * theta_g :
+    * type : double
+    * meaning : 
+    * mandatory : yes (if isTilted = true and isTiltedAuto = true)
+    * default value : none
+
+  * zOverlap :
+    * type : double
+    * meaning : overlap in Z, seen from the Z axis
+    * mandatory : yes (if isTilted = true and isTiltedAuto = true)
+    * default value : 1.0
+
