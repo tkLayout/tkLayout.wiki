@@ -137,9 +137,9 @@ Please note that the automatic placement can place modules with a bigger Z than 
 
 * **startZMode** : mandatory set to modulecenter for a tilted layer with automatic placement. If not set, modulecenter is set by default.
 
-* **innerRadius** : used for calculating radi for the _flat part_ of the tilted layer with automatic placement.
+* **innerRadius** : used for calculating radii for the _flat part_ of the tilted layer with automatic placement.
 
-* **outerRadius** : used for calculating radi for the _flat part_ of the tilted layer with automatic placement.
+* **outerRadius** : used for calculating radii for the _flat part_ of the tilted layer with automatic placement.
 
 * **phiSegments** : phiSegments should not be set for a tilted layer with automatic placement. Indeed, **numRods** is set in the cfg file for a tilted layer with automatic placement, which indicates us a resulting **phiSegments**.  
 If a barrel contains a tilted layer with automatic placement, please set **phiSegments** at the layer level, for the layers that need it.
