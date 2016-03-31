@@ -44,13 +44,13 @@ Layer _layerNumber_ {
 
   * numModulesFlat :
     * type : int
-    * meaning : number of modules in the flat part of the tilted layer (for one rod)
+    * meaning : number of Z+ modules in the flat part of the tilted layer (for one rod). This should include the central module.
     * mandatory : yes (if isTilted = true and isTiltedAuto = true)
     * default value : none
 
   * numModulesTilted :
     * type : int
-    * meaning : number of modules in the tilted part of the tilted layer (for one rod)
+    * meaning : number of Z+ modules in the tilted part of the tilted layer (for one rod)
     * mandatory : yes (if isTilted = true and isTiltedAuto = true)
     * default value : none
 
