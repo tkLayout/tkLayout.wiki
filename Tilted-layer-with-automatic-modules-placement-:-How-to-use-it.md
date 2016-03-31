@@ -145,6 +145,9 @@ Ring _ringNumber_ {
     * mandatory : yes (if **isTilted** = _true_ and **isTiltedAuto** = _true_)
     * default value : _1.0_
 
+
+##### Plot of a tilted ring :
+
 ![](https://ghugo.web.cern.ch/ghugo/layouts/pics/tilted_ring.png)
 Figure 1 from [1] : Tilted geometry for PS Tracker, D. Abbaneo, April 8, 2013
 
