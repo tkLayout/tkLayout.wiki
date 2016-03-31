@@ -6,7 +6,7 @@ When parameters **isTilted** and **isTiltedAuto** are set to _true_, a tilted la
 Below is explained how to use this tkLayout geometry construction possibility, from the cfg file point of view. All parameters that play a role in the tilted layer construction process are described.
 
 
-### N.B. on _Tracker_ and _Barrel_ blocks
+### _Tracker_ and _Barrel_ blocks
 
 These blocks' geometrical parameters are already described in https://github.com/tkLayout/tkLayout/wiki/Configuration-files . Below are further explanations for a few of them, related to the case of the presence of a tilted layer with automatic placement within the Tracker/Barrel.
 
@@ -41,7 +41,7 @@ If a barrel contains a tilted layer with automatic placement, please set **phiSe
 
 
 
-### _Layer_ block
+### _Layer_ block : additional parameters
 
 It should look more or less like this:
 
@@ -95,7 +95,7 @@ If **isTiltedAuto** is set to _true_, the placement of modules within a tilted l
 
 
 
-### _Ring_ block
+### _Ring_ block : additional parameters
 
 It should look more or less like this:
 
