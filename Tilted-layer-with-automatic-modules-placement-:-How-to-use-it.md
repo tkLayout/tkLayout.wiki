@@ -144,3 +144,5 @@ Ring _ringNumber_ {
     * meaning : overlap in Z, seen from the Z axis
     * mandatory : yes (if **isTilted** = _true_ and **isTiltedAuto** = _true_)
     * default value : _1.0_
+
+![](https://ghugo.web.cern.ch/ghugo/layouts/pics/tilted_ring.png)
