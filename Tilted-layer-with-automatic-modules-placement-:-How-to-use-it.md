@@ -10,9 +10,32 @@ If **isTilted** is set to _true_, the layer is tilted. The user has to set a val
 Below is a summary of all the geometry parameters, to be defined in the cfg files, that play a role in the construction of an automatic tilted layer.
 
 
-### Layer related parameters
+### Layer block
 
-When you have a reference to the _MaterialObject_ you can visit the objects of the hierarchy. A _MaterialObject_ contains a pointer to a _Materials_, a _Materials_ contain a vector of pointers to _Component_, a _Component_ contains a vector of pointers to other _Component_ (subcomponents) and a vector of pointers to _Element_. Summarizing:
+ss. Generally speaking, it looks something like this:
+
+Tracker _trackername_ {
+
+> zError = _value_;
+
+> smallDelta = _value_;
+
+> bigDelta = _value_;
+
+> overlap = _value_;
+
+> etaCut = _value_;
+
+> ptCost = _value_;
+
+> stripCost = _value_;
+
+> ptPower = _value_;
+
+> stripPower = _value_;
+
+}
+
   * isTilted
     * type : bool
     * meaning : is the layer tilted ?
