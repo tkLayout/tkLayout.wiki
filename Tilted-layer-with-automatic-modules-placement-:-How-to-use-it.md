@@ -147,3 +147,8 @@ Ring _ringNumber_ {
 
 ![](https://ghugo.web.cern.ch/ghugo/layouts/pics/tilted_ring.png)
 Figure 1 from [1] : Tilted geometry for PS Tracker, D. Abbaneo, April 8, 2013
+
+In Figure 1 :
+innerRadius = R1
+outerRadius = R2
+theta_g is as indicated
