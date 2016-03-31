@@ -119,12 +119,22 @@ These blocks' geometrical parameters are already described in https://github.com
 
 ##### Parameters :
 
-* **zError** : zError is only used for the _flat part_ of the tilted layer with automatic placement
+* **zError** : zError is only used for the _flat part_ of the tilted layer with automatic placement.
 
-* **bigDelta** : bigDelta is only used for the _flat part_ of the tilted layer with automatic placement
+* **bigDelta** : bigDelta is only used for the _flat part_ of the tilted layer with automatic placement.
 
 * **zOverlap** : zOverlap will be used for both _flat part_ and _tilted part_ of the tilted layer with automatic placement. zOverlap specifications 'deeper' in the tree (at the Layer or Ring level for example) will override this value.
 
-* **phiOverlap** : phiOverlap should not be set for a tilted layer with automatic placement. Indeed, numRods is set in the cfg file for a tilted layer with automatic placement, and the resulting phiOverlap is calculated as output.
+* **phiOverlap** : phiOverlap should not be set for a tilted layer with automatic placement. Indeed, numRods is set in the cfg file for a tilted layer with automatic placement, and the resulting phiOverlap is calculated as output.  
+If a barrel contains a tilted layer with automatic placement, please set phiOverlap at the layer level, for the layers that need it.
 
 * **smallParity** : smallParity value will not be taken into account for a tilted layer with automatic placement. Indeed, smallParity will be calculated so that the last module in the flat part is at -smallDelta.
+
+* **smallDelta** : smallDelta is only used for the _flat part_ of the tilted layer with automatic placement.
+
+* **maxZ** : maxZ is mandatory for the moment for a tilted layer. (To be modified)  
+Please note that the automatic placement can place modules with a bigger Z than maxZ for the moment though !
+
+* **startZMode** : mandatory set to modulecenter for a tilted layer with automatic placement. If not set, modulecenter is set by default.
+
+*
