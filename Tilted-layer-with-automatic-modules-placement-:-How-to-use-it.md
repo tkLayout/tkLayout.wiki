@@ -30,13 +30,13 @@ Layer _layername_ {
 
 ##### Parameters :
 
-  * isTilted
-* type : bool
+  * isTilted :
+    * type : bool
     * meaning : is the layer tilted ?
     * mandatory : no
     * default value : false
 
-  * isTiltedAuto
+  * isTiltedAuto :
     * type : bool
     * meaning : will the tilted layer use an automatic modules placement ?
     * mandatory : yes if isTilted=true
