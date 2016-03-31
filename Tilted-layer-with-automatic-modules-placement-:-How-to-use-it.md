@@ -118,3 +118,9 @@ Ring _ringNumber_ {
 These blocks' geometrical parameters are already described in https://github.com/tkLayout/tkLayout/wiki/Configuration-files . Below are further explanations for a few of them, related to the case of the presence of a tilted layer with automatic placement within the Tracker/Barrel.
 
 ##### Parameters :
+
+* zError : zError will be used for the flat part only of the tilted layer with automatic placement
+
+* bigDelta : bigDelta will be used for the flat part only of the tilted layer with automatic placement
+
+* zOverlap :
