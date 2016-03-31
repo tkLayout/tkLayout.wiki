@@ -125,8 +125,8 @@ These blocks' geometrical parameters are already described in https://github.com
 
 * **zOverlap** : zOverlap will be used for both _flat part_ and _tilted part_ of the tilted layer with automatic placement. zOverlap specifications 'deeper' in the tree (at the Layer or Ring level for example) will override this value.
 
-* **phiOverlap** : phiOverlap should not be set for a tilted layer with automatic placement. Indeed, numRods is set in the cfg file for a tilted layer with automatic placement, and the resulting phiOverlap is calculated as output.  
-If a barrel contains a tilted layer with automatic placement, please set phiOverlap at the layer level, for the layers that need it.
+* **phiOverlap** : phiOverlap should not be set for a tilted layer with automatic placement. Indeed, **numRods** is set in the cfg file for a tilted layer with automatic placement, and the resulting **phiOverlap** is calculated as output.  
+If a barrel contains a tilted layer with automatic placement, please set **phiOverlap** at the layer level, for the layers that need it.
 
 * **smallParity** : smallParity value will not be taken into account for a tilted layer with automatic placement. Indeed, smallParity will be calculated so that the last module in the flat part is at -smallDelta.
 
@@ -137,4 +137,9 @@ Please note that the automatic placement can place modules with a bigger Z than 
 
 * **startZMode** : mandatory set to modulecenter for a tilted layer with automatic placement. If not set, modulecenter is set by default.
 
-*
+* **innerRadius** : used for calculating radi for the _flat part_ of the tilted layer with automatic placement.
+
+* **outerRadius** : used for calculating radi for the _flat part_ of the tilted layer with automatic placement.
+
+* **phiSegments** : phiSegments should not be set for a tilted layer with automatic placement. Indeed, **numRods** is set in the cfg file for a tilted layer with automatic placement, which indicates us a resulting **phiSegments**.  
+If a barrel contains a tilted layer with automatic placement, please set **phiSegments** at the layer level, for the layers that need it.
