@@ -84,13 +84,13 @@ Ring _ringNumber_ {
 
   * innerRadius :
     * type : double
-    * meaning : 
+    * meaning : radius of the centers of the modules located in the inner part of the ring
     * mandatory : yes (if isTilted = true and isTiltedAuto = true)
     * default value : none
 
   * outerRadius :
     * type : double
-    * meaning : 
+    * meaning : radius of the centers of the modules located in the outer part of the ring
     * mandatory : yes (if isTilted = true and isTiltedAuto = true)
     * default value : none
 
@@ -102,7 +102,7 @@ Ring _ringNumber_ {
 
   * theta_g :
     * type : double
-    * meaning : 
+    * meaning : angle of the line joining the module centers of an inner module and an outer module
     * mandatory : yes (if isTilted = true and isTiltedAuto = true)
     * default value : none
 
