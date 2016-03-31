@@ -10,17 +10,21 @@ If **isTilted** is set to _true_, the layer is tilted. The user has to set a val
 Below is a summary of all the geometry parameters, to be defined in the cfg files, that play a role in the construction of an automatic tilted layer.
 
 
-### First method
-When you have a reference or a pointer to a module you can access to the _MaterialObject_ calling:
-```
-module.materialObject();
-```
+### Layer related parameters
+
 When you have a reference to the _MaterialObject_ you can visit the objects of the hierarchy. A _MaterialObject_ contains a pointer to a _Materials_, a _Materials_ contain a vector of pointers to _Component_, a _Component_ contains a vector of pointers to other _Component_ (subcomponents) and a vector of pointers to _Element_. Summarizing:
-  * materialObject (_MaterialObject_)
-    * materials (_Materials`*`_)
-      * components (_std::vector<const Component`*`>_)
-        * components (_std::vector<const Component`*`>_)
-        * materials (_std::vector<const Element`*`>_)
+  * isTilted
+    * type : bool
+    * meaning : is the layer tilted ?
+    * should compulsory be set in cfg file : no
+    * default value : false
+
+  * isTiltedAuto
+    * type : bool
+    * meaning : is the layer tilted ?
+    * should compulsory be set in cfg file : no
+    * default value : false
+      
 In the elements you can access to the properties defined in the configuration file doing:
 ```
 element->componentName();
