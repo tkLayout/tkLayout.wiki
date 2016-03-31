@@ -114,3 +114,5 @@ Ring _ringNumber_ {
 
 
 ### NB on _Tracker_ and _Layer_ block
+
+Geometrical parameters for these blocks are already described in https://github.com/tkLayout/tkLayout/wiki/Configuration-files 
