@@ -72,25 +72,25 @@ Layer _layerNumber_ {
     * meaning : will the tilted layer use an automatic modules placement ?
 If **isTiltedAuto** is set to _false_, the placement of modules within a tilted layer is not automatic. Positions and tilt angles values should be manualy set in the csv file : tkLayout/geometries/CMS_Phase2/OuterTracker/Tilted/short_layeri.csv  
 If **isTiltedAuto** is set to _true_, the placement of modules within a tilted layer is automatic.
-    * mandatory : yes (if isTilted = true)
+    * mandatory : yes (if **isTilted** = _true_)
     * default value : _none_
 
   * **numModulesFlat** :
     * type : int
     * meaning : number of Z+ modules in the flat part of the tilted layer, for one rod. This should include the central module.
-    * mandatory : yes (if isTilted = true and isTiltedAuto = true)
+    * mandatory : yes (if **isTilted** = _true_ and **isTiltedAuto** = _true_)
     * default value : _none_
 
   * **numModulesTilted** :
     * type : int
     * meaning : number of Z+ modules in the tilted part of the tilted layer, for one rod
-    * mandatory : yes (if isTilted = true and isTiltedAuto = true)
+    * mandatory : yes (if **isTilted** = _true_ and **isTiltedAuto** = _true_)
     * default value : _none_
 
   * **numRods** :
     * type : int
     * meaning : number of rods within the tilted layer
-    * mandatory : yes (if isTilted = true and isTiltedAuto = true)
+    * mandatory : yes (if **isTilted** = _true_ and **isTiltedAuto** = _true_)
     * default value : _none_
 
 
@@ -118,29 +118,29 @@ Ring _ringNumber_ {
   * **innerRadius** :
     * type : double
     * meaning : radius of the centers of the modules located in the inner part of the ring
-    * mandatory : yes (if isTilted = true and isTiltedAuto = true)
+    * mandatory : yes (if **isTilted** = _true_ and **isTiltedAuto** = _true_)
     * default value : _none_
 
   * **outerRadius** :
     * type : double
     * meaning : radius of the centers of the modules located in the outer part of the ring
-    * mandatory : yes (if isTilted = true and isTiltedAuto = true)
+    * mandatory : yes (if **isTilted** = _true_ and **isTiltedAuto** = _true_)
     * default value : _none_
 
   * **tiltAngle** :
     * type : double
     * meaning : tilt angle (same for all modules of the tilted ring)
-    * mandatory : yes (if isTilted = true and isTiltedAuto = true)
+    * mandatory : yes (if **isTilted** = _true_ and **isTiltedAuto** = _true_)
     * default value : _none_
 
   * **theta_g** :
     * type : double
     * meaning : angle of the line joining the module centers of an inner module and an outer module
-    * mandatory : yes (if isTilted = true and isTiltedAuto = true)
+    * mandatory : yes (if **isTilted** = _true_ and **isTiltedAuto** = _true_)
     * default value : _none_
 
   * **zOverlap** :
     * type : double
     * meaning : overlap in Z, seen from the Z axis
-    * mandatory : yes (if isTilted = true and isTiltedAuto = true)
+    * mandatory : yes (if **isTilted** = _true_ and **isTiltedAuto** = _true_)
     * default value : _1.0_
