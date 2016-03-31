@@ -31,17 +31,21 @@ Layer _layername_ {
 ##### Parameters :
 
   * isTilted :
-```
     * type : bool
     * meaning : is the layer tilted ?
     * mandatory : no
     * default value : false
-```
 
   * isTiltedAuto :
     * type : bool
     * meaning : will the tilted layer use an automatic modules placement ?
-    * mandatory : yes if isTilted=true
+    * mandatory : yes (if isTilted = true)
+    * default value : none
+
+  * numModulesFlat :
+    * type : int
+    * meaning : will the tilted layer use an automatic modules placement ?
+    * mandatory : yes (if isTilted = true and isTiltedAuto = true)
     * default value : none
       
 In the elements you can access to the properties defined in the configuration file doing:
