@@ -135,6 +135,8 @@ If a barrel contains a tilted layer with automatic placement, please set **phiOv
 * **maxZ** : maxZ is mandatory for the moment for a tilted layer. (To be modified)  
 Please note that the automatic placement can place modules with a bigger Z than maxZ for the moment though !
 
+* **numModules** : numModules should not be set for a tilted layer with automatic placement. Indeed, setting **numModulesFlat** and **numModulesTilted** will already give all the relevant information !
+
 * **startZMode** : mandatory set to modulecenter for a tilted layer with automatic placement. If not set, modulecenter is set by default.
 
 * **innerRadius** : used for calculating radii for the _flat part_ of the tilted layer with automatic placement.
