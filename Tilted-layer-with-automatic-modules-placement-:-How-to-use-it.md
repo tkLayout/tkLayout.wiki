@@ -2,12 +2,7 @@ There is now the possibility, within tkLayout, to generate tilted layers whose m
 On that purpose, several geometrical constraints can be defined as input, in the cfg files.  
 After computation, the resulting geometry can be found on tkLayout website, on the geometry tab. The plots and table 'tilted layer with automatic placement : additional info' are notably of interest.
 
-The bool **isTilted** specifies whether a layer is tilted or not. By default, **isTilted** is _false_.  
-If **isTilted** is set to _true_, the layer is tilted. The user has to set a value to the bool **isTiltedAuto**, to define whether the tilted layer has an automatic modules placement or not.  
-* If **isTiltedAuto** is set to _false_, the placement of modules within a tilted layer is not automatic. Positions and tilt angles values should be manualy set in the csv file : tkLayout/geometries/CMS_Phase2/OuterTracker/Tilted/short_layeri.csv  
-* If **isTiltedAuto** is set to _true_, the placement of modules within a tilted layer is automatic.
-
-As a result, when **isTilted** = _true_ and **isTiltedAuto** = _true_, a tilted layer with automatic modules placement is constructed. Below is explained how to use this new tkLayout option, from the cfg file point of view.  
+When parameters **isTilted** and **isTiltedAuto** are set to _true_, a tilted layer with automatic modules placement is constructed. Below is explained how to use this tkLayout geometry construction possibility, from the cfg file point of view.  
 All parameters that play a role in the tilted layer construction process are described.
 
 
@@ -75,6 +70,8 @@ Layer _layerNumber_ {
   * **isTiltedAuto** :
     * type : bool
     * meaning : will the tilted layer use an automatic modules placement ?
+If **isTiltedAuto** is set to _false_, the placement of modules within a tilted layer is not automatic. Positions and tilt angles values should be manualy set in the csv file : tkLayout/geometries/CMS_Phase2/OuterTracker/Tilted/short_layeri.csv  
+If **isTiltedAuto** is set to _true_, the placement of modules within a tilted layer is automatic.
     * mandatory : yes (if isTilted = true)
     * default value : none
 
