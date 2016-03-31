@@ -43,7 +43,7 @@ If a barrel contains a tilted layer with automatic placement, please set **phiSe
 
 ### _Layer_ block : additional parameters
 
-It should look more or less like this:
+This block should look more or less like this :
 
 Layer _layerNumber_ {
 
@@ -97,7 +97,7 @@ If **isTiltedAuto** is set to _true_, the placement of modules within a tilted l
 
 ### _Ring_ block : additional parameters
 
-It should look more or less like this:
+This block should look more or less like this :
 
 Ring _ringNumber_ {
 
