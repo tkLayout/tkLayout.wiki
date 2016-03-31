@@ -113,6 +113,8 @@ Ring _ringNumber_ {
     * default value : 1.0
 
 
-### NB on _Tracker_ and _Layer_ block
+### NB on _Tracker_ and _Barrel_ block
 
-Geometrical parameters for these blocks are already described in https://github.com/tkLayout/tkLayout/wiki/Configuration-files 
+These blocks' geometrical parameters are already described in https://github.com/tkLayout/tkLayout/wiki/Configuration-files . Below are further explanations for a few of them, related to the case of the presence of a tilted layer with automatic placement within the Tracker/Barrel.
+
+##### Parameters :
