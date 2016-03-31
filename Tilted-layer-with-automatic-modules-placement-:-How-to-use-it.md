@@ -7,7 +7,7 @@ If **isTilted** is set to _true_, the layer is tilted. The user has to set a val
 * If **isTiltedAuto** is set to _false_, the placement of modules within a tilted layer is not automatic. Positions and tilt angles values should be manualy set in the csv file : tkLayout/geometries/CMS_Phase2/OuterTracker/Tilted/short_layeri.csv  
 * If **isTiltedAuto** is set to _true_, the placement of modules within a tilted layer is automatic.
 
-As a result, when isTilted = true and isTiltedAuto = true, a tilted layer with automatic modules placement is constructed. Below is explained how to use this possibility, from the cfg file point of view.  
+As a result, when **isTilted** = _true_ and **isTiltedAuto** = _true_, a tilted layer with automatic modules placement is constructed. Below is explained how to use this possibility, from the cfg file point of view.  
 All parameters that play a role in the tilted layer construction process are described.
 
 
