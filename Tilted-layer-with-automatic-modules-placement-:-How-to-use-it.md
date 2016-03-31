@@ -10,31 +10,24 @@ If **isTilted** is set to _true_, the layer is tilted. The user has to set a val
 Below is a summary of all the geometry parameters, to be defined in the cfg files, that play a role in the construction of an automatic tilted layer.
 
 
-### Layer block
+### _Layer_ block
 
-ss. Generally speaking, it looks something like this:
+It should look more or less like this:
 
-Tracker _trackername_ {
+Layer _layername_ {
 
-> zError = _value_;
+> isTilted = _value_;
 
-> smallDelta = _value_;
+> isTiltedAuto = _value_;
 
-> bigDelta = _value_;
+> numModulesFlat = _value_;
 
-> overlap = _value_;
+> numModulesTilted = _value_;
 
-> etaCut = _value_;
-
-> ptCost = _value_;
-
-> stripCost = _value_;
-
-> ptPower = _value_;
-
-> stripPower = _value_;
-
+> numRods = _value_;
 }
+
+#### Parameters
 
   * isTilted
     * type : bool
