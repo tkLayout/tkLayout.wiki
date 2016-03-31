@@ -119,8 +119,8 @@ These blocks' geometrical parameters are already described in https://github.com
 
 ##### Parameters :
 
-* zError : zError will be used for the flat part only of the tilted layer with automatic placement
+* **zError** : zError will only be used for the _flat part_ of the tilted layer with automatic placement
 
-* bigDelta : bigDelta will be used for the flat part only of the tilted layer with automatic placement
+* **bigDelta** : bigDelta will be used for the _flat part_ of the tilted layer with automatic placement
 
-* zOverlap :
+* **zOverlap** : zOverlap will be used for both _flat part_ and _tilted part_ of the tilted layer with automatic placement. Specifications deeper in the tree (at the Layer or Ring level for example) will override this value.
