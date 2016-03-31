@@ -1,0 +1,2 @@
+There is now the possibility, within tkLayout, to generate tilted layers whose modules are automatically placed. 
+On that purpose, several geometrical constraints can be defined in input (in the cfg files). After computation, the resulting geometry can be found on tkLayout website, on the geometry tab.
