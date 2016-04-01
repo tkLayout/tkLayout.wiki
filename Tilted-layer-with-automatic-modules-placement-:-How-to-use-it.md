@@ -159,6 +159,11 @@ theta_g is as indicated
 
 
 
-### Bonus : template cfg file
+### Bonus : template OT cfg file
 
 [OT_auto.cfg](https://ghugo.web.cern.ch/ghugo/layouts/wiki/texts/OT_auto.cfg)
+
+Enclosed can be found an OT cfg file, whose TBPS barrel uses the automatic tilted modules placement.  
+It has been created from [OT.cfg](https://ghugo.web.cern.ch/ghugo/layouts/wiki/texts/OT.cfg) , which is the tilted OT used so far in tkLayout, with static modules positioning.
+Of course, TBPS tilted layers' numModulesFlat, numModulesTilted, numRods, and tilted rings' innerRadius, outerRadius, tiltAngle, values have been inspired from the static values, that were used so far for the tilted. theta_g and z_overlap have been chosen more 'randomly'.  
+Of course, this is a basis to play with !
