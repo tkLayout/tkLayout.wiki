@@ -16,7 +16,7 @@ These blocks' geometrical parameters are already described in https://github.com
 
 * **bigDelta** : bigDelta is only used for the _flat part_ of the tilted layer with automatic placement.
 
-* **zOverlap** : zOverlap is only used for the _flat part_ of the tilted layer with automatic placement. For the tilted rings, please specify a value within the Ring section.
+* **zOverlap** : zOverlap is only used for the _flat part_ of the tilted layer with automatic placement. For the tilted rings, please specify a value within the tilted Ring block.
 
 * **phiOverlap** : phiOverlap should not be set for a tilted layer with automatic placement. Indeed, **numRods** is set in the cfg file for a tilted layer with automatic placement, and the resulting **phiOverlap** is calculated as output.  
 If a barrel contains a tilted layer with automatic placement, please set **phiOverlap** at the layer level, for the layers that need it.
