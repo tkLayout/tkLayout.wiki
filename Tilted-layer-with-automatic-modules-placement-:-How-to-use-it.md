@@ -159,7 +159,7 @@ theta_g : indicated in blue
 
 
 
-### Bonus : template OT cfg file
+### Bonus : template OT cfg file, with automatic tilted modules placement in TBPS
 
 [OT_auto.cfg](https://ghugo.web.cern.ch/ghugo/layouts/wiki/texts/OT_auto.cfg)
 
