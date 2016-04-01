@@ -3,7 +3,7 @@ On that purpose, several geometrical constraints can be defined as input, in the
 After computation, the resulting geometry can be found on tkLayout website, on the geometry tab. The plots and table _tilted layer with automatic placement : additional info_ are notably of interest.
 
 When parameters **isTilted** and **isTiltedAuto** are set to _true_, a tilted layer with automatic modules placement is constructed.  
-Below is explained how to use this tkLayout geometry construction possibility, from the cfg file point of view. All parameters that play a role in the tilted layer construction process are described.
+Below is explained how to use this tkLayout geometry construction possibility (cfg file point of view). All parameters that play a role in the tilted layer construction process are described.
 
 
 ### _Tracker_ and _Barrel_ blocks
@@ -146,7 +146,7 @@ Ring _ringNumber_ {
     * default value : _1.0_
 
 
-##### Plot of a tilted ring :
+##### Tilted ring projection in RZ plane :
 
 ![](https://ghugo.web.cern.ch/ghugo/layouts/wiki/pics/tilted_ring.png)
 Figure 1 from [1] : Tilted geometry for PS Tracker, D. Abbaneo, April 8, 2013
