@@ -148,10 +148,17 @@ Ring _ringNumber_ {
 
 ##### Plot of a tilted ring :
 
-![](https://ghugo.web.cern.ch/ghugo/layouts/pics/tilted_ring.png)
+![](https://ghugo.web.cern.ch/ghugo/layouts/wiki/pics/tilted_ring.png)
 Figure 1 from [1] : Tilted geometry for PS Tracker, D. Abbaneo, April 8, 2013
 
 In Figure 1 :  
 innerRadius = R1  
 outerRadius = R2  
 theta_g is as indicated
+
+
+
+
+### Bonus : template cfg file
+
+[OT_auto.cfg](https://ghugo.web.cern.ch/ghugo/layouts/wiki/texts/OT_auto.cfg)
