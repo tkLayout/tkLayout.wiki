@@ -146,7 +146,7 @@ Ring _ringNumber_ {
     * default value : _1.0_
 
 
-##### Tilted ring projection in RZ plane :
+##### Tilted ring projection in (RZ) plane :
 
 ![](https://ghugo.web.cern.ch/ghugo/layouts/wiki/pics/tilted_ring.png)
 Figure 1 from [1] : Tilted geometry for PS Tracker, D. Abbaneo, April 8, 2013
