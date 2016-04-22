@@ -8,36 +8,41 @@ Below is explained how to use this tkLayout geometry construction possibility (c
 
 ### _Tracker_ and _Barrel_ blocks
 
-These blocks' geometrical parameters are already described in https://github.com/tkLayout/tkLayout/wiki/Configuration-files . Below are further explanations for a few of them, related to the case of the presence of a tilted layer with automatic placement within the Tracker/Barrel.
+These blocks' geometrical parameters are already described in https://github.com/tkLayout/tkLayout/wiki/Configuration-files . Below are further explanations for a few of them, which are related to the case of the presence of a tilted layer with automatic placement within the Tracker/Barrel.
 
 ##### Parameters :
 
-* **zError** : zError is only used for the _flat part_ of the tilted layer with automatic placement.
+* **zError** : zError is only used for the _flat part_.
 
-* **bigDelta** : bigDelta is only used for the _flat part_ of the tilted layer with automatic placement.
+* **bigDelta** : bigDelta is only used for the _flat part_.
 
-* **zOverlap** : zOverlap is only used for the _flat part_ of the tilted layer with automatic placement. For the tilted rings, please specify a value within the tilted Ring block.
+* **zOverlap** : zOverlap. For the _flat part_, the most stringent between zError and zOverlap is used. For the tilted rings, only zOverlap is used.
 
-* **phiOverlap** : phiOverlap should not be set for a tilted layer with automatic placement. Indeed, **numRods** is set in the cfg file for a tilted layer with automatic placement, and the resulting **phiOverlap** is calculated as output.  
-If a barrel contains a tilted layer with automatic placement, please set **phiOverlap** at the layer level, for the layers that need it.
+* **phiOverlap** : phiOverlap should not be set for a tilted layer with automatic placement.  
+Indeed, **numRods** is set in the cfg file for a tilted layer with automatic placement, and the resulting **phiOverlap** is calculated as output.  
 
-* **smallParity** : smallParity value will not be taken into account for a tilted layer with automatic placement. Indeed, smallParity will be calculated so that the last module in the flat part is at -smallDelta.
+* **smallParity** : smallParity is only used for the _flat part_.
+smallParity value will not be taken into account for a tilted layer with automatic placement. Indeed, smallParity will be calculated so that the last module in the flat part is at -smallDelta.
 
-* **smallDelta** : smallDelta is only used for the _flat part_ of the tilted layer with automatic placement.
+* **smallDelta** : smallDelta is only used for the _flat part_.
 
 * **maxZ** : maxZ is mandatory for the moment for a tilted layer. (To be modified)  
 Please note that the automatic placement can place modules with a bigger Z than maxZ for the moment though !
 
-* **numModules** : numModules should not be set for a tilted layer with automatic placement. Indeed, setting **numModulesFlat** and **numModulesTilted** will already give all the relevant information !
+* **numModules** : numModules should not be set for a tilted layer with automatic placement.  
+Indeed, setting **numModulesFlat** and **numModulesTilted** will already give all the relevant information !
 
-* **startZMode** : mandatory set to modulecenter for a tilted layer with automatic placement. If not set, modulecenter is set by default.
+* **startZMode** : mandatory set to modulecenter for a tilted layer with automatic placement.  
+If not set, modulecenter is set by default.
 
-* **innerRadius** : used for calculating radii for the _flat part_ of the tilted layer with automatic placement.
+* **innerRadius** : radius for innermost layer in the _flat part_.
 
-* **outerRadius** : used for calculating radii for the _flat part_ of the tilted layer with automatic placement.
+* **placeRadiusHint** : radii for layers located between layer 1 and the outermost layer in the _flat part_.
 
-* **phiSegments** : phiSegments should not be set for a tilted layer with automatic placement. Indeed, **numRods** is set in the cfg file for a tilted layer with automatic placement, which indicates us a resulting **phiSegments**.  
-If a barrel contains a tilted layer with automatic placement, please set **phiSegments** at the layer level, for the layers that need it.
+* **outerRadius** : radius for the outermost layer in the _flat part_.
+
+* **phiSegments** : phiSegments should not be set for a tilted layer with automatic placement.  
+Indeed, **numRods** is set in the cfg file for a tilted layer with automatic placement, which indicates us a resulting **phiSegments**.  
 
 
 
@@ -101,9 +106,9 @@ This block should look more or less like this :
 
 Ring _ringNumber_ {
 
-> innerRadius = _value_;
+> ringInnerRadius = _value_;
 
-> outerRadius = _value_;
+> ringOuterRadius = _value_;
 
 > tiltAngle = _value_;
 
@@ -115,13 +120,13 @@ Ring _ringNumber_ {
 
 ##### Parameters :
 
-  * **innerRadius** :
+  * **ringInnerRadius** :
     * type : double
     * meaning : radius of the centers of the modules located in the inner part of the ring
     * mandatory : yes (if **isTilted** = _true_ and **isTiltedAuto** = _true_)
     * default value : _none_
 
-  * **outerRadius** :
+  * **ringOuterRadius** :
     * type : double
     * meaning : radius of the centers of the modules located in the outer part of the ring
     * mandatory : yes (if **isTilted** = _true_ and **isTiltedAuto** = _true_)
@@ -152,8 +157,8 @@ Ring _ringNumber_ {
 Figure 1 from [1] : Tilted geometry for PS Tracker, D. Abbaneo, April 8, 2013
 
 The following tilted rings parameters are represented in Figure 1 :  
-innerRadius : R1  
-outerRadius : R2  
+ringInnerRadius : R1  
+ringOuterRadius : R2  
 theta_g : indicated in blue
 
 
