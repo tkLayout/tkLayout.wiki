@@ -21,7 +21,7 @@ These blocks' geometrical parameters are already described in https://github.com
 * **phiOverlap** : phiOverlap should not be set for a tilted layer with automatic placement.  
 Indeed, **numRods** is set in the cfg file for a tilted layer with automatic placement, and the resulting **phiOverlap** is calculated as output.  
 
-* **smallParity** : smallParity is only used for the _flat part_.
+* **smallParity** : smallParity is only used for the _flat part_.  
 smallParity value will not be taken into account for a tilted layer with automatic placement. Indeed, smallParity will be calculated so that the last module in the flat part is at -smallDelta.
 
 * **smallDelta** : smallDelta is only used for the _flat part_.
@@ -37,7 +37,7 @@ If not set, modulecenter is set by default.
 
 * **innerRadius** : radius for innermost layer in the _flat part_.
 
-* **placeRadiusHint** : radii for layers located between layer 1 and the outermost layer in the _flat part_.
+* **placeRadiusHint** : radii for layers located between innermost layer and the outermost layer in the _flat part_.
 
 * **outerRadius** : radius for the outermost layer in the _flat part_.
 
