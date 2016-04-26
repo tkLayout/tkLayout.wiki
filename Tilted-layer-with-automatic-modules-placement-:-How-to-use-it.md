@@ -26,8 +26,7 @@ smallParity value will not be taken into account for a tilted layer with automat
 
 * **smallDelta** : smallDelta is only used for the _flat part_.
 
-* **maxZ** : maxZ is mandatory for the moment for a tilted layer. (To be modified)  
-Please note that the automatic placement can place modules with a bigger Z than maxZ for the moment though !
+* **maxZ** : maxZ should not be specified, since modules are placed automatically.
 
 * **numModules** : numModules should not be set for a tilted layer with automatic placement.  
 Indeed, setting **numModulesFlat** and **numModulesTilted** will already give all the relevant information !
@@ -169,6 +168,6 @@ theta_g : indicated in blue
 [OT_auto.cfg](https://ghugo.web.cern.ch/ghugo/layouts/wiki/texts/OT_auto.cfg)
 
 Enclosed can be found an OT cfg file, whose TBPS barrel uses the automatic tilted modules placement.  
-It has been created from [OT.cfg](https://ghugo.web.cern.ch/ghugo/layouts/wiki/texts/OT.cfg) , which is the tilted OT used so far in tkLayout, with static modules positioning in TBPS.  
+It has been created from [OT.cfg](https://ghugo.web.cern.ch/ghugo/layouts/wiki/texts/OT_static.cfg) , which is the tilted OT used so far in tkLayout, with static modules positioning in TBPS.  
 numModulesFlat, numModulesTilted, numRods values (for the tilted layers), and innerRadius, outerRadius, tiltAngle values (for the tilted rings), have been inspired from the static values, that were used so far for the tilted. theta_g and z_overlap have been chosen more 'randomly'.  
 Of course, this is just a basis to play with !
