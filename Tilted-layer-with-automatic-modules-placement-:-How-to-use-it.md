@@ -8,7 +8,7 @@ Below is explained how to use this possibility, from the cfg file point of view.
 
 ### _Tracker_ and _Barrel_ blocks
 
-These blocks' geometrical parameters are already described in https://github.com/tkLayout/tkLayout/wiki/Configuration-files . Below are further explanations for a few of them, in the specific case of the presence of a tilted layer with automatic placement within the Tracker/Barrel.
+These blocks' geometrical parameters are already described in https://github.com/tkLayout/tkLayout/wiki/Configuration-files . Below are further explanations for a few of them, related to the specific case of a tilted layer with automatic placement.
 
 ##### Parameters :
 
