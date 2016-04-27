@@ -20,10 +20,9 @@ These blocks' geometrical parameters are already described in https://github.com
 * **zOverlap** : zOverlap. For the _flat part_, the most stringent between zError and zOverlap is used. For the tilted rings, only zOverlap is used.
 
 * **phiOverlap** : phiOverlap should not be set for a tilted layer with automatic placement.  
-Indeed, **numRods** is set in the cfg file for a tilted layer with automatic placement, and the resulting **phiOverlap** is calculated as output.  
+Indeed, **numRods** is set in the cfg file for a tilted layer with automatic placement. **phiOverlap** depends directly on **numRods**, and is calculated as output.  
 
-* **smallParity** : smallParity is only used for the _flat part_.  
-smallParity value will not be taken into account for a tilted layer with automatic placement. Indeed, smallParity will be calculated so that the last module in the flat part is at -smallDelta.
+* **smallParity** : smallParity value will not be taken into account for a tilted layer with automatic placement. Indeed, smallParity will be calculated so that the last module in the flat part is at -smallDelta.
 
 * **smallDelta** : smallDelta is only used for the _flat part_.
 
@@ -42,7 +41,7 @@ If not set, modulecenter is set by default.
 * **outerRadius** : radius for the outermost layer in the _flat part_.
 
 * **phiSegments** : phiSegments should not be set for a tilted layer with automatic placement.  
-Indeed, **numRods** is set in the cfg file for a tilted layer with automatic placement, which indicates us a resulting **phiSegments**.  
+Indeed, **numRods** is set in the cfg file for a tilted layer with automatic placement. **phiSegments** depends directly on **numRods**.  
 
 
 
