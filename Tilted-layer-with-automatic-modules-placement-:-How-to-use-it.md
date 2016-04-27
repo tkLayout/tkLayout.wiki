@@ -1,14 +1,14 @@
 There is now the possibility, within tkLayout, to generate tilted layers whose modules are automatically placed.  
 On that purpose, several geometrical constraints can be defined as input, in the cfg files.  
-After computation, the resulting geometry can be found on tkLayout website, on the geometry tab. The plots and table _tilted layer with automatic placement : additional info_ are notably of interest.
+After computation, the geometry can be found on tkLayout website, on the geometry tab. The plots and table _tilted layer with automatic placement : additional info_ are notably of interest.
 
 When parameters **isTilted** and **isTiltedAuto** are set to _true_, a tilted layer with automatic modules placement is constructed.  
-Below is explained how to use this tkLayout geometry construction possibility (cfg file point of view). All parameters that play a role in the tilted layer construction process are described.
+Below is explained how to use this possibility, from the cfg file point of view. All parameters that play a role in the tilted layer construction process are described.
 
 
 ### _Tracker_ and _Barrel_ blocks
 
-These blocks' geometrical parameters are already described in https://github.com/tkLayout/tkLayout/wiki/Configuration-files . Below are further explanations for a few of them, which are related to the case of the presence of a tilted layer with automatic placement within the Tracker/Barrel.
+These blocks' geometrical parameters are already described in https://github.com/tkLayout/tkLayout/wiki/Configuration-files . Below are further explanations for a few of them, in the specific case of the presence of a tilted layer with automatic placement within the Tracker/Barrel.
 
 ##### Parameters :
 
@@ -169,5 +169,5 @@ theta_g : indicated in blue
 
 Enclosed can be found an OT cfg file, whose TBPS barrel uses the automatic tilted modules placement.  
 It has been created from [OT.cfg](https://ghugo.web.cern.ch/ghugo/layouts/wiki/texts/OT_static.cfg) , which is the tilted OT used so far in tkLayout, with static modules positioning in TBPS.  
-numModulesFlat, numModulesTilted, numRods values (for the tilted layers), and innerRadius, outerRadius, tiltAngle values (for the tilted rings), have been inspired from the static values, that were used so far for the tilted. theta_g and z_overlap have been chosen more 'randomly'.  
+numModulesFlat, numModulesTilted, numRods values (for the tilted layers), and ringInnerRadius, ringOuterRadius, tiltAngle values (for the tilted rings), have been inspired from the static values, that were used so far for the tilted. theta_g and z_overlap have been chosen more 'randomly'.  
 Of course, this is just a basis to play with !
