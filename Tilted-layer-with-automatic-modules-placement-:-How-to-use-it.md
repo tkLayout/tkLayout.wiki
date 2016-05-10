@@ -177,5 +177,5 @@ Of course, this is just a basis to play with !
 
 ### Reference
 
-Thanks a lot to [1], from which this work is based.
+Thanks a lot to [1], from which this work is based.  
 [1] : Abbaneo D. (2013). Tilted geometry for PS Tracker.
