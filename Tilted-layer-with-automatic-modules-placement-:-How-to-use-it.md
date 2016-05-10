@@ -153,7 +153,7 @@ Ring _ringNumber_ {
 ##### Tilted ring projection in (RZ) plane :
 
 ![](https://ghugo.web.cern.ch/ghugo/layouts/wiki/pics/tilted_ring.png)
-Figure 1 from [1] : Tilted geometry for PS Tracker, D. Abbaneo, April 8, 2013
+Figure 1 from [1]
 
 The following tilted rings parameters are represented in Figure 1 :  
 ringInnerRadius : R1  
@@ -171,3 +171,11 @@ Enclosed can be found an OT cfg file, whose TBPS barrel uses the automatic tilte
 It has been created from [OT.cfg](https://ghugo.web.cern.ch/ghugo/layouts/wiki/texts/OT_static.cfg) , which is the tilted OT used so far in tkLayout, with static modules positioning in TBPS.  
 numModulesFlat, numModulesTilted, numRods values (for the tilted layers), and ringInnerRadius, ringOuterRadius, tiltAngle values (for the tilted rings), have been inspired from the static values, that were used so far for the tilted. theta_g and z_overlap have been chosen more 'randomly'.  
 Of course, this is just a basis to play with !
+
+
+
+
+### Reference
+
+Thanks a lot to [1], from which this work is based.
+[1] : Abbaneo D. (2013). Tilted geometry for PS Tracker.
