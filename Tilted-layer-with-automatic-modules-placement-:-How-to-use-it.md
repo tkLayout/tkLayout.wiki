@@ -154,7 +154,7 @@ Ring _ringNumber_ {
 
 ![](https://ghugo.web.cern.ch/ghugo/layouts/wiki/pics/tilted_ring.png)
 
-<div class="center" style="width: auto; margin-left: auto; margin-right: auto;">Figure 1 from [1]</div> 
+|=. Figure 1 from [1] |
 
 
 The following tilted rings parameters are represented in Figure 1 :  
