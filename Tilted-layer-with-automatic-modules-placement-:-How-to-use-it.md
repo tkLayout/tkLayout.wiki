@@ -152,7 +152,7 @@ Ring _ringNumber_ {
 
 ##### Tilted ring projection in (RZ) plane :
 
-![](https://ghugo.web.cern.ch/ghugo/layouts/wiki/pics/tilted_ring.png)
+![Figure 1 from [1]](https://ghugo.web.cern.ch/ghugo/layouts/wiki/pics/tilted_ring.png)
 Figure 1 from [1]
 
 The following tilted rings parameters are represented in Figure 1 :  
@@ -177,5 +177,6 @@ Of course, this is just a basis to play with !
 
 ### Reference
 
-Thanks a lot to [1], from which this work is based.  
+Thanks a lot to [1], from which this work is based. 
+ 
 [1] : Abbaneo D. (2013). Tilted geometry for PS Tracker.
