@@ -153,7 +153,7 @@ Ring _ringNumber_ {
 ##### Tilted ring projection in (RZ) plane :
 
 ![](https://ghugo.web.cern.ch/ghugo/layouts/wiki/pics/tilted_ring.png)
-
+<img align="center" src="https://ghugo.web.cern.ch/ghugo/layouts/wiki/pics/tilted_ring.png">
 |=. Figure 1 from [1] |
 
 
