@@ -157,7 +157,7 @@ Ring _ringNumber_ {
   Figure 1 from [1]
 </p>
 
-The following tilted rings parameters are represented in Figure 1 :  
+The following parameters are represented in Figure 1 :  
 ringInnerRadius : R1  
 ringOuterRadius : R2  
 theta_g : indicated in blue
