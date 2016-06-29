@@ -166,7 +166,7 @@ theta_g : indicated in blue
 
 ### Bonus : template OT cfg file, with automatic tilted modules placement in TBPS
 
-[OT_auto.cfg](https://ghugo.web.cern.ch/ghugo/layouts/wiki/texts/OT_auto.cfg)
+[OT_autoPlacement.cfg](https://ghugo.web.cern.ch/ghugo/layouts/wiki/texts/OT_autoPlacement.cfg)
 
 Enclosed can be found an OT cfg file, whose TBPS barrel uses the automatic tilted modules placement.  
 It has been created from [OT.cfg](https://ghugo.web.cern.ch/ghugo/layouts/wiki/texts/OT_static.cfg) , which is the tilted OT used so far in tkLayout, with static modules positioning in TBPS.  
