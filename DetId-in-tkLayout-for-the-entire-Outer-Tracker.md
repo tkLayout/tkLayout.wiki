@@ -13,7 +13,7 @@ NB : As a convention, the last 2 bits of a DetId are set to :
 ## DetId schemes (CMSSW_8_1_X Phase 2)
 * Subdetector 5 DetId Scheme (Phase 2 Outer Tracker Barrel)
 
-| Name | Start bit | Size (number of bits) | Value |
+| Name | Start bit | Size (number of bits) | Value |||
 |------|-----------|----|-----|-----|-----|
 | Tracker | 28 | 4 | always 1 |
 | OT Barrel | 25 | 3 | always 5 (OT Barrel is identified by 205 [100] ≡ 5) |
