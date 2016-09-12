@@ -12,16 +12,16 @@ As a convention, the last 2 bits of a DetId are set to :
 - 2 in case of a upper sensor DetId;
 
 
-**HOW TO ... Get DetIds within tkLayout**
+## **HOW TO ... Get DetIds within tkLayout**
 
-tkLayout's users need to specify the DetId scheme names in the configuration files (at the Tracker hierarchy level).
+1) tkLayout's users need to specify the DetId scheme names in the configuration files (at the Tracker hierarchy level).
 For example, to use the 2 schemes presently available for the Outer Tracker, one needs to specify : 
 _Tracker Outer {
   barrelDetIdScheme Phase2Subdetector5
   endcapDetIdScheme Phase2Subdetector4
 }_
 
-Within tkLayout, DetIds are then accessible in an intuitive way : 
+2) Within tkLayout, DetIds are then accessible in an intuitive way : 
 - for each DetectorModule m :  with m->myDetId().
 - for each Sensor s :  with s->myDetId().
 
