@@ -1,5 +1,4 @@
-DetId schemas are used in CMSSW_8_1_X, and are presented at Erica's page : https://github.com/cms-sw/cmssw/blob/CMSSW_8_1_X/Geometry/TrackerNumberingBuilder/README.md 
-
+DetId schemas are used in CMSSW_8_1_X, and are presented at Erica's page : https://github.com/cms-sw/cmssw/blob/CMSSW_8_1_X/Geometry/TrackerNumberingBuilder/README.md  
 Similarly, a DetId schema has been implemented in tkLayout for the entire Outer Tracker. 
 DetiIds in tkLayout are matching DetIds in CMSSW (CMSSW_8_1_X, Phase 2).
 
