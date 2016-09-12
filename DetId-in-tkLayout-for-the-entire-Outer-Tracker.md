@@ -14,12 +14,12 @@ NB : As a convention, the last 2 bits of a DetId are set to :
 * Subdetector 5 DetId Scheme (Phase 2 Outer Tracker Barrel)
 
 | Name | Start bit | Size (number of bits) | Value |
-|------|-----------|----|-----|
+|------|-----------|----|-----|-----|-----|
 | Tracker | 28 | 4 | always 1 |
 | OT Barrel | 25 | 3 | always 5 (OT Barrel is identified by 205 [100] ≡ 5) |
 | _not used_ | 24 | 1 | always 0 |
 | Layer | 20 | 4 | in increasing r, starting from 1 |
-| Category | 18| 2 | 1 : Tilted rings on Z- side 2 | : Tilted rings on Z+ side : | 3 : Flat layer, or Flat part of a tilted layer |
+| Category | 18| 2 | 1 : Tilted rings on Z- side | 2 : Tilted rings on Z+ side | 3 : Flat layer, or Flat part of a tilted layer |
 | Ring / Ladder | 10 | 8 | Flat Layer : increasing phi, starting from 1 (phi=0). Tilted Layer : increasing ring's z, starting from 1 |
 | Module | 2 | 0xFF | 8 | tobModule(id) | increasing phi (rings) or z(barrel) |
 | Module type | 0 | 0x3 | 2 | tobLower(id) or tobUpper(id) | 1=lower in local s.o.r.(P sensor into PS), 2=upper in local s.o.r.(S sensor into PS), 0=pair |
