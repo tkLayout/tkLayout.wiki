@@ -6,7 +6,7 @@ The relevant DetId schemas are reminded below :
 - Outer Tracker Barrel :  schema for Phase 2 Subdetector 5 in CMSSW_8_1_X.
 - Outer Tracker Endcaps :  schema for Phase 2 Subdetector 4 in CMSSW_8_1_X.
 
-`**HOW TO ... Get DetIds within tkLayout**`
+**HOW TO ... Get DetIds within tkLayout**
 tkLayout's users need to specify the DetId scheme names in the configuration files (at the Tracker hierarchy level).
 For example, to use the 2 schemes presently available for the Outer Tracker, one needs to specify : 
 _Tracker Outer {
