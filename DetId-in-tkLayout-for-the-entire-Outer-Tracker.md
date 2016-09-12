@@ -67,8 +67,23 @@ NB : As a convention, the last 2 bits of a DetId are set to :
     <td> Ring / Ladder </td>
     <td> 10 </td>
     <td> 8 </td>
-    <td colspan="2"> increasing ring's z, starting from 1 </td>
-    <td> increasing phi, starting from 1 (at Phi = 0) </td>
+    <td colspan="2"> in increasing rings' z, starting from 1 </td>
+    <td> in increasing phi, starting from 1 (at phi = 0) </td>
+  </tr>
+
+  <tr>
+    <td> Module </td>
+    <td> 2 </td>
+    <td> 8 </td>
+    <td colspan="2"> in increasing phi, starting from 1 (at phi = 0) </td>
+    <td> in increasing z </td>
+  </tr>
+
+ <tr>
+    <td> Module type </td>
+    <td> 0 </td>
+    <td> 2 </td>
+    <td colspan="3"> 1=lower in local s.o.r.(P sensor into PS), 2=upper in local s.o.r.(S sensor into PS), 0=pair </td>
   </tr>
 </table>
 
