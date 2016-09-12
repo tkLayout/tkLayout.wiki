@@ -12,7 +12,7 @@ NB : As a convention, the last 2 bits of a DetId are set to :
 - 2 in case of a upper sensor DetId;
 
 
-## DetId schemes (matching CMSSW_8_1_X Phase 2)
+## DetId schemes (CMSSW_8_1_X Phase 2)
 * Subdetector 5 DetId Scheme (Phase 2 Outer Tracker Barrel)
 
 | Name | start bit | hex mask | bit size | `TrackerTopology` method | Notes |
@@ -40,7 +40,7 @@ NB : As a convention, the last 2 bits of a DetId are set to :
 
 ## **Great ! But HOW TO ... Get DetIds within tkLayout**
 
-1) **Specify the DetId scheme names in the configuration files (at the Tracker hierarchy level)**.  
+**1)** **Specify the DetId scheme names in the configuration files (at the Tracker hierarchy level)**.  
 For example, in order to use the 2 schemes presently available for the Outer Tracker, please add :  
 ``` 
 Tracker Outer {
@@ -49,7 +49,7 @@ Tracker Outer {
 }
 ```
 
-2) Within tkLayout, **DetIds are then accessible in an intuitive way** : 
+**2)** Within tkLayout, **DetIds are then accessible in an intuitive way** : 
 - for each DetectorModule m :  with **m->myDetId()**.
 - for each Sensor s :  with **s->myDetId()**.
 
