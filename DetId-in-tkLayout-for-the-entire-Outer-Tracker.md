@@ -58,9 +58,17 @@ NB : As a convention, the last 2 bits of a DetId are set to :
     <td> Category </td>
     <td> 18 </td>
     <td> 2 </td>
-    <td> 1 : Tilted rings on Z- side </td>
-    <td> 2 : Tilted rings on Z+ side </td>
-    <td> 3 : Flat layer, or Flat part of a tilted layer </td>
+    <td> Tilted rings on Z- side = 1 </td>
+    <td> Tilted rings on Z+ side = 2 </td>
+    <td> Flat layer, or Flat part of a tilted layer = 3 </td>
+  </tr>
+
+  <tr>
+    <td> Ring / Ladder </td>
+    <td> 10 </td>
+    <td> 8 </td>
+    <td colspan="2"> increasing ring's z, starting from 1 </td>
+    <td> increasing phi, starting from 1 (at Phi = 0) </td>
   </tr>
 </table>
 
