@@ -15,7 +15,7 @@ NB : As a convention, the last 2 bits of a DetId are set to :
 ### **HOW TO ... Get DetIds within tkLayout**
 
 1) **Specify the DetId scheme names in the configuration files (at the Tracker hierarchy level)**.  
-For example, in order to use the 2 schemes presently available for the Outer Tracker, please specify :  
+For example, in order to use the 2 schemes presently available for the Outer Tracker, please add :  
 ``` 
 Tracker Outer {
   barrelDetIdScheme Phase2Subdetector5
@@ -27,5 +27,5 @@ Tracker Outer {
 - for each DetectorModule m :  with **m->myDetId()**.
 - for each Sensor s :  with **s->myDetId()**.
 
-NB : Each time you are generating DetIds with tkLayout, please check the warning tab on the website.
+NB : Please check the warning tab on the website.  
 In case of problem, there might be useful information in there !
