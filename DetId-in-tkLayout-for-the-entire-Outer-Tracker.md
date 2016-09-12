@@ -16,9 +16,9 @@ NB : As a convention, the last 2 bits of a DetId are set to :
 <table>
   <tr>
     <td> <b> Name </b> </td>
-    <td> **Start bit** </td>
-    <td> **Size (number of bits)** </td>
-    <td> **Value** </td>
+    <td> <b> Start bit </b> </td>
+    <td> <b> Size (number of bits) </b> </td>
+    <td> <b> Value </b> </td>
   </tr>
   <tr>
     <td colspan="2">Three</td>
