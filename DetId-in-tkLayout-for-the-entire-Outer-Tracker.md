@@ -12,6 +12,32 @@ NB : As a convention, the last 2 bits of a DetId are set to :
 - 2 in case of a upper sensor DetId;
 
 
+
+* Subdetector 5  (`DetId::subDetId() == StripSubdetector::TOB`): Phase2 Outer Tracker Barrel
+
+| Name | start bit | hex mask | bit size | `TrackerTopology` method | Notes |
+|------|-----------|-----------|-----|----|-----|
+| _not used_ | 24 | 0x1 | 1 | | |
+| Layer | 20 | 0xF | 4 | tobLayer(id) or layer(id) | increasing r |
+| _subdetector part_ | 18| 0x3 | 2 | tobSide(id) | 1=rings- 2=rings+ 3=barrel0|
+| Ladder | 10 | 0xFF | 8 | tobRod(id) | increasing abs(z) (rings) or phi(barrel) |
+| Module | 2 | 0xFF | 8 | tobModule(id) | increasing phi (rings) or z(barrel) |
+| Module type | 0 | 0x3 | 2 | tobLower(id) or tobUpper(id) | 1=lower in local s.o.r.(P sensor into PS), 2=upper in local s.o.r.(S sensor into PS), 0=pair |
+
+* Subdetector 4  (`DetId::subDetId() == StripSubdetector::TID`): Phase2 Outer Tracker Endcap
+
+| Name | start bit | hex mask | bit size | `TrackerTopology` method | Notes |
+|------|-----------|-----------|----|-----|----|
+| subdetector part | 23 | 0x3 | 2 | tidSide(id) or side(id) | 1=-ve 2=+ve |
+| _not used_ | 22 | 0x1 | 1 | | |
+| Disk | 18 | 0xF | 4 | tidDisk(id) or side(id) | increasing abs(z) |
+| _Ring_ | 12 | 0x3F | 6 | tidRing(id) | increasing r |
+| Panel | 10 | 0x3 | 2 | _tidOrder(id)_ | always = 1 |
+| Module | 2 | 0xFF | 8 | tidModule(id) | increasing phi |
+| Module type | 0 | 0x3 | 2 | tidLower(id) or tidUpper(id) | 1=lower in local s.o.r.(P sensor into PS), 2=upper in local s.o.r.(S sensor into PS), 0=pair |
+
+
+
 ### **Great ! But HOW TO ... Get DetIds within tkLayout**
 
 1) **Specify the DetId scheme names in the configuration files (at the Tracker hierarchy level)**.  
