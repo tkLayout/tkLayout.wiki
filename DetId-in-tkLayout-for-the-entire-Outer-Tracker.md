@@ -2,9 +2,7 @@ DetId schemas are used in CMSSW_8_1_X, and are presented at Erica's page : https
 Similarly, a DetId schema has been implemented in tkLayout for the entire Outer Tracker.  
 DetIds in tkLayout are matching DetIds in CMSSW (CMSSW_8_1_X, Phase 2).
 
-The relevant DetId schemas are reminded below : 
-- Outer Tracker Barrel :  schema for Phase 2 Subdetector 5 in CMSSW_8_1_X.
-- Outer Tracker Endcaps :  schema for Phase 2 Subdetector 4 in CMSSW_8_1_X.
+The relevant DetId schemas are reminded below.
 
 NB : As a convention, the last 2 bits of a DetId are set to : 
 - 0 in case of a module DetId;
@@ -15,7 +13,7 @@ NB : As a convention, the last 2 bits of a DetId are set to :
 ## DetId schemes (CMSSW_8_1_X Phase 2)
 * Subdetector 5 DetId Scheme (Phase 2 Outer Tracker Barrel)
 
-| Name | start bit | hex mask | bit size | `TrackerTopology` method | Notes |
+| Volume name | start bit | size (number of bits) | Value |
 |------|-----------|-----------|-----|----|-----|
 | _not used_ | 24 | 0x1 | 1 | | |
 | Layer | 20 | 0xF | 4 | tobLayer(id) or layer(id) | increasing r |
