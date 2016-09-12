@@ -21,6 +21,7 @@ NB : As a convention, the last 2 bits of a DetId are set to :
     <td> <b> Value </b> </td>
   </tr>
   <tr>
+    <td> </td>
     <td colspan="2">Three</td>
   </tr>
   <tr>
