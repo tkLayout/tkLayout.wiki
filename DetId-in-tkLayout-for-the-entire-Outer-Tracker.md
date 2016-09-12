@@ -27,5 +27,5 @@ Tracker Outer {
 - for each DetectorModule m :  with **m->myDetId()**.
 - for each Sensor s :  with **s->myDetId()**.
 
-NB : Please check the warning tab on the website !! 
+NB : Please check the 'Warning' tab on the website !! 
 In case of problem, there might be useful information in there.
