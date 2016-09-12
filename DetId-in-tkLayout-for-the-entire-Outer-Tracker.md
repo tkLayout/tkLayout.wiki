@@ -1,11 +1,12 @@
 DetId schemas are used in CMSSW_8_1_X, and are presented at Erica's page : https://github.com/cms-sw/cmssw/blob/CMSSW_8_1_X/Geometry/TrackerNumberingBuilder/README.md  
 Similarly, a DetId schema has been implemented in tkLayout for the entire Outer Tracker.  
-DetiIds in tkLayout are matching DetIds in CMSSW (CMSSW_8_1_X, Phase 2).
+DetIds in tkLayout are matching DetIds in CMSSW (CMSSW_8_1_X, Phase 2).
 
 The relevant DetId schemas are reminded below : 
 - Outer Tracker Barrel :  schema for Phase 2 Subdetector 5 in CMSSW_8_1_X.
 - Outer Tracker Endcaps :  schema for Phase 2 Subdetector 4 in CMSSW_8_1_X.
 
+`**HOW TO ... Get DetIds within tkLayout**`
 tkLayout's users need to specify the DetId scheme names in the configuration files (at the Tracker hierarchy level).
 For example, to use the 2 schemes presently available for the Outer Tracker, one needs to specify : 
 _Tracker Outer {
