@@ -12,8 +12,8 @@ NB : As a convention, the last 2 bits of a DetId are set to :
 - 2 in case of a upper sensor DetId;
 
 
-
-* Subdetector 5  (`DetId::subDetId() == StripSubdetector::TOB`): Phase2 Outer Tracker Barrel
+## DetId schemes (matching CMSSW_8_1_X Phase 2)
+* Subdetector 5 DetId Scheme (Phase 2 Outer Tracker Barrel)
 
 | Name | start bit | hex mask | bit size | `TrackerTopology` method | Notes |
 |------|-----------|-----------|-----|----|-----|
@@ -24,7 +24,7 @@ NB : As a convention, the last 2 bits of a DetId are set to :
 | Module | 2 | 0xFF | 8 | tobModule(id) | increasing phi (rings) or z(barrel) |
 | Module type | 0 | 0x3 | 2 | tobLower(id) or tobUpper(id) | 1=lower in local s.o.r.(P sensor into PS), 2=upper in local s.o.r.(S sensor into PS), 0=pair |
 
-* Subdetector 4  (`DetId::subDetId() == StripSubdetector::TID`): Phase2 Outer Tracker Endcap
+* Subdetector 4 DetId Scheme (Phase 2 Outer Tracker Endcaps)
 
 | Name | start bit | hex mask | bit size | `TrackerTopology` method | Notes |
 |------|-----------|-----------|----|-----|----|
@@ -38,7 +38,7 @@ NB : As a convention, the last 2 bits of a DetId are set to :
 
 
 
-### **Great ! But HOW TO ... Get DetIds within tkLayout**
+## **Great ! But HOW TO ... Get DetIds within tkLayout**
 
 1) **Specify the DetId scheme names in the configuration files (at the Tracker hierarchy level)**.  
 For example, in order to use the 2 schemes presently available for the Outer Tracker, please add :  
