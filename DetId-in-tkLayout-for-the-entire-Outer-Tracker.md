@@ -18,7 +18,7 @@ NB : As a convention, the last 2 bits of a DetId are set to :
     <td> <b> Name </b> </td>
     <td> <b> Start bit </b> </td>
     <td> <b> Size (number of bits) </b> </td>
-    <td> <b> Value </b> </td>
+    <td colspan="3"> <b> Value </b> </td>
   </tr>
 
   <tr>
@@ -30,28 +30,28 @@ NB : As a convention, the last 2 bits of a DetId are set to :
     <td> Tracker </td>
     <td> 28 </td>
     <td> 4 </td>
-    <td> always 1 </td>
+    <td colspan="3"> always 1 </td>
   </tr>
 
   <tr>
     <td> OT Barrel </td>
     <td> 25 </td>
     <td> 3 </td>
-    <td> always 5 (OT Barrel is identified by 205 [100] ≡ 5) </td>
+    <td colspan="3"> always 5 (OT Barrel is identified by 205 [100] ≡ 5) </td>
   </tr>
 
   <tr>
     <td> _not used_ </td>
     <td> 24 </td>
     <td> 1 </td>
-    <td> always 0 </td>
+    <td colspan="3"> always 0 </td>
   </tr>
 
   <tr>
     <td> Layer </td>
     <td> 20 </td>
     <td> 4 </td>
-    <td> in increasing r, starting from 1 </td>
+    <td colspan="3"> in increasing r, starting from 1 </td>
   </tr>
 
   <tr>
