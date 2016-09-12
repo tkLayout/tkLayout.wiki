@@ -22,11 +22,6 @@ NB : As a convention, the last 2 bits of a DetId are set to :
   </tr>
 
   <tr>
-    <td> </td>
-    <td colspan="2">Three</td>
-  </tr>
-
-  <tr>
     <td> Tracker </td>
     <td> 28 </td>
     <td> 4 </td>
