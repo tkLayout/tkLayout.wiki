@@ -20,15 +20,47 @@ NB : As a convention, the last 2 bits of a DetId are set to :
     <td> <b> Size (number of bits) </b> </td>
     <td> <b> Value </b> </td>
   </tr>
+
   <tr>
     <td> </td>
     <td colspan="2">Three</td>
   </tr>
+
   <tr>
     <td> Tracker </td>
     <td> 28 </td>
     <td> 4 </td>
     <td> always 1 </td>
+  </tr>
+
+  <tr>
+    <td> OT Barrel </td>
+    <td> 25 </td>
+    <td> 3 </td>
+    <td> always 5 (OT Barrel is identified by 205 [100] ≡ 5) </td>
+  </tr>
+
+  <tr>
+    <td> _not used_ </td>
+    <td> 24 </td>
+    <td> 1 </td>
+    <td> always 0 </td>
+  </tr>
+
+  <tr>
+    <td> Layer </td>
+    <td> 20 </td>
+    <td> 4 </td>
+    <td> in increasing r, starting from 1 </td>
+  </tr>
+
+  <tr>
+    <td> Category </td>
+    <td> 18 </td>
+    <td> 2 </td>
+    <td> 1 : Tilted rings on Z- side </td>
+    <td> 2 : Tilted rings on Z+ side </td>
+    <td> 3 : Flat layer, or Flat part of a tilted layer </td>
   </tr>
 </table>
 
