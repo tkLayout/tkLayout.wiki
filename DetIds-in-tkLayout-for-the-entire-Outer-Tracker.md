@@ -148,7 +148,7 @@ The relevant DetId schemas are reminded below.
     <td> Module type </td>
     <td> 0 </td>
     <td> 2 </td>
-    <td> lower sensor (for example for PS module, P sensor): 1 <br> upper sensor (for example for PS module, S sensor): 2 <br> pair of sensors: 0 </td>
+    <td> <ul> <li> lower sensor (for example for PS module, P sensor): 1 </li> <li> upper sensor (for example for PS module, S sensor): 2 </li> <li> pair of sensors: 0 </li> </ul> </td>
   </tr>
 </table>
 
