@@ -106,7 +106,7 @@ The relevant DetId schemas are reminded below.
     <td> Z side </td>
     <td> 23 </td>
     <td> 2 </td>
-    <td> <ul> <li> Z- side: 1 </li> <li> <br> Z+ side: 2 </li> </ul> </td>
+    <td> <ul> <li> Z- side: 1 </li> <li> Z+ side: 2 </li> </ul> </td>
   </tr>
 
   <tr>
