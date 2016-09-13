@@ -73,7 +73,7 @@ The relevant DetId schemas are reminded below.
     <td> Module type </td>
     <td> 0 </td>
     <td> 2 </td>
-    <td colspan="3"> lower sensor: 1 (for example for PS module, P sensor) <br> upper sensor: 2 (for example for PS module, S sensor) <br> pair of sensors: 0 </td>
+    <td colspan="3"> lower sensor (for example for PS module, P sensor): 1 <br> upper sensor (for example for PS module, S sensor): 2 <br> pair of sensors: 0 </td>
   </tr>
 </table>
 
@@ -106,7 +106,7 @@ The relevant DetId schemas are reminded below.
     <td> Z side </td>
     <td> 23 </td>
     <td> 2 </td>
-    <td> Z- side : 1 <br> Z+ side : 2 </td>
+    <td> Z- side: 1 <br> Z+ side: 2 </td>
   </tr>
 
   <tr>
@@ -148,7 +148,7 @@ The relevant DetId schemas are reminded below.
     <td> Module type </td>
     <td> 0 </td>
     <td> 2 </td>
-    <td> lower sensor: 1 (for example for PS module, P sensor) <br> upper sensor: 2 (for example for PS module, S sensor) <br> pair of sensors: 0 </td>
+    <td> lower sensor (for example for PS module, P sensor): 1 <br> upper sensor (for example for PS module, S sensor): 2 <br> pair of sensors: 0 </td>
   </tr>
 </table>
 
