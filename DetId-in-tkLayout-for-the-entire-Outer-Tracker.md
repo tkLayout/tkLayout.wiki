@@ -62,7 +62,7 @@ NB : As a convention, the last 2 bits of a DetId are set to :
     <td> Ring / Ladder </td>
     <td> 10 </td>
     <td> 8 </td>
-    <td colspan="2"> in increasing rings' z, starting from 1 </td>
+    <td colspan="2"> in increasing rings' average z, starting from 1 </td>
     <td> in increasing phi, starting from 1 (1 at phi = 0) </td>
   </tr>
 
