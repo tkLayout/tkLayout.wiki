@@ -4,11 +4,6 @@ DetIds in tkLayout are matching DetIds in CMSSW (CMSSW_8_1_X, Phase 2).
 
 The relevant DetId schemas are reminded below.
 
-NB : As a convention, the last 2 bits of a DetId are set to : 
-- 0 in case of a module DetId;
-- 1 in case of a lower sensor DetId;
-- 2 in case of a upper sensor DetId;
-
 
 ## DetId schemes (CMSSW_8_1_X Phase 2)
 * Subdetector 5 DetId Scheme (Phase 2 Outer Tracker Barrel)
@@ -109,6 +104,7 @@ Tracker Outer {
   endcapDetIdScheme Phase2Subdetector4
 }
 ```
+These are the 2 DetId schemes presented above.
 
 **2) Within tkLayout, DetIds are then accessible in an intuitive way** : 
 - for each DetectorModule m :  with **m->myDetId()**.
