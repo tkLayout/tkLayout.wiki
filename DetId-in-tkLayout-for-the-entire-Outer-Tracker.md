@@ -36,7 +36,7 @@ NB : As a convention, the last 2 bits of a DetId are set to :
   </tr>
 
   <tr>
-    <td> _not used_ </td>
+    <td> <i> not used </i> </td>
     <td> 24 </td>
     <td> 1 </td>
     <td colspan="3"> always 0 </td>
