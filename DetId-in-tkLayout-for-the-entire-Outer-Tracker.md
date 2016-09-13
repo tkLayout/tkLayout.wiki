@@ -94,7 +94,7 @@ NB : As a convention, the last 2 bits of a DetId are set to :
 | Disk | 18 | 4 | in increasing abs(z), starting from 1 |
 | Ring | 12 | 6 | in increasing r, starting from 1 |
 | _not used (ex-Panel)_ | 10 | 2 | always 1 |
-| Module | 2 | 8 | in increasing phi, starting from 1 (1 at phi = 0) |
+| Module | 2 | 8 | in increasing phi, starting from 1 (1 at the smallest phi > 0) |
 | Module type | 0 | 2 | lower sensor : 1 (for example for PS module, P sensor), upper sensor : 2 (for example for PS module, S sensor), pair of sensors : 0 |
 
 
