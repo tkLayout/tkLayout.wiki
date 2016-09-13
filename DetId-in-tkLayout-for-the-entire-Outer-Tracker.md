@@ -15,10 +15,12 @@ NB : As a convention, the last 2 bits of a DetId are set to :
 
 <table>
   <tr>
+    <center>
     <td> <b> Name </b> </td>
     <td> <b> Start bit </b> </td>
     <td> <b> Size (number of bits) </b> </td>
     <td colspan="3"> <b> Value </b> </td>
+    </center>
   </tr>
 
   <tr>
