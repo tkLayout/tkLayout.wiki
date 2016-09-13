@@ -17,7 +17,7 @@ NB : As a convention, the last 2 bits of a DetId are set to :
   <tr>
 <style>
 p { text-align:center; }
-</style>
+
 
 
 
@@ -27,6 +27,7 @@ p { text-align:center; }
     <td> <b> Size (number of bits) </b> </td>
     <td colspan="3"> <b> Value </b> </td>
     </p>
+</style>
   </tr>
 
   <tr>
