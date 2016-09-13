@@ -87,6 +87,8 @@ NB : As a convention, the last 2 bits of a DetId are set to :
 
 | Name | Start bit | Size (number of bits) | Value |
 |------|-----------|-----------|----|
+| Tracker | 28 | 4 | always 1 |
+| OT Endcaps | 25 | 3 | always 4 (OT Endcaps is identified by 204 [100] ≡ 4) |
 | subdetector part | 23 | 0x3 | 2 | tidSide(id) or side(id) | 1=-ve 2=+ve |
 | _not used_ | 22 | 0x1 | 1 | | |
 | Disk | 18 | 0xF | 4 | tidDisk(id) or side(id) | increasing abs(z) |
