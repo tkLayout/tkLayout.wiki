@@ -154,19 +154,6 @@ The relevant DetId schemas are reminded below.
   </tr>
 </table>
 
-| Name | Start bit | Size (number of bits) | Value |
-|------|-----------|-----------|----|
-| Tracker | 28 | 4 | always 1 |
-| OT Endcaps | 25 | 3 | always 4 (OT Endcaps is identified by 204 [100] ≡ 4) |
-| Z side | 23 | 2 | Z- side : 1, Z+ side : 2 |
-| _not used_ | 22 | 1 | always 0 |
-| Disk | 18 | 4 | in increasing abs(z), starting from 1 |
-| Ring | 12 | 6 | in increasing r, starting from 1 |
-| _not used (ex-Panel)_ | 10 | 2 | always 1 |
-| Module | 2 | 8 | in increasing phi, starting from 1 (1 for the smallest phi > 0) |
-| Module type | 0 | 2 | lower sensor : 1 (for example for PS module, P sensor), upper sensor : 2 (for example for PS module, S sensor), pair of sensors : 0 |
-
-
 
 ## **Great ! But HOW TO ... Get DetIds with tkLayout**
 
