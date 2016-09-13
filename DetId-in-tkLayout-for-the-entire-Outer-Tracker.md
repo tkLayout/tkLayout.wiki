@@ -63,14 +63,14 @@ NB : As a convention, the last 2 bits of a DetId are set to :
     <td> 10 </td>
     <td> 8 </td>
     <td colspan="2"> in increasing rings' average z, starting from 1 </td>
-    <td> in increasing rods' phi, starting from 1 <br> (1 at phi = 0) </td>
+    <td> in increasing rods' phi, starting from 1 <br> (1 at the smallest phi > 0) </td>
   </tr>
 
   <tr>
     <td> Module </td>
     <td> 2 </td>
     <td> 8 </td>
-    <td colspan="2"> in increasing phi, starting from 1 <br> (1 at phi = 0) </td>
+    <td colspan="2"> in increasing phi, starting from 1 <br> (1 at the smallest phi > 0) </td>
     <td> in increasing z, starting from 1 </td>
   </tr>
 
