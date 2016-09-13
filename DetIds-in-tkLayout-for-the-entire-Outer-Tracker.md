@@ -99,7 +99,7 @@ The relevant DetId schemas are reminded below.
     <td> OT Endcaps </td>
     <td> 25 </td>
     <td> 3 </td>
-    <td> always 4 <br> (OT Endcaps is identified by 204 [100] ≡ 4) </td>
+    <td> always 4 <br> (OT Endcaps is identified by <br> 204 [100] ≡ 4) </td>
   </tr>
 
   <tr>
