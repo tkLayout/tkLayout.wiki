@@ -53,9 +53,9 @@ NB : As a convention, the last 2 bits of a DetId are set to :
     <td> Category </td>
     <td> 18 </td>
     <td> 2 </td>
-    <td> Tilted rings on Z- side : <br> 1 </td>
-    <td> Tilted rings on Z+ side : <br> 2 </td>
-    <td> Flat layer, or Flat part of a tilted layer : <br> 3 </td>
+    <td> Tilted rings on Z- side: <br> 1 </td>
+    <td> Tilted rings on Z+ side: <br> 2 </td>
+    <td> Flat layer, or Flat part of a tilted layer: <br> 3 </td>
   </tr>
 
   <tr>
@@ -63,14 +63,14 @@ NB : As a convention, the last 2 bits of a DetId are set to :
     <td> 10 </td>
     <td> 8 </td>
     <td colspan="2"> in increasing rings' average z, starting from 1 </td>
-    <td> in increasing phi, starting from 1 (1 at phi = 0) </td>
+    <td> in increasing phi, starting from 1 <br> (1 at phi = 0) </td>
   </tr>
 
   <tr>
     <td> Module </td>
     <td> 2 </td>
     <td> 8 </td>
-    <td colspan="2"> in increasing phi, starting from 1 (1 at phi = 0) </td>
+    <td colspan="2"> in increasing phi, starting from 1 <br> (1 at phi = 0) </td>
     <td> in increasing z, starting from 1 </td>
   </tr>
 
@@ -78,7 +78,7 @@ NB : As a convention, the last 2 bits of a DetId are set to :
     <td> Module type </td>
     <td> 0 </td>
     <td> 2 </td>
-    <td colspan="3"> lower sensor : 1 (for example for PS module, P sensor) <br> upper sensor : 2 (for example for PS module, S sensor) <br> pair of sensors : 0 </td>
+    <td colspan="3"> lower sensor: 1 (for example for PS module, P sensor) <br> upper sensor: 2 (for example for PS module, S sensor) <br> pair of sensors: 0 </td>
   </tr>
 </table>
 
