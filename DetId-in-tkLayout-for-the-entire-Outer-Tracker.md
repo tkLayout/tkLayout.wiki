@@ -32,7 +32,7 @@ NB : As a convention, the last 2 bits of a DetId are set to :
     <td> OT Barrel </td>
     <td> 25 </td>
     <td> 3 </td>
-    <td colspan="3"> always 5 (OT Barrel is identified by 205 [100] ≡ 5) </td>
+    <td colspan="3"> always 5 <br> (OT Barrel is identified by 205 [100] ≡ 5) </td>
   </tr>
 
   <tr>
