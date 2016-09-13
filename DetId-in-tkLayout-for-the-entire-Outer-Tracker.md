@@ -89,13 +89,13 @@ NB : As a convention, the last 2 bits of a DetId are set to :
 |------|-----------|-----------|----|
 | Tracker | 28 | 4 | always 1 |
 | OT Endcaps | 25 | 3 | always 4 (OT Endcaps is identified by 204 [100] ≡ 4) |
-| subdetector part | 23 | 0x3 | 2 | tidSide(id) or side(id) | 1=-ve 2=+ve |
-| _not used_ | 22 | 0x1 | 1 | | |
-| Disk | 18 | 0xF | 4 | tidDisk(id) or side(id) | increasing abs(z) |
-| _Ring_ | 12 | 0x3F | 6 | tidRing(id) | increasing r |
-| Panel | 10 | 0x3 | 2 | _tidOrder(id)_ | always = 1 |
-| Module | 2 | 0xFF | 8 | tidModule(id) | increasing phi |
-| Module type | 0 | 0x3 | 2 | tidLower(id) or tidUpper(id) | 1=lower in local s.o.r.(P sensor into PS), 2=upper in local s.o.r.(S sensor into PS), 0=pair |
+| Z side | 23 | 2 | Z- side : 1, Z+ side : 2 |
+| _not used_ | 22 | 1 | always 0 |
+| Disk | 18 | 4 | in increasing abs(z), starting from 1 |
+| Ring | 12 | 6 | in increasing r, starting from 1 |
+| _not used (ex-Panel)_ | 10 | 2 | always 1 |
+| Module | 2 | 8 | in increasing phi, starting from 1 (1 at phi = 0) |
+| Module type | 0 | 2 | lower sensor : 1 (for example for PS module, P sensor), upper sensor : 2 (for example for PS module, S sensor), pair of sensors : 0 |
 
 
 
@@ -110,7 +110,7 @@ Tracker Outer {
 }
 ```
 
-**2)** Within tkLayout, **DetIds are then accessible in an intuitive way** : 
+**2) Within tkLayout, DetIds are then accessible in an intuitive way** : 
 - for each DetectorModule m :  with **m->myDetId()**.
 - for each Sensor s :  with **s->myDetId()**.
 
