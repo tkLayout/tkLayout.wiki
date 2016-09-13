@@ -12,7 +12,7 @@ The relevant DetId schemas are reminded below.
   <tr>
     <td> <b> Name </b> </td>
     <td> <b> Start bit </b> </td>
-    <td> <b> Size (number of bits) </b> </td>
+    <td> <b> Size <br> (number of bits) </b> </td>
     <td colspan="3"> <b> Value </b> </td>
   </tr>
 
