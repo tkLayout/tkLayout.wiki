@@ -78,7 +78,81 @@ The relevant DetId schemas are reminded below.
 </table>
 
 
+
+
 * Subdetector 4 DetId Scheme (Phase 2 Outer Tracker Endcaps)
+
+<table>
+  <tr>
+    <td> <b> Name </b> </td>
+    <td> <b> Start bit </b> </td>
+    <td> <b> Size (number of bits) </b> </td>
+    <td> <b> Value </b> </td>
+  </tr>
+
+  <tr>
+    <td> Tracker </td>
+    <td> 28 </td>
+    <td> 4 </td>
+    <td> always 1 </td>
+  </tr>
+
+  <tr>
+    <td> OT Endcaps </td>
+    <td> 25 </td>
+    <td> 3 </td>
+    <td> always 4 <br> (OT Endcaps is identified by 204 [100] ≡ 4) </td>
+  </tr>
+
+  <tr>
+    <td> Z side </td>
+    <td> 23 </td>
+    <td> 2 </td>
+    <td> Z- side : 1, Z+ side : 2 </td>
+  </tr>
+
+  <tr>
+    <td> <i> not used </i> </td>
+    <td> 22 </td>
+    <td> 1 </td>
+    <td> always 0 </td>
+  </tr>
+
+  <tr>
+    <td> Disk </td>
+    <td> 18 </td>
+    <td> 4 </td>
+    <td> in increasing abs(z), starting from 1 </td>
+  </tr>
+
+  <tr>
+    <td> Ring </td>
+    <td> 12 </td>
+    <td> 6 </td>
+    <td> in increasing r, starting from 1 </td>
+  </tr>
+
+  <tr>
+    <td> <i> not used (ex-Panel) </i> </td>
+    <td> 10 </td>
+    <td> 2 </td>
+    <td> always 1 </td>
+  </tr>
+
+  <tr>
+    <td> Module </td>
+    <td> 2 </td>
+    <td> 8 </td>
+    <td> in increasing phi, starting from 1 (1 for the smallest phi > 0) </td>
+  </tr>
+
+  <tr>
+    <td> Module type </td>
+    <td> 0 </td>
+    <td> 2 </td>
+    <td> lower sensor: 1 (for example for PS module, P sensor) <br> upper sensor: 2 (for example for PS module, S sensor) <br> pair of sensors: 0 </td>
+  </tr>
+</table>
 
 | Name | Start bit | Size (number of bits) | Value |
 |------|-----------|-----------|----|
