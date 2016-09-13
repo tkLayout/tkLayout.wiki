@@ -1,7 +1,8 @@
 Users manual:
 * [[Installation guide|Installation-guide]] to get started
 * Description of [[Configuration-files]]
-* Layout analysis options are described by running `tkLayout --help`
+* Layout analysis options are described by running `tkLayout --help`  
+
 * [Tilted layer with automatic modules placement : How to use it](https://github.com/tkLayout/tkLayout/wiki/Tilted-layer-with-automatic-modules-placement-:-How-to-use-it)
 * [DetIds in tkLayout for the entire Outer Tracker](https://github.com/tkLayout/tkLayout/wiki/DetId-in-tkLayout-for-the-entire-Outer-Tracker)
 * [[Exporting a layout to CMSSW|Export-tkLayout-geometry-to-CMSSW]]
