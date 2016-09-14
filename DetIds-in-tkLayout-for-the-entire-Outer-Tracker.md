@@ -173,6 +173,6 @@ NB: Please check the 'Warning' tab on the website !!
 In case of problem, there might be useful information in there.
 
 **3) On tkLayout's website, DetIds are accessible on the geometry and info tabs**.   
-Please look at the enclosed files at the bottom of the web pages.  
+Please look at the csv files at the bottom of the web pages.  
 
 NB: DetIds are not implemented for the Pixel for the moment (set to 0).
