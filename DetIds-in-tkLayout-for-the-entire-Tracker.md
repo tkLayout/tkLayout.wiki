@@ -230,8 +230,13 @@ Tracker Outer {
   endcapDetIdScheme Phase2Subdetector4
 }
 ```
-These are the 2 DetId schemes presented above for the Outer Tracker.
-
+For example, for the Inner Tracker, in order to use the schemes presently available :  
+``` 
+Tracker Inner {
+  barrelDetIdScheme Phase2Subdetector1
+  endcapDetIdScheme Phase2Subdetector4
+}
+```
 **2) Within tkLayout, DetIds are then accessible in an intuitive way** : 
 - for each DetectorModule m :  with **m->myDetId()**.
 - for each Sensor s :  with **s->myDetId()**.
