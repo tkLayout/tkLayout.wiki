@@ -216,21 +216,21 @@ The relevant DetId schemas are reminded below.
 
 * Subdetector 2 DetId Scheme (Phase 2 Inner Tracker Endcaps)
 
-Nearly same scheme as for Subdetector 4.
+Nearly same scheme as for Subdetector 4.  
 Only one difference : IT Endcaps is identified by 202 [100] ≡ 2.
 
 
 ## **Great ! But HOW TO ... Get DetIds with tkLayout**
 
-**1)** **Specify the DetId scheme names in the configuration files (at the Tracker hierarchy level)**.  
-For example, in order to use the 2 schemes presently available for the Outer Tracker, please add :  
+**1)** **Specify the DetId scheme names in the configuration files (at the Outer Tracker / Inner Tracker hierarchy level)**.  
+For example, for the Outer Tracker, in order to use the schemes presently available :  
 ``` 
 Tracker Outer {
   barrelDetIdScheme Phase2Subdetector5
   endcapDetIdScheme Phase2Subdetector4
 }
 ```
-These are the 2 DetId schemes presented above.
+These are the 2 DetId schemes presented above for the Outer Tracker.
 
 **2) Within tkLayout, DetIds are then accessible in an intuitive way** : 
 - for each DetectorModule m :  with **m->myDetId()**.
@@ -241,5 +241,3 @@ In case of problem, there might be useful information in there.
 
 **3) On tkLayout's website, DetIds are accessible on the geometry and info tabs**.   
 Please look at the csv files at the bottom of the web pages.  
-
-NB: DetIds are not implemented for the Pixel for the moment (set to 0).
