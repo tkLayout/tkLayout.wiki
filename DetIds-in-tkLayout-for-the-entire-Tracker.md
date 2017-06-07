@@ -171,10 +171,10 @@ The relevant DetId schemas are reminded below.
   </tr>
 
   <tr>
-    <td> OT Barrel </td>
+    <td> IT Barrel </td>
     <td> 25 </td>
     <td> 3 </td>
-    <td> always 5 <br> (OT Barrel is identified by 205 [100] ≡ 5) </td>
+    <td> always 1 <br> (IT Barrel is identified by 201 [100] ≡ 1) </td>
   </tr>
 
   <tr>
@@ -216,7 +216,8 @@ The relevant DetId schemas are reminded below.
 
 * Subdetector 2 DetId Scheme (Phase 2 Inner Tracker Endcaps)
 
-Same scheme as Subdetector 4 DetId Scheme.
+Nearly same scheme as for Subdetector 4.
+Only one difference : IT Endcaps is identified by 202 [100] ≡ 2.
 
 
 ## **Great ! But HOW TO ... Get DetIds with tkLayout**
