@@ -1,5 +1,5 @@
 DetId schemas used in CMSSW_8_1_X are presented at Erica's page : https://github.com/cms-sw/cmssw/blob/CMSSW_8_1_X/Geometry/TrackerNumberingBuilder/README.md  
-Similarly, a DetId schema has been implemented in tkLayout for the entire Outer Tracker.  
+Similarly, a DetId schema has been implemented in tkLayout for the entire Tracker.  
 DetIds in tkLayout are matching DetIds in CMSSW (CMSSW_8_1_X, Phase 2).
 
 The relevant DetId schemas are reminded below.
@@ -151,6 +151,10 @@ The relevant DetId schemas are reminded below.
     <td> <li> lower sensor (for example for PS module, P sensor): 1 </li> <li> upper sensor (for example for PS module, S sensor): 2 </li> <li> pair of sensors: 0 </li> </td>
   </tr>
 </table>
+
+
+## DetId schemes (CMSSW_8_1_X Phase 2)
+* Subdetector 1 DetId Scheme (Phase 2 Inner Tracker Barrel)
 
 
 ## **Great ! But HOW TO ... Get DetIds with tkLayout**
