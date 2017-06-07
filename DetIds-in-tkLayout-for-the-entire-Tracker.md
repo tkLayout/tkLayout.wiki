@@ -153,8 +153,10 @@ The relevant DetId schemas are reminded below.
 </table>
 
 
-## DetId schemes (CMSSW_8_1_X Phase 2)
 * Subdetector 1 DetId Scheme (Phase 2 Inner Tracker Barrel)
+
+
+* Subdetector 2 DetId Scheme (Phase 2 Inner Tracker Endcap)
 
 
 ## **Great ! But HOW TO ... Get DetIds with tkLayout**
