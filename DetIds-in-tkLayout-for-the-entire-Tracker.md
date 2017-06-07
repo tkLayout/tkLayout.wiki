@@ -156,7 +156,7 @@ The relevant DetId schemas are reminded below.
 * Subdetector 1 DetId Scheme (Phase 2 Inner Tracker Barrel)
 
 
-* Subdetector 2 DetId Scheme (Phase 2 Inner Tracker Endcap)
+* Subdetector 2 DetId Scheme (Phase 2 Inner Tracker Endcaps)
 
 
 ## **Great ! But HOW TO ... Get DetIds with tkLayout**
