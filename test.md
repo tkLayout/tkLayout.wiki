@@ -21,9 +21,9 @@
 
 ### Test TelescopeDigiGeometry
 
-(Is called Tracker for the moment, but is on the actual telescope geometry, just need to be renamed :))   
+NB: Is called TrackerDigiGeometry for the moment, but is on the actual telescope geometry, just need to be renamed :)     
 
-NB: This is not the DIGI step! But this will be directly used by the Digitizer.  
+This is obviously not the DIGI step! But this geometry is the one directly used by the Digitizer.  
 
     cmsRun Geometry/TrackerGeometryBuilder/test/tracker_cfg.py
 
