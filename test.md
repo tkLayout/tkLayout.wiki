@@ -1,41 +1,47 @@
-### Visualize DDGeometry on Fireworks
+<table>
+  <tr>
+    <td> <b> Tracker Geometry </b> </td>
+    <td> <b> PixelTelescope geometry </b> </td>
+    <td> <b> Notes <br> (number of bits) </b> </td>
+  </tr>
 
-    cmsRun Fireworks/Geometry/python/dumpSimGeometry_cfg.py tag=Telescope out=simGeoTelescope.root
-    cmsShow --sim-geom-file simGeoTelescope.root -c $CMSSW_RELEASE_BASE/src/Fireworks/Core/macros/simGeo.fwc
+  <tr>
+    <td> Geometry.CMSCommonData.cmsExtendedGeometry2023D21XML_cfi  </td>
+    <td> Geometry.TrackerPhase2TestBeam.Phase2TestBeamGeometryXML_cfi    </td>
+    <td> DD Geometry. </td>
+  </tr>
 
+  <tr>
+    <td> Geometry.TrackerNumberingBuilder.trackerNumberingGeometry_cfi    </td>
+    <td> Geometry.TrackerPhase2TestBeam.telescopeGeometryNumbering_cfi    </td>
+    <td> Geometry is ordered and DetIds are assigned. </td>
+  </tr>
 
-### Print DetIds and associated coordinates. 
-
-    cmsRun Geometry/TrackerPhase2TestBeam/test/printDetIds_cfg.py
-
-
-### Produce the DetIds, numRows, numCols mapping file 
-
-    cmsRun SLHCUpgradeSimulations/Geometry/test/printGeometry_pixelTelescope_cfg.py
-
-
-### Test topology 
-
-    cmsRun Geometry/TrackerPhase2TestBeam/test/printTelescopeTopology_cfg.py
-
-
-### Test TelescopeDigiGeometry
-
-NB: Is called TrackerDigiGeometry for the moment, but is on the actual telescope geometry, just need to be renamed :)     
-
-This is obviously not the DIGI step! But this geometry is the one directly used by the Digitizer.  
-
-    cmsRun Geometry/TrackerGeometryBuilder/test/tracker_cfg.py
+  <tr>
+    <td> Geometry.TrackerGeometryBuilder.trackerParameters_cfi       </td>
+    <td> Geometry.TrackerPhase2TestBeam.telescopeParameters_cfi      </td>
+    <td> Read parameters from DD (actually, DetId sheme only). </td>
+  </tr>
 
 
-### GEM_SIM step 
+  <tr>
+    <td> Geometry.TrackerNumberingBuilder.trackerTopology_cfi      </td>
+    <td>  Geometry.TrackerPhase2TestBeam.telescopeTopology_cfi         </td>
+    <td>  Allow to get the layer, or plane, or whether a sensor is inner or outer, etc.. from a given DetId. </td>
+  </tr>
 
-    cmsRun Geometry/TrackerPhase2TestBeam/python/TrackerPhase2TestBeam_GEN_SIM_cfg.py
+  <tr>
+    <td> Geometry.TrackerGeometryBuilder.trackerGeometry_cfi     </td>
+    <td>  Geometry.TrackerGeometryBuilder.trackerGeometry_cfi          </td>
+    <td>  Full geometry, as used by the Digitizer. NB: Already operational on telescope geometry, but needs to be renamed to telescopeGeometry_cfi and moved to Phase2TestBeam package. </td>
+  </tr>
 
-### Produce SimHit map
+  <tr>
+    <td> SLHCUpgradeSimulations.Geometry.fakeConditions_phase2TkTiltedBase_cff   </td>
+    <td>   ?            </td>
+    <td> Not tuned yet. </td>
+  </tr>
 
-    cmsRun Geometry/TrackerPhase2TestBeam/python/TrackerPhase2TestBeam_GEN_SIM_cfg.py    
-NB: GEM_SIM step required, obviously.   
+The work so far more or less creates, for the telescope, the equivalent of the full TrackerNumberingBuilder and TrackerGeometry packages.
 
-    cmsRun Geometry/TrackerPhase2TestBeam/test/plotSimHitMap_cfg.py                 
-NB: Analyzer in charge of actually plotting the SimHit map.
+</table>
