@@ -1,4 +1,4 @@
-# ** Visualize DDGeometry on Fireworks **  
+### Visualize DDGeometry on Fireworks
 
     cmsRun Fireworks/Geometry/python/dumpSimGeometry_cfg.py tag=Telescope out=simGeoTelescope.root
     cmsShow --sim-geom-file simGeoTelescope.root -c $CMSSW_RELEASE_BASE/src/Fireworks/Core/macros/simGeo.fwc
