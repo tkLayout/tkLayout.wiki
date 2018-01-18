@@ -2,7 +2,7 @@
   <tr>
     <td> <b> Tracker Geometry </b> </td>
     <td> <b> PixelTelescope geometry </b> </td>
-    <td> <b> Notes <br> (number of bits) </b> </td>
+    <td> <b> Notes </b> </td>
   </tr>
 
   <tr>
@@ -42,6 +42,7 @@
     <td> Not tuned yet. </td>
   </tr>
 
-The work so far more or less creates, for the telescope, the equivalent of the full TrackerNumberingBuilder and TrackerGeometry packages.
-
 </table>
+
+
+The work so far more or less creates, for the telescope, the equivalent of the full TrackerNumberingBuilder and TrackerGeometry packages.
