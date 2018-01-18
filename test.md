@@ -6,13 +6,13 @@
   </tr>
 
   <tr>
-    <td> Geometry.CMSCommonData.cmsExtendedGeometry2023D21XML_cfi  </td>
+    <td> Geometry.CMSCommonData.cmsExtendedGeometry2023D21XML_cfi </td>
     <td> Geometry.TrackerPhase2TestBeam.Phase2TestBeamGeometryXML_cfi    </td>
     <td> DD Geometry. </td>
   </tr>
 
   <tr>
-    <td> Geometry.TrackerNumberingBuilder.trackerNumberingGeometry_cfi    </td>
+    <td> Geometry.TrackerNumberingBuilder.trackerNumberingGeometry_cfi  </td>
     <td> Geometry.TrackerPhase2TestBeam.telescopeGeometryNumbering_cfi    </td>
     <td> Geometry is ordered and DetIds are assigned. </td>
   </tr>
@@ -25,7 +25,7 @@
 
 
   <tr>
-    <td> Geometry.TrackerNumberingBuilder.trackerTopology_cfi      </td>
+    <td> Geometry.TrackerNumberingBuilder.trackerTopology_cfi   </td>
     <td>  Geometry.TrackerPhase2TestBeam.telescopeTopology_cfi         </td>
     <td>  Allow to get the layer, or plane, or whether a sensor is inner or outer, etc.. from a given DetId. </td>
   </tr>
