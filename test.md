@@ -3,21 +3,21 @@
     <td> <b> Name </b> </td>
     <td> <b> Start bit </b> </td>
     <td> <b> Size <br> (number of bits) </b> </td>
-    <td colspan="3"> <b> Value </b> </td>
+    <td colspan="2"> <b> Value </b> </td>
   </tr>
 
   <tr>
     <td> Telescope </td>
     <td> 28 </td>
     <td> 4 </td>
-    <td> always 8 </td>
+    <td colspan="2"> always 8 </td>
   </tr>
 
   <tr>
-    <td> OT Barrel </td>
+    <td> DUTsContainer or Arm </td>
     <td> 25 </td>
     <td> 3 </td>
-    <td colspan="3"> always 5 <br> (OT Barrel is identified by 205 [100] ≡ 5) </td>
+    <td colspan="3"> <br> Arm (Z-) end: 1, DUTs Container: 2, Arm (Z-) end: 3 </td>
   </tr>
 
   <tr>
