@@ -7,10 +7,10 @@
   </tr>
 
   <tr>
-    <td> Tracker </td>
+    <td> Telescope </td>
     <td> 28 </td>
     <td> 4 </td>
-    <td colspan="3"> always 1 </td>
+    <td> always 8 </td>
   </tr>
 
   <tr>
