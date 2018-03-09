@@ -1,4 +1,4 @@
-Pixel Telescope DetId scheme   
+### Pixel Telescope DetId scheme   
 <table>
   <tr>
     <td> <b> Name </b> </td>
@@ -50,7 +50,7 @@ Pixel Telescope DetId scheme
 
          
 
-Parallel Tracker <-> Pixel Telescope   
+### Tracker <-> Pixel Telescope parallel
 <table>
   <tr>
     <td> <b> Tracker Geometry </b> </td>
