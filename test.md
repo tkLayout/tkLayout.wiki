@@ -14,16 +14,16 @@
   </tr>
 
   <tr>
-    <td> DUT(s) Container or Arm </td>
+    <td> DUT(s) Container or Telescope Arm </td>
     <td> 25 </td>
     <td> 3 </td>
     <td> DUT(s) Container: <br> 2 </td>
-    <td> Arm on (-Z) end: <br> 1 </td>
-    <td> Arm on (+Z) end: <br> 3 </td>
+    <td> Telescope Arm, (-Z) end: <br> 1 </td>
+    <td> Telescope Arm, (+Z) end: <br> 3 </td>
   </tr>
 
   <tr>
-    <td> |Z| Plane </td>
+    <td> DUT or Telescope Plane </td>
     <td> 4 </td>
     <td> 21 </td>
     <td> from 1 to the number of DUTs (sorted in |Z|) </td>
