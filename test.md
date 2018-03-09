@@ -42,7 +42,7 @@
     <td> Module type </td>
     <td> 0 </td>
     <td> 2 </td>
-    <td colspan="1"> <li> inner sensor (for example for PS module, P sensor): 1 </li> <li> outer sensor (for example for PS module, S sensor): 2 </li> </td>
+    <td colspan="1"> <li> inner sensor (for example, P sensor in PS module, ): 1 </li> <li> outer sensor (for example, S sensor in PS module): 2 </li> </td>
     <td colspan="2"> always 0 </td>
   </tr>
 </table>
