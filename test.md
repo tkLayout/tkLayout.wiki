@@ -23,48 +23,26 @@
   </tr>
 
   <tr>
-    <td> <i> not used </i> </td>
-    <td> 24 </td>
-    <td> 1 </td>
-    <td colspan="3"> always 0 </td>
-  </tr>
-
-  <tr>
-    <td> Layer </td>
-    <td> 20 </td>
+    <td> Plane sorted in |Z| </td>
     <td> 4 </td>
-    <td colspan="3"> in increasing r, starting from 1 </td>
+    <td> 21 </td>
+    <td> from 1 to the number of DUTs </td>
+    <td colspan="2"> from 1 to 4 </td>
   </tr>
 
   <tr>
-    <td> Category </td>
-    <td> 18 </td>
+    <td> Module in plane </td>
     <td> 2 </td>
-    <td> Tilted rings on Z- side: <br> 1 </td>
-    <td> Tilted rings on Z+ side: <br> 2 </td>
-    <td> Flat layer, or Flat part of a tilted layer: <br> 3 </td>
-  </tr>
-
-  <tr>
-    <td> Ring / Rod </td>
-    <td> 10 </td>
-    <td> 8 </td>
-    <td colspan="2"> in increasing rings' average z, starting from 1 </td>
-    <td> in increasing rods' phi, starting from 1 <br> (1 for the smallest phi > 0) </td>
-  </tr>
-
-  <tr>
-    <td> Module </td>
     <td> 2 </td>
-    <td> 8 </td>
-    <td colspan="2"> in increasing phi, starting from 1 <br> (1 for the smallest phi > 0) </td>
-    <td> in increasing z, starting from 1 </td>
+    <td> always 1 </td>
+    <td colspan="2"> from 1 to 2, sorted in |Z| </td>
   </tr>
 
   <tr>
     <td> Module type </td>
     <td> 0 </td>
     <td> 2 </td>
-    <td colspan="3"> <li> lower sensor (for example for PS module, P sensor): 1 </li> <li> upper sensor (for example for PS module, S sensor): 2 </li> <li> pair of sensors: 0 </li> </td>
+    <td colspan="1"> <li> inner sensor (for example for PS module, P sensor): 1 </li> <li> outer sensor (for example for PS module, S sensor): 2 </li> </td>
+    <td colspan="2"> always 0 </td>
   </tr>
 </table>
