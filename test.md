@@ -53,6 +53,9 @@
 
 
 ### Parallel Tracker <-> Pixel Telescope
+
+The work so far more or less creates, for the telescope, the equivalent of the full TrackerNumberingBuilder and TrackerGeometry packages.
+
 <table>
   <tr>
     <td> <b> Tracker Geometry </b> </td>
@@ -98,6 +101,3 @@
   </tr>
 
 </table>
-
-
-The work so far more or less creates, for the telescope, the equivalent of the full TrackerNumberingBuilder and TrackerGeometry packages.
