@@ -27,15 +27,15 @@
     <td> 4 </td>
     <td> 21 </td>
     <td> from 1 to the number of DUTs (sorted in |Z|) </td>
-    <td colspan="2"> Telescope Planes within a Telescope Arm: from 1 to 4 (sorted in |Z|) </td>
+    <td colspan="2"> planes within a Telescope Arm: from 1 to 4 (sorted in |Z|) </td>
   </tr>
 
   <tr>
-    <td> Module in plane </td>
+    <td> Module </td>
     <td> 2 </td>
     <td> 2 </td>
     <td> always 1 </td>
-    <td colspan="2"> from 1 to 2, sorted in |Z| </td>
+    <td colspan="2"> modules within a Telescope Plane: from 1 to 2, sorted in |Z| </td>
   </tr>
 
   <tr>
