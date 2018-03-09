@@ -17,7 +17,7 @@
     <td> DUTsContainer or Arm </td>
     <td> 25 </td>
     <td> 3 </td>
-    <td colspan="3"> <br> Arm (Z-) end: 1, DUTs Container: 2, Arm (Z-) end: 3 </td>
+    <td colspan="3"> <br> Arm (Z-) end: 1, DUTs Container: 2, Arm (Z+) end: 3 </td>
   </tr>
 
   <tr>
