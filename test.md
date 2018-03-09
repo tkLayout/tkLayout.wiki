@@ -48,9 +48,11 @@
   </tr>
 </table>
 
-         
 
-### Tracker <-> Pixel Telescope parallel
+---         
+
+
+### Parallel Tracker <-> Pixel Telescope
 <table>
   <tr>
     <td> <b> Tracker Geometry </b> </td>
