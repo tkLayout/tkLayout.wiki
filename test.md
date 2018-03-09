@@ -43,6 +43,6 @@
     <td> 0 </td>
     <td> 2 </td>
     <td colspan="1"> <li> Sensor on (-Z) end: 1 </li> <li> Sensor on (+Z) end: 2 </li> </td>
-    <td colspan="2"> always 0 </td>
+    <td colspan="2"> Phase 1 Pixel sensor: <br> always 0 </td>
   </tr>
 </table>
