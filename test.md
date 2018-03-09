@@ -23,7 +23,7 @@
   </tr>
 
   <tr>
-    <td> DUT or Telescope Plane </td>
+    <td> DUT Holder or Telescope Plane </td>
     <td> 4 </td>
     <td> 21 </td>
     <td> from 1 to the number of DUTs <br> (sorted in |Z|) </td>
@@ -42,7 +42,7 @@
     <td> Sensor </td>
     <td> 0 </td>
     <td> 2 </td>
-    <td colspan="1"> <li> inner sensor (for example, P sensor in PS module): 1 </li> <li> outer sensor (for example, S sensor in PS module): 2 </li> </td>
+    <td colspan="1"> <li> Sensor with lowest Z: 1 </li> <li> Sensor with biggest Z: 2 </li> </td>
     <td colspan="2"> always 0 </td>
   </tr>
 </table>
