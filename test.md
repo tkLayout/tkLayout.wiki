@@ -26,7 +26,7 @@
     <td> DUT Holder or Telescope Plane </td>
     <td> 4 </td>
     <td> 21 </td>
-    <td> from 1 to the number of DUTs <br> (sorted in |Z|) </td>
+    <td> from 1 to the number of DUT Holders <br> (sorted in |Z|) </td>
     <td colspan="2"> Planes within a Telescope Arm: <br> from 1 to 4 <br> (sorted in |Z|) </td>
   </tr>
 
@@ -34,8 +34,8 @@
     <td> Module </td>
     <td> 2 </td>
     <td> 2 </td>
-    <td> always 1 </td>
-    <td colspan="2"> Modules within a Telescope Plane: <br> from 1 to 2 <br> (sorted in |Z|) </td>
+    <td> DUT: always 1 </td>
+    <td colspan="2"> Modules within a Telescope Plane: <br> from 1 to 2 <br> (sorted in Radius) </td>
   </tr>
 
   <tr>
