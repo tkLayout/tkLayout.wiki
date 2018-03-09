@@ -18,8 +18,8 @@
     <td> 25 </td>
     <td> 3 </td>
     <td> DUT(s) Container: <br> 2 </td>
-    <td> Telescope Arm, (-Z) end: <br> 1 </td>
-    <td> Telescope Arm, (+Z) end: <br> 3 </td>
+    <td> Telescope Arm, <br> (-Z) end: <br> 1 </td>
+    <td> Telescope Arm, <br> (+Z) end: <br> 3 </td>
   </tr>
 
   <tr>
