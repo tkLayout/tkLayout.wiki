@@ -14,7 +14,7 @@
   </tr>
 
   <tr>
-    <td> DUT(s) Container or Telescope Arm </td>
+    <td> Category </td>
     <td> 25 </td>
     <td> 3 </td>
     <td> DUT(s) Container: <br> 2 </td>
@@ -27,7 +27,7 @@
     <td> 4 </td>
     <td> 21 </td>
     <td> from 1 to the number of DUTs (sorted in |Z|) </td>
-    <td colspan="2"> from 1 to 4 (sorted in |Z|) </td>
+    <td colspan="2"> Telescope Planes within a Telescope Arm: from 1 to 4 (sorted in |Z|) </td>
   </tr>
 
   <tr>
