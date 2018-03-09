@@ -17,17 +17,17 @@
     <td> DUT(s) Container or Arm </td>
     <td> 25 </td>
     <td> 3 </td>
-    <td> Arm on (-Z) end: <br> 1 </td>
     <td> DUT(s) Container: <br> 2 </td>
+    <td> Arm on (-Z) end: <br> 1 </td>
     <td> Arm on (+Z) end: <br> 3 </td>
   </tr>
 
   <tr>
-    <td> Plane sorted in |Z| </td>
+    <td> |Z| Plane </td>
     <td> 4 </td>
     <td> 21 </td>
-    <td> from 1 to the number of DUTs </td>
-    <td colspan="2"> from 1 to 4 </td>
+    <td> from 1 to the number of DUTs (sorted in |Z|) </td>
+    <td colspan="2"> from 1 to 4 (sorted in |Z|) </td>
   </tr>
 
   <tr>
