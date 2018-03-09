@@ -3,21 +3,23 @@
     <td> <b> Name </b> </td>
     <td> <b> Start bit </b> </td>
     <td> <b> Size <br> (number of bits) </b> </td>
-    <td colspan="2"> <b> Value </b> </td>
+    <td colspan="3"> <b> Value </b> </td>
   </tr>
 
   <tr>
     <td> Telescope </td>
     <td> 28 </td>
     <td> 4 </td>
-    <td colspan="2"> always 8 </td>
+    <td colspan="3"> always 8 </td>
   </tr>
 
   <tr>
-    <td> DUTsContainer or Arm </td>
+    <td> DUT(s) Container or Arm </td>
     <td> 25 </td>
     <td> 3 </td>
-    <td colspan="3"> <br> Arm (Z-) end: 1, DUTs Container: 2, Arm (Z+) end: 3 </td>
+    <td> Arm on (-Z) end: <br> 1 </td>
+    <td> DUT(s) Container: <br> 2 </td>
+    <td> Arm on (+Z) end: <br> 3 </td>
   </tr>
 
   <tr>
