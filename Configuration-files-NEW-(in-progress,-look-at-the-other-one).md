@@ -37,7 +37,7 @@ A few configuration files which are not supposed to be modified by the users are
 When analyzing a given layout, tkLayout runs on a single configuration file describing the geometry and the material model. This in turn can (and often does) include other configuration files with the `@include` and `@includestd` directives. The first one will include configuration files with the relative path from the original including file and the latter one will look for configuration files in $TKG_STANDARDDIRECTORY/config/stdinclude as defined by the TKGEOMETRYRC file
 
 ## Property inheritance
-See presentation by Giovanni Bianchi at [tkLayout: configuration files structure](https://tklayout.web.cern.ch/sites/tklayout.web.cern.ch/files/tklayout_tech_notes.pdf) .
+See presentation by Giovanni Bianchi at [tkLayout: configuration files structure](https://tklayout.web.cern.ch/sites/tklayout.web.cern.ch/files/tklayout_tech_notes.pdf).
 
 Properties are inherited from a larger container into a smaller one.
 In general the more specific information overrides the less specific one. Only when the same exact parameter is specified twice, then the latest definition trumps over the earliest one.
