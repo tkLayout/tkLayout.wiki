@@ -16,8 +16,6 @@ If you are on lxplus, you can just run a bash shell and then:
      git clone https://github.com/tkLayout/tkLayout.git
      cd tkLayout
 
-The latest official version is on tkLayout/master branch, the latest development version (usually UNSTABLE) on tkLayout/dev branch.
-
 # Compilation
 
 Compilation using make:
@@ -61,3 +59,11 @@ fle will be created in $HOME/.tkgeometry:
 2. The set of momentum values to be used for the simulation
 3. Project name
 4. Author of generated results
+
+# Update
+To get the latest development version (usually UNSTABLE), one simply types:
+
+    git fetch
+    git chechout masterLite (or devLite)
+    make
+    make install
