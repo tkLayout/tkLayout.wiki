@@ -1,6 +1,7 @@
 # Prerequisites
 
 tkLayout requires:
+
     ROOT version > 5.34.09 (root and root-config should be in user's path)
     BOOST version > 1.55
     gcc version > 4.7
