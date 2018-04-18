@@ -1,5 +1,12 @@
 There is little documentation for the moment, but you can have a look at the [doxygen](http://cms-tklayout.web.cern.ch/cms-tklayout/tklayout_doxygen/annotated.html) documentation re-compiled nightly.
 
+You can also produce the doxygen documention yourself with:
+
+    cd tkLayout
+    make doc
+
+Then you can just open tkLayout/doc/doxygen/html/index.html.
+
 ##Interface
 
 --Interface diagram
