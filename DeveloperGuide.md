@@ -5,7 +5,7 @@ You can also produce the doxygen documention yourself with:
     cd tkLayout
     make doc
 
-Then you can just open tkLayout/doc/doxygen/html/index.html.
+Then open tkLayout/doc/doxygen/html/index.html.
 
 ##Interface
 
