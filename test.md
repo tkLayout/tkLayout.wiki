@@ -51,18 +51,15 @@ If this is the first time that you install tkLayout, a few questions will be ask
 1. The directory where you want to store the tkLayout executable.
 2. The destination directory for the web output of the program (probably
   something like /afs/cern.ch/user/y/yourname/www/layouts). This directory needs to be writable by you
-  and readable by the web server.
-     The style files will be copied during the installation to that directory (for example
+  and readable by the web server.    
+  The style files will be copied during the installation to that directory (for example
   /afs/cern.ch/user/y/yourname/www/layouts/style ). If the style files get changed during the development,
-  a new ./install.sh will be needed to get this propagated to the output.
-     Alternatively, you can choose to make a symbolic link between the tkLayout/style directory and
+  a new ./install.sh will be needed to get this propagated to the output.   
+  Alternatively, you can choose to make a symbolic link between the tkLayout/style directory and
   the www/layouts directory. This avoids the need of repeating the ./install.sh at every update of the style files
   (but in order to do this, the tkLayout/style directory should also be within the reach of the web server).
 3. The path to your tkLayout source directory (typically, /afs/cern.ch/user/y/yourname/tkLayout).
 4. The set of momentum values to be used for the simulation.
-
-
-The install process will ask some questions, namely: where to copy the executable, where to store the html output and where to store the "standard output" (xml and some configuration files). Pay attention to specify different paths for them than the source code path, lest the installer fail.
 
 tkLayout stores the installation configuration in the file "~/.tkgeometryrc". 
 So in case wrong data is entered, you can just directly modify information there, and rerun "make install".
