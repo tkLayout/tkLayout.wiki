@@ -43,7 +43,7 @@ This will build the needed programs, copy the executables into tkLayout/bin dire
 
      make install
 
-#### First-time install
+### First-time install
 If this is the first time that you install tkLayout, a few questions will be asked and a configuration
 fle will be created in $HOME/.tkgeometry:
 
