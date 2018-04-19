@@ -1,1 +1,1 @@
-tkLayout is about lorem ipsum dolorem sit amet
+http://tklayout.web.cern.ch/ 
