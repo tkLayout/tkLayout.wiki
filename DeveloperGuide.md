@@ -1,4 +1,4 @@
-There is little documentation for the moment, but you can have a look at the [doxygen](http://cms-tklayout.web.cern.ch/cms-tklayout/tklayout_doxygen/annotated.html) documentation re-compiled nightly.
+You can have a look at the [doxygen](http://cms-tklayout.web.cern.ch/cms-tklayout/tklayout-git_doxygen/annotated.html) documentation re-compiled nightly.
 
 You can also produce the doxygen documention yourself with:
 
