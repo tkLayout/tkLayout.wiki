@@ -1,0 +1,38 @@
+** General COCOA documentation
+
+General documentation is at [1].
+COCOA website is at [2].
+Notably, a user guide can be found at [3].
+
+[1] https://cds.cern.ch/record/1047121/files/p193.pdf 
+[2] http://cmsdoc.cern.ch/cms/MUON/alignment/software/COCOA/doc/cocoa.html
+[3] cmsdoc.cern.ch/cms/MUON/alignment/software/COCOA/doc/tex/users_guide.ps
+
+
+
+** Run COCOA
+This does not pretend to be exhaustive. 
+It is what I could quickly recover in the context of moving COCOA to dd4hep (since I checked against regressions).
+
+* Input XML file
+An XML file describing the optical alignment system of interest needs to be provided as input to COCOA.
+
+Such an XML file can be generated from a .txt description, by an independent cocoa application in `Alignment/CocoaApplication/bin`.
+For this testing purposes, I could for example generate an XML optical alignment system description by simply doing the following:
+    cd Alignment/CocoaApplication/bin
+    cocoa simple2D.txt
+
+* Input DB OpticalAlignmentsRcd
+I had to generate an example input DB `OpticalAlignmentsRcd`, which can now be found at `Alignment/CocoaApplication/test/OpticalAlignments.db`.
+After `readXMLFile` returns in `CocoaAnalyzer::analyze`, I hacked the following to get any optical alignment system I wanted (from XML) stored into DB:
+    Model& model = Model::getInstance();
+    model.BuildSystemDescriptionFromOA(oaList_);
+    CocoaDBMgr::getInstance()->DumpCocoaResults();
+Of course, this is for testing purposes only, one would need to call the OpticalAlignmentsRcd of interest.
+
+* Run COCOA
+I also had to generate a simple _cfg file.
+    cmsRun cocoaAnalyzer_cfg.py
+This will perform the least-squared fit and store results in `Alignment/CocoaApplication/test/OpticalAlignments.db`.
+The resulting `OpticalAlignmentsRcd` after fit is stored with `OpticalAlignmentsRcdOutput` tag.
+It shoudl also be possible to dump the results in ROOT format, though I have not debugged & fixed this feature, as I was happy of the dump to DB.
