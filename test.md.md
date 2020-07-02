@@ -40,6 +40,6 @@ I also had to generate a simple _cfg file. To run the COCOA analysis, just do:
 
     cd Alignment/CocoaApplication/test
     cmsRun cocoaAnalyzer_cfg.py
-This will perform the least-squared fit and store results in `Alignment/CocoaApplication/test/OpticalAlignments.db`.
-The resulting `OpticalAlignmentsRcd` after fit is stored with `OpticalAlignmentsRcdOutput` tag.
-It shoudl also be possible to dump the results in ROOT format, though I have not debugged & fixed this feature, as I was happy of the dump to DB.
+This will perform the least-squared fit, and store all results in `Alignment/CocoaApplication/test/OpticalAlignments.db`.      
+The `OpticalAlignmentsRcd` obtained after fit, is stored with `OpticalAlignmentsRcdOutput` tag.      
+It should also be possible to dump the results in ROOT forma. I have not debugged & fixed this feature though, as I was happy of the dump to DB.
