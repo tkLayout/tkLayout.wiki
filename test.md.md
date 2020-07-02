@@ -26,7 +26,7 @@ For this testing purposes, I could for example generate an XML optical alignment
 
 ### Input DB OpticalAlignmentsRcd
 I had to generate an example input DB `OpticalAlignmentsRcd`, which can now be found at `Alignment/CocoaApplication/test/OpticalAlignments.db`.   
-After `readXMLFile` returns in `CocoaAnalyzer::analyze`, I hacked the following to get any optical alignment system I wanted (from XML) stored into DB:
+In `CocoaAnalyzer::analyze`, after `readXMLFile` returns, I hacked the following to get any optical alignment system I wanted (from XML description) to be stored into DB:
     Model& model = Model::getInstance();
     model.BuildSystemDescriptionFromOA(oaList_);
     CocoaDBMgr::getInstance()->DumpCocoaResults();
