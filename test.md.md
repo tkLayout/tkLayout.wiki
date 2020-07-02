@@ -34,7 +34,7 @@ In `CocoaAnalyzer::analyze`, after `readXMLFile` returns, I hacked the following
     CocoaDBMgr::getInstance()->DumpCocoaResults();
 Of course, this is for testing purposes only. One would need to call the OpticalAlignmentsRcd of interest to the desired alignment study.
 
-### Run COCOA
+### Run COCOA analysis
 I have added cocoaAnalyzer_cfg.py to the release. To run the COCOA analysis, you can now just do:
 
 
