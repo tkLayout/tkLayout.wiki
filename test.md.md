@@ -6,7 +6,7 @@ Notably, a user guide can be found at [3].
 
 [1] https://cds.cern.ch/record/1047121/files/p193.pdf   
 [2] http://cmsdoc.cern.ch/cms/MUON/alignment/software/COCOA/doc/cocoa.html   
-[3] cmsdoc.cern.ch/cms/MUON/alignment/software/COCOA/doc/tex/users_guide.ps   
+[3] http://cmsdoc.cern.ch/cms/MUON/alignment/software/COCOA/doc/tex/users_guide.ps
 
 
 
