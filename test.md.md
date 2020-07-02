@@ -1,4 +1,4 @@
-**CMS Object-oriented Code for Optical Alignment**
+# **CMS Object-oriented Code for Optical Alignment**
 
 # General COCOA documentation
 
