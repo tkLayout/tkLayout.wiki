@@ -32,7 +32,7 @@ In `CocoaAnalyzer::analyze`, after `readXMLFile` returns, I hacked the following
     Model& model = Model::getInstance();
     model.BuildSystemDescriptionFromOA(oaList_);
     CocoaDBMgr::getInstance()->DumpCocoaResults();
-Of course, this is for testing purposes only. One would need to call the OpticalAlignmentsRcd of interest.
+Of course, this is for testing purposes only. One would need to call the OpticalAlignmentsRcd of interest to the desired alignment study.
 
 ### Run COCOA
 I also had to generate a simple _cfg file. To run the COCOA analysis, just do:
