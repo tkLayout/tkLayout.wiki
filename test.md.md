@@ -35,7 +35,7 @@ In `CocoaAnalyzer::analyze`, after `readXMLFile` returns, I hacked the following
 Of course, this is for testing purposes only. One would need to call the OpticalAlignmentsRcd of interest to the desired alignment study.
 
 ### Run COCOA
-I also had to generate a simple _cfg file. To run the COCOA analysis, just do:
+I have added cocoaAnalyzer_cfg.py to the release. To run the COCOA analysis, you can now just do:
 
 
     cd Alignment/CocoaApplication/test
