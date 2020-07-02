@@ -1,3 +1,5 @@
+**CMS Object-oriented Code for Optical Alignment**
+
 # General COCOA documentation
 
 General documentation is at [1].   
@@ -12,7 +14,7 @@ Notably, a user guide can be found at [3].
 
 # Run COCOA
 This does not pretend to be exhaustive.    
-It is what I could quickly recover in the context of moving COCOA to dd4hep (since I checked against regressions).   
+It is what I could quickly recover in the context of moving COCOA to dd4hep (checking against regressions).   
 
 ### Input XML file
 An XML file describing the optical alignment system of interest needs to be provided as input to COCOA.      
