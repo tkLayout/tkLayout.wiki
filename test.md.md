@@ -1,4 +1,4 @@
-** General COCOA documentation
+### General COCOA documentation
 
 General documentation is at [1].
 COCOA website is at [2].
