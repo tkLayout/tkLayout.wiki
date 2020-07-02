@@ -10,7 +10,7 @@ Notably, a user guide can be found at [3].
 
 
 
-** Run COCOA
+### Run COCOA
 This does not pretend to be exhaustive. 
 It is what I could quickly recover in the context of moving COCOA to dd4hep (since I checked against regressions).
 
