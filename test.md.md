@@ -4,9 +4,9 @@ General documentation is at [1].
 COCOA website is at [2].   
 Notably, a user guide can be found at [3].   
 
-[1] https://cds.cern.ch/record/1047121/files/p193.pdf 
-[2] http://cmsdoc.cern.ch/cms/MUON/alignment/software/COCOA/doc/cocoa.html
-[3] cmsdoc.cern.ch/cms/MUON/alignment/software/COCOA/doc/tex/users_guide.ps
+[1] https://cds.cern.ch/record/1047121/files/p193.pdf   
+[2] http://cmsdoc.cern.ch/cms/MUON/alignment/software/COCOA/doc/cocoa.html   
+[3] cmsdoc.cern.ch/cms/MUON/alignment/software/COCOA/doc/tex/users_guide.ps   
 
 
 
@@ -24,7 +24,7 @@ For this testing purposes, I could for example generate an XML optical alignment
 
 ### Input DB OpticalAlignmentsRcd
 I had to generate an example input DB `OpticalAlignmentsRcd`, which can now be found at `Alignment/CocoaApplication/test/OpticalAlignments.db`.   
-After `readXMLFile` returns in `CocoaAnalyzer::analyze`, I hacked the following to get any optical alignment system I wanted (from XML) stored into DB:   
+After `readXMLFile` returns in `CocoaAnalyzer::analyze`, I hacked the following to get any optical alignment system I wanted (from XML) stored into DB:
     Model& model = Model::getInstance();
     model.BuildSystemDescriptionFromOA(oaList_);
     CocoaDBMgr::getInstance()->DumpCocoaResults();
