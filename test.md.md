@@ -28,6 +28,7 @@ For this testing purposes, I could for example generate an XML optical alignment
 ### Input DB OpticalAlignmentsRcd
 I had to generate an example input DB `OpticalAlignmentsRcd`, which can now be found at `Alignment/CocoaApplication/test/OpticalAlignments.db`.   
 In `CocoaAnalyzer::analyze`, after `readXMLFile` returns, I hacked the following to get any optical alignment system I wanted (from XML description) to be stored into DB:
+
     Model& model = Model::getInstance();
     model.BuildSystemDescriptionFromOA(oaList_);
     CocoaDBMgr::getInstance()->DumpCocoaResults();
@@ -35,6 +36,7 @@ Of course, this is for testing purposes only, one would need to call the Optical
 
 ### Run COCOA
 I also had to generate a simple _cfg file.
+
     cmsRun cocoaAnalyzer_cfg.py
 This will perform the least-squared fit and store results in `Alignment/CocoaApplication/test/OpticalAlignments.db`.
 The resulting `OpticalAlignmentsRcd` after fit is stored with `OpticalAlignmentsRcdOutput` tag.
