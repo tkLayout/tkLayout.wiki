@@ -20,9 +20,10 @@ It is what I could quickly recover in the context of moving COCOA to dd4hep (che
 An XML file describing the optical alignment system of interest needs to be provided as input to COCOA.      
    
 Such an XML file can be generated from a .txt description, by an independent cocoa application in `Alignment/CocoaApplication/bin`.   
-For this testing purposes, I could for example generate an XML optical alignment system description by simply doing the following:    
-       cd Alignment/CocoaApplication/bin
-       cocoa simple2D.txt
+For this testing purposes, I could for example generate an XML optical alignment system description by simply doing the following:
+
+    cd Alignment/CocoaApplication/bin
+    cocoa simple2D.txt
 
 ### Input DB OpticalAlignmentsRcd
 I had to generate an example input DB `OpticalAlignmentsRcd`, which can now be found at `Alignment/CocoaApplication/test/OpticalAlignments.db`.   
