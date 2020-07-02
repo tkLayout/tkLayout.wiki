@@ -1,6 +1,6 @@
 # **CMS Object-oriented Code for Optical Alignment**
 
-# General COCOA documentation
+## General COCOA documentation
 
 General documentation is at [1].   
 COCOA website is at [2].   
@@ -12,7 +12,7 @@ Notably, a user guide can be found at [3].
 
 
 
-# Run COCOA
+## Run COCOA
 This does not pretend to be exhaustive.    
 It is what I could quickly recover in the context of moving COCOA to dd4hep (checking against regressions).   
 
