@@ -14,7 +14,10 @@ Notably, a user guide can be found at [3].
 
 
 ## Run COCOA
-This shows how to run the COCOA simulation of an optical alignment system (described in.txt or XML format, with adjustments from description in DB), the least-squared fit on the alignment system, and store results back into DB.
+This shows how to:
+- run the COCOA simulation of an optical alignment system (described in .txt or XML format, with adjustments from description from DB);
+- run the least-squared fit on the alignment system;
+- store results back into DB.
 
 ### Input XML file
 An XML file describing the optical alignment system of interest needs to be provided as input to COCOA.      
